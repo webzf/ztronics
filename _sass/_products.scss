@@ -560,34 +560,39 @@
 }
 
 
-/* TRMNL: position the standard product purchase button over the product image. */
+/* TRMNL: place the standard purchase button above the product image. */
+.en-product-header--trmnl {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.en-product-header--trmnl .en-product-cta--trmnl {
+  order: 0;
+  width: 100%;
+  margin: 0;
+}
+
+.en-product-header--trmnl .en-product-cta--trmnl .en-buy-button {
+  width: 100%;
+  min-width: 0;
+}
+
 .en-product-header--trmnl .en-product-image--trmnl {
-  position: relative;
-  overflow: hidden;
-}
-
-.en-product-header--trmnl .en-product-image-aliexpress {
-  position: absolute;
-  right: 1rem;
-  bottom: 1rem;
-  left: 1rem;
-  z-index: 5;
-  min-width: 0;
+  order: 1;
+  width: 100%;
+  max-width: 100%;
   flex: none;
-  box-shadow: 0 3px 12px rgba(0, 0, 0, .22);
+  text-align: center;
 }
 
-.en-product-header--trmnl .en-product-image-aliexpress .en-buy-text {
-  min-width: 0;
+.en-product-header--trmnl .en-product-image--trmnl img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
 }
 
-@media (max-width: 480px) {
-  .en-product-header--trmnl .en-product-image-aliexpress {
-    right: .6rem;
-    bottom: .6rem;
-    left: .6rem;
-    gap: .55rem;
-    padding: .8rem .85rem;
-    font-size: .9rem;
-  }
+.en-product-header--trmnl .en-product-content {
+  order: 2;
+  width: 100%;
 }
