@@ -62,13 +62,13 @@ If you're still choosing hardware, start with our [ESP32 touch display guide]({{
 
 ### ESP32-P4 display boards at a glance
 
-| | 3.4C | 4C | 7B |
-|---|---|---|---|
-| Shape | Round | Round | Rectangular |
-| Display | 3.4" IPS, 800 × 800 | 4" IPS, 720 × 720 | 7" IPS, 1024 × 600 |
-| Touch | 10-point capacitive (GT9271) | 10-point capacitive (GT9271) | 5-point capacitive (GT911) |
-| Interface | 2-lane MIPI-DSI | 2-lane MIPI-DSI | MIPI-DSI |
-| Page | [Product page](/products/waveshare-esp32-p4-wifi6-touch-lcd-3-4c/) | [Waveshare listing](https://www.waveshare.com/esp32-p4-wifi6-touch-lcd-3.4c.htm) | [Product page](/products/waveshare-esp32-p4-wifi6-touch-lcd-7b/) |
+| | 3.4C | 4C | Touch-LCD-X family | 7B |
+|---|---|---|---|---|
+| Shape | Round | Round | Rectangular | Rectangular |
+| Display | 3.4" IPS, 800 × 800 | 4" IPS, 720 × 720 | 7", 8" or 10.1" | 7" IPS, 1024 × 600 |
+| Touch | 10-point capacitive (GT9271) | 10-point capacitive (GT9271) | 10-point capacitive (GT9271) | 5-point capacitive (GT911) |
+| Interface | 2-lane MIPI-DSI | 2-lane MIPI-DSI | 2-lane MIPI-DSI | MIPI-DSI |
+| Page | [Waveshare ESP32-P4-WIFI6-Touch-LCD-3.4C](/products/waveshare-esp32-p4-wifi6-touch-lcd-3-4c/) | [Waveshare 4C documentation](https://www.waveshare.com/wiki/ESP32-P4-WIFI6-Touch-LCD-4C) | [Waveshare ESP32-P4-WIFI6-Touch-LCD-X](/products/waveshare-esp32-p4-wifi6-touch-lcd-x/) | [Waveshare ESP32-P4-WIFI6-Touch-LCD-7B](/products/waveshare-esp32-p4-wifi6-touch-lcd-7b/) |
 
 Our [Waveshare ESP32-P4 3.4C product page](/products/waveshare-esp32-p4-wifi6-touch-lcd-3-4c/) has the full interface list, dimensions and purchase link for the 3.4-inch version.
 
