@@ -49,7 +49,7 @@ tags:
 permalink: /products/waveshare-esp32-p4-wifi6-touch-lcd-3-4c/
 specifications:
   - name: Processor
-    value: "ESP32-P4NRW32, dual-core RISC-V up to 400 MHz"
+    value: "ESP32-P4NRW32, dual-core RISC-V up to 360 MHz"
   - name: Wireless
     value: "ESP32-C6 module with Wi-Fi 6 and Bluetooth 5 (LE)"
   - name: Display Size
