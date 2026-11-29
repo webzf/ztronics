@@ -66,6 +66,7 @@
       </p>
     {% endif %}
 
+{% unless product.quick_specs %}
     <div class="en-product-cta">
 
       {% assign preferred = commerce.preferred_store %}
@@ -230,6 +231,7 @@
       {% endif %}
 
     </div>
+    {% endunless %}
 
   </div>
 
