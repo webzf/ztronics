@@ -37,8 +37,10 @@ Embedded Nerd Product Box v6 Final
     {% include affiliate-disclosure.html commerce=commerce %}
   {% else %}
     {% include product-specifications.html product=product %}
-    {% include buy-buttons.html product=product.product_id %}
-    {% include affiliate-disclosure.html commerce=commerce %}
+    {% unless product.quick_specs %}
+      {% include buy-buttons.html product=product.product_id %}
+      {% include affiliate-disclosure.html commerce=commerce %}
+    {% endunless %}
   {% endif %}
 
   {% include product-links.html

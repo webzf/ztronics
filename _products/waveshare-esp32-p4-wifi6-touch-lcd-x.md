@@ -81,6 +81,8 @@ related:
 
 The **Waveshare ESP32-P4-WIFI6-Touch-LCD-X** is a family of large-format HMI development boards available with 7-inch, 8-inch and 10.1-inch displays. Each version combines an ESP32-P4 application processor with an ESP32-C6 wireless coprocessor, a MIPI-DSI touchscreen, camera support and onboard audio hardware.
 
+If you are comparing round-screen P4 hardware instead, see the [Waveshare ESP32-P4-WIFI6-Touch-LCD-3.4C](/products/waveshare-esp32-p4-wifi6-touch-lcd-3-4c/), with its 3.4-inch 800 × 800 circular display.
+
 ## Product photos and HMI examples
 
 The official images below show the three display sizes, board layout and hardware connections. Dimensions are in millimetres.
