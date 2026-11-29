@@ -111,6 +111,8 @@ The **Waveshare ESP32-P4-WIFI6-Touch-LCD-7B** is a high-performance 7-inch HMI d
 
 It combines a 1024×600 IPS capacitive touchscreen with MIPI-DSI, MIPI-CSI, Wi-Fi 6, Bluetooth 5, audio, CAN, RS485, USB and TF-card connectivity.
 
+If you prefer a circular display, compare it with the [Waveshare ESP32-P4-WIFI6-Touch-LCD-3.4C](/products/waveshare-esp32-p4-wifi6-touch-lcd-3-4c/), which uses a 3.4-inch 800 × 800 round panel.
+
 If you're comparing ESP32 touchscreen boards, use the [ESP32 Touchscreen Selector](/tools/esp32-touchscreen-selector/) to explore compatible options, and read our [ESP32 Touchscreen Displays Guide](/esp32-touchscreen-displays-guide/) for an overview of display interfaces, touch technologies and board trade-offs.
 
 ## Key Features
