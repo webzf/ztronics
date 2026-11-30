@@ -58,7 +58,7 @@ links:
   - title: "TRMNL 7.5-inch OG DIY Kit – Seeed Studio"
     icon: "fas fa-store"
     description: "Official product page and current manufacturer pricing."
-    url: "https://www.seeedstudio.com/TRMNL-7-5-Inch-OG-DIY-Kit-p-6481.html"
+    url: "https://www.seeedstudio.com/TRMNL-7-5-Inch-OG-DIY-Kit-p-6481.html?sensecap_affiliate=3jSyuVk&referring_service=link"
 related:
   - seeed-xiao-esp32s3
   - ssd1306-oled
@@ -84,7 +84,7 @@ It is a hardware route into the TRMNL BYOD ecosystem, but it is not a complete b
 </figure>
 
 <div class="en-product-cta__buttons">
-  <a class="en-buy-button" href="https://www.seeedstudio.com/TRMNL-7-5-Inch-OG-DIY-Kit-p-6481.html" target="_blank" rel="nofollow noopener">
+  <a class="en-buy-button" href="https://www.seeedstudio.com/TRMNL-7-5-Inch-OG-DIY-Kit-p-6481.html?sensecap_affiliate=3jSyuVk&referring_service=link" target="_blank" rel="nofollow noopener">
     <span class="en-buy-icon"><i class="fas fa-store"></i></span>
     <span class="en-buy-text"><strong>Buy from Seeed Studio</strong><small>Official manufacturer store · check current price and shipping</small></span>
     <span class="en-buy-arrow"><i class="fas fa-chevron-right"></i></span>
@@ -216,6 +216,6 @@ No. This page is based on the seller listing and Seeed Studio's published docume
 ## Official resources
 
 - [Seeed Studio: Getting Started with the TRMNL 7.5-inch OG DIY Kit](https://wiki.seeedstudio.com/trmnl_7inch5_diy_kit_main_page/)
-- [Seeed Studio: TRMNL 7.5-inch OG DIY Kit product page](https://www.seeedstudio.com/TRMNL-7-5-Inch-OG-DIY-Kit-p-6481.html)
+- [Seeed Studio: TRMNL 7.5-inch OG DIY Kit product page](https://www.seeedstudio.com/TRMNL-7-5-Inch-OG-DIY-Kit-p-6481.html?sensecap_affiliate=3jSyuVk&referring_service=link)
 
 *Editorial note: Specifications and compatibility information are based on the seller listing and manufacturer documentation. Embedded Nerd has not physically tested this kit. Product prices, license terms and availability can change.*
