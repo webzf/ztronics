@@ -596,3 +596,24 @@
   order: 2;
   width: 100%;
 }
+
+/* TRMNL BYOD: keep product photos at a comfortable reading size on desktop. */
+.en-product-hero-media--trmnl {
+  width: 100%;
+  max-width: 760px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.en-product-content-image {
+  width: 100%;
+  max-width: 680px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.en-product-content-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
