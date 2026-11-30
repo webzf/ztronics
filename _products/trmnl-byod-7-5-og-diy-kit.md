@@ -68,7 +68,7 @@ english_url: /products/trmnl-byod-7-5-og-diy-kit/
 
 <div class="en-product-hero-media en-product-hero-media--trmnl">
   <img src="https://files.seeedstudio.com/wiki/XIAO_Gadget/TRMNL_Kit_Pic/head.webp" alt="TRMNL 7.5-inch OG DIY Kit with its e-paper display and XIAO ESP32-S3 Plus controller" loading="eager">
-  <a class="en-product-hero-aliexpress" href="https://pt.aliexpress.com/item/1005009532501677.html" target="_blank" rel="nofollow sponsored noopener">
+  <a class="en-product-hero-aliexpress" href="https://s.click.aliexpress.com/e/_c3X1CJ41" target="_blank" rel="nofollow sponsored noopener">
     <i class="fas fa-cart-shopping" aria-hidden="true"></i>
     <span>Check price on AliExpress</span>
   </a>
