@@ -78,6 +78,11 @@ The **TRMNL 7.5-inch (OG) DIY Kit** is a do-it-yourself e-paper dashboard built 
 
 It is a hardware route into the TRMNL BYOD ecosystem, but it is not a complete boxed appliance: **the enclosure is not included**, and access to the TRMNL hosted platform and its plugin ecosystem requires a separate BYOD license.
 
+<figure class="en-product-content-image">
+  <img src="/assets/images/products/trmnl-byod-kit-assembly.webp" alt="TRMNL BYOD 7.5-inch e-paper display connected to the XIAO ESP32-S3 Plus controller board" loading="lazy">
+  <figcaption>The 7.5-inch e-paper panel connected to its XIAO ESP32-S3 Plus controller.</figcaption>
+</figure>
+
 <div class="en-product-cta__buttons">
   <a class="en-buy-button" href="https://www.seeedstudio.com/TRMNL-7-5-Inch-OG-DIY-Kit-p-6481.html" target="_blank" rel="nofollow noopener">
     <span class="en-buy-icon"><i class="fas fa-store"></i></span>
@@ -136,6 +141,11 @@ Check the current TRMNL BYOD terms and price before purchasing, as service prici
 ## Home Assistant and ESPHome compatibility
 
 The kit is compatible with **ESPHome**, allowing it to be used as an e-paper display in a Home Assistant setup. Potential uses include displaying weather, energy consumption, room conditions, calendar information or selected smart-home states.
+
+<figure class="en-product-content-image">
+  <img src="/assets/images/products/trmnl-byod-home-assistant-dashboard.webp" alt="Monochrome e-paper display showing an eight-period weather forecast dashboard" loading="lazy">
+  <figcaption>Example of a weather dashboard displayed on a 7.5-inch e-paper screen.</figcaption>
+</figure>
 
 This is not the same as a plug-and-play Home Assistant screen. You will need to configure the firmware, display component and the information you want to show. Follow the official [Seeed Studio TRMNL DIY Kit guide](https://wiki.seeedstudio.com/trmnl_7inch5_diy_kit_main_page/) for the current hardware and setup details.
 
