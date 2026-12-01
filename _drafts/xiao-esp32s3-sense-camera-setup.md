@@ -85,7 +85,24 @@ The Sense board includes 8 MB of PSRAM, which is important for camera frame buff
 
 In the Arduino IDE, open the board options under **Tools** and enable the PSRAM mode supported by the selected XIAO profile. On ESP32-S3 configurations this is normally shown as **OPI PSRAM**.
 
-The exact menu label can vary with the installed Espressif board-package version. Do not assume that compiling successfully means PSRAM is enabled: check the serial output when the camera example starts, and investigate any PSRAM allocation error.
+For the current Espressif Arduino-ESP32 3.x CameraWebServer example, select **OPI PSRAM** for the XIAO ESP32S3. Also select a partition scheme that provides at least **3 MB of application space**; the example's current board configuration explicitly requires this. Menu labels and available partition schemes can vary with the installed board-package version.
+
+You can verify that PSRAM is detected before debugging the camera. Upload this short diagnostic sketch with the XIAO ESP32S3 board selected:
+
+```cpp
+void setup() {
+  Serial.begin(115200);
+  delay(1000);
+
+  Serial.printf("Flash: %u bytes\\n", ESP.getFlashChipSize());
+  Serial.printf("PSRAM found: %s\\n", psramFound() ? "yes" : "no");
+  Serial.printf("PSRAM size: %u bytes\\n", ESP.getPsramSize());
+}
+
+void loop() {}
+```
+
+Open Serial Monitor at **115200 baud**. The XIAO ESP32S3 Sense has 8 MB of PSRAM; if the sketch reports that PSRAM was not found, revisit the board profile and PSRAM setting before moving on.
 
 Also select the correct serial port and a suitable upload speed. If uploading fails, try a lower upload speed and put the XIAO into download mode using its BOOT and RESET controls as described in Seeed's getting-started guide.
 
@@ -93,26 +110,26 @@ Also select the correct serial port and a suitable upload speed. If uploading fa
 
 The fastest way to test the camera is the example maintained for the ESP32 camera driver.
 
-1. In Arduino IDE, open **File → Examples**.
-2. Find the ESP32 camera examples and open **CameraWebServer**.
-3. Open the example's board configuration file (often named `board_config.h` in newer releases, or handled through `camera_pins.h` in older versions).
-4. Enable the XIAO ESP32S3 camera definition. In versions that use the familiar camera-model macro, this is:
+1. In Arduino IDE, open **File → Examples → ESP32 → Camera → CameraWebServer**.
+2. Keep the example's tabs together in the IDE; the sketch depends on its companion configuration and server files.
+3. Open **board_config.h** and find the camera-model list.
+4. Comment out any other active camera model and enable only this definition:
 
 ```cpp
-#define CAMERA_MODEL_XIAO_ESP32S3
+#define CAMERA_MODEL_XIAO_ESP32S3 // Has PSRAM
 ```
 
-5. Make sure other `CAMERA_MODEL_...` definitions are commented out. Only one camera model should be active.
-6. In the sketch, enter your own Wi-Fi network name and password:
+5. Confirm that the file includes `camera_pins.h` near the bottom. That file supplies the GPIO mapping for the selected camera model; do not copy a pin map from a different ESP32 camera board.
+6. In **CameraWebServer.ino**, enter your own Wi-Fi network name and password:
 
 ```cpp
 const char* ssid = "YOUR_WIFI_NAME";
 const char* password = "YOUR_WIFI_PASSWORD";
 ```
 
-7. Select the XIAO ESP32S3 board and its port, then click **Upload**.
+7. Select **XIAO_ESP32S3** under the ESP32 board list, choose the correct port, and click **Upload**.
 
-**Important:** the ESP32 Arduino core has changed its camera examples and board-configuration files over time. If your installed example does not contain the macro shown above, do not paste it into an unrelated file. Use the CameraWebServer version and setup instructions that match your installed ESP32 core. Seeed also maintains separate example folders for different ESP32 Arduino core generations; follow the matching folder's README.
+**Version note:** the current Espressif Arduino-ESP32 3.x example uses `board_config.h` and `camera_pins.h`. Older ESP32 core releases and older Seeed example packages may organise the camera selection differently. If your installed example does not have `board_config.h`, follow the README and file structure supplied with that exact example version rather than creating a new configuration file or pasting the macro into an unrelated tab.
 
 For security, use your own Wi-Fi credentials and do not publish them in screenshots, source code or a public repository.
 
@@ -130,7 +147,7 @@ After uploading:
 
 The IP address is assigned by your router, so it will not necessarily match the address shown in another tutorial. If the page does not load, first check that the computer or phone is on the same network and that the serial output says the Wi-Fi connection succeeded.
 
-The CameraWebServer page is intended for local testing. Do not expose it directly to the public internet or forward its port on your router. For a real deployment, add an appropriate authentication and network-security design.
+The CameraWebServer page is intended for local testing. Do not expose it directly to the public internet or forward its port on your router. For a real deployment, add an appropriate authentication and network-security design. The standard example is a development/demo server, not a hardened internet-facing camera service.
 
 ## 5. Take a still photograph
 
