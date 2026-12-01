@@ -94,9 +94,9 @@ void setup() {
   Serial.begin(115200);
   delay(1000);
 
-  Serial.printf("Flash: %u bytes\\n", ESP.getFlashChipSize());
-  Serial.printf("PSRAM found: %s\\n", psramFound() ? "yes" : "no");
-  Serial.printf("PSRAM size: %u bytes\\n", ESP.getPsramSize());
+  Serial.printf("Flash: %u bytes\n", ESP.getFlashChipSize());
+  Serial.printf("PSRAM found: %s\n", psramFound() ? "yes" : "no");
+  Serial.printf("PSRAM size: %u bytes\n", ESP.getPsramSize());
 }
 
 void loop() {}
