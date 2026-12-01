@@ -225,7 +225,7 @@ For the complete product review, hardware details and purchase information, see 
 The four models are available from the official Seeed Studio store. Use the links below to check current pricing, stock, shipping options and package contents.
 
 <div class="seeed-series-products">
-  <div class="seeed-series-product">
+  <div class="seeed-series-product" id="buy-e1001">
     <figure>
       <img src="https://files.seeedstudio.com/wiki/reterminal_e10xx/img/24.jpg" alt="Seeed Studio reTerminal E1001 7.5-inch monochrome ePaper terminal" loading="lazy" decoding="async" style="width: 100%; max-width: 420px; height: auto;">
       <figcaption>Image: Seeed Studio documentation.</figcaption>
@@ -234,7 +234,7 @@ The four models are available from the official Seeed Studio store. Use the link
     <p>7.5-inch monochrome ePaper with partial refresh.</p>
     <a class="btn btn--primary" href="{{ site.data.commerce['seeed-reterminal-e1001'].stores.seeed.affiliate_url }}" rel="sponsored nofollow noopener" target="_blank">Buy E1001 from Seeed</a>
   </div>
-  <div class="seeed-series-product">
+  <div class="seeed-series-product" id="buy-e1002">
     <figure>
       <img src="https://files.seeedstudio.com/wiki/reterminal_e10xx/img/25.jpg" alt="Seeed Studio reTerminal E1002 7.3-inch full-color ePaper terminal" loading="lazy" decoding="async" style="width: 100%; max-width: 420px; height: auto;">
       <figcaption>Image: Seeed Studio documentation.</figcaption>
@@ -243,7 +243,7 @@ The four models are available from the official Seeed Studio store. Use the link
     <p>7.3-inch Spectra 6 full-color ePaper display.</p>
     <a class="btn btn--primary" href="{{ site.data.commerce['seeed-reterminal-e1002'].stores.seeed.affiliate_url }}" rel="sponsored nofollow noopener" target="_blank">Buy E1002 from Seeed</a>
   </div>
-  <div class="seeed-series-product">
+  <div class="seeed-series-product" id="buy-e1003">
     <figure>
       <img src="https://files.seeedstudio.com/wiki/reterminal_e10xx/img/e1003/2-reTerminal-E1003-Epaper-Display.jpg" alt="Seeed Studio reTerminal E1003 10.3-inch monochrome ePaper touchscreen terminal" loading="lazy" decoding="async" style="width: 100%; max-width: 420px; height: auto;">
       <figcaption>Image: Seeed Studio documentation.</figcaption>
@@ -252,7 +252,7 @@ The four models are available from the official Seeed Studio store. Use the link
     <p>10.3-inch monochrome ePaper with capacitive touchscreen.</p>
     <a class="btn btn--primary" href="{{ site.data.commerce['seeed-reterminal-e1003'].stores.seeed.affiliate_url }}" rel="sponsored nofollow noopener" target="_blank">Buy E1003 from Seeed</a>
   </div>
-  <div class="seeed-series-product">
+  <div class="seeed-series-product" id="buy-e1004">
     <figure>
       <img src="https://files.seeedstudio.com/wiki/reterminal_e10xx/img/e1004/mainpic2.jpeg" alt="Seeed Studio reTerminal E1004 13.3-inch full-color ePaper terminal" loading="lazy" decoding="async" style="width: 100%; max-width: 420px; height: auto;">
       <figcaption>Image: Seeed Studio documentation.</figcaption>
@@ -306,6 +306,57 @@ Official resources:
 - [Seeed Studio ESPHome display cookbook](https://wiki.seeedstudio.com/reterminal_e10xx_esphome/)
 - [ESPHome hardware controls, battery and touch cookbook](https://wiki.seeedstudio.com/reterminal_e10xx_with_esphome_advanced/)
 - [Seeed Studio reTerminal E Series overview](https://wiki.seeedstudio.com/reterminal_e10xx_main_page/)
+
+## ESPHome YAML: a starting point for E1003 and E1004
+
+The E1003 and E1004 use different display drivers. The following display blocks are based on Seeed Studio's ESPHome cookbook; add the appropriate block to a complete ESPHome device configuration with your Wi-Fi, API and OTA settings. **ESPHome 2026.7.0 or later is required for these display drivers.**
+
+**E1003 — monochrome, high-resolution panel**
+
+```yaml
+psram:
+  mode: octal
+
+spi:
+  id: epaper_spi_bus
+  clk_pin: GPIO7
+  mosi_pin: GPIO9
+  miso_pin: GPIO8
+
+display:
+  - platform: it8951
+    id: epaper_display
+    spi_id: epaper_spi_bus
+    model: seeed-reterminal-e1003
+    update_interval: 300s
+    full_update_every: 30
+    grayscale: true
+    dithering: true
+    update_mode: GC16
+    transform:
+      mirror_x: true
+      mirror_y: false
+    lambda: |-
+      it.print(0, 0, id(myFont), Color::BLACK, "Hello World!");
+```
+
+**E1004 — full-color Spectra 6 panel**
+
+```yaml
+spi:
+  clk_pin: GPIO7
+  mosi_pin: GPIO9
+
+display:
+  - platform: epaper_spi
+    model: seeed-reterminal-e1004
+    update_interval: 300s
+    lambda: |-
+      const auto BLACK = Color(0, 0, 0, 0);
+      it.print(0, 0, id(myFont), BLACK, "Hello World!");
+```
+
+Both examples assume a font with the ID `myFont` is declared elsewhere in the configuration. Pin assignments and options should be checked against the exact model and the latest cookbook before flashing. For a complete generated configuration, use the [Seeed reTerminal E-Series Firmware Hub](https://wiki.seeedstudio.com/reterminal_e10xx_main_page/) or the [official ESPHome display cookbook](https://wiki.seeedstudio.com/reterminal_e10xx_esphome/).
 
 ## Arduino and SenseCraft HMI
 
