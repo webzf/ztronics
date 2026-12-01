@@ -1,6 +1,6 @@
 ---
-title: "Seeed reTerminal E Series Compared: E1001 vs E1002 vs E1003 vs E1004"
-title_tag: "Seeed reTerminal E Series: E1001 vs E1002 vs E1003 vs E1004"
+title: "Seeed reTerminal E1001 vs E1002 vs E1003 vs E1004 (2026)"
+title_tag: "Seeed reTerminal E1001 vs E1002 vs E1003 vs E1004 (2026)"
 layout: single
 permalink: /seeed-reterminal-e-series-comparison/
 lang: en
@@ -10,7 +10,7 @@ internal_links: true
 excerpt: "Compare all four Seeed reTerminal E Series ePaper displays: E1001, E1002, E1003 and E1004. Check screen size, color, touch, refresh speed, battery and software compatibility."
 show_date: false
 read_time: false
-last_modified_at: 2026-11-10
+last_modified_at: 2026-12-01
 header:
   overlay_image: /assets/images/header3.webp
   overlay_filter: 0.5
@@ -32,10 +32,11 @@ tags:
   - Arduino
 sidebar:
   nav: "embedded"
+toc_label: "Contents"
 related: true
 related_posts:
   - /products/seeed-reterminal-e1004/
-seo_title: "Seeed reTerminal E Series: E1001–E1004 Compared"
+seo_title: "Seeed reTerminal E1001 vs E1002 vs E1003 vs E1004 (2026)"
 seo_description: "Compare Seeed reTerminal E1001, E1002, E1003 and E1004: ePaper size, color, touch, refresh time, battery life, ESPHome and Home Assistant support."
 ---
 
@@ -81,6 +82,16 @@ seo_description: "Compare Seeed reTerminal E1001, E1002, E1003 and E1004: ePaper
           "item": {{ page.url | absolute_url | jsonify }}
         }
       ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": {{ page.url | absolute_url | append: "#faq" | jsonify }},
+      "mainEntity": [
+        {"@type":"Question","name":"Which reTerminal E Series model has a touchscreen?","acceptedAnswer":{"@type":"Answer","text":"The reTerminal E1003 has a 10.3-inch capacitive touchscreen. The E1004 has physical touch buttons but no capacitive touchscreen."}},
+        {"@type":"Question","name":"Which reTerminal E Series models support partial refresh?","acceptedAnswer":{"@type":"Answer","text":"The E1001 and E1003 support partial refresh. The E1002 and E1004 use full-color Spectra 6 panels and do not support partial refresh in Seeed's published comparison."}},
+        {"@type":"Question","name":"Do all four reTerminal E Series models work with Home Assistant?","acceptedAnswer":{"@type":"Answer","text":"Yes. Seeed documents ESPHome support for all four models. The E1003 and E1004 require ESPHome 2026.7.0 or later for their display drivers, according to the current manufacturer documentation."}},
+        {"@type":"Question","name":"Which reTerminal E Series model has the highest pixel density?","acceptedAnswer":{"@type":"Answer","text":"The E1003 has the highest calculated pixel density at approximately 227 pixels per inch, based on its 1404 by 1872 resolution and 10.3-inch diagonal."}}
+      ]
     }
   ]
 }
@@ -92,14 +103,26 @@ The main decision is not simply which model has the biggest screen. You also nee
 
 This guide compares the **reTerminal E1001, E1002, E1003 and E1004** using Seeed Studio's published specifications and documentation.
 
+<small>**Updated: 1 December 2026.** Prices below are Seeed Studio's published MSRPs checked on this date; checkout prices, promotions, shipping and taxes may differ.</small>
+
+<div class="seeed-series-quick-buy">
+  <a class="btn btn--primary" href="{{ site.data.commerce['seeed-reterminal-e1001'].stores.seeed.affiliate_url }}" rel="sponsored nofollow noopener" target="_blank">Buy E1001 · $69</a>
+  <a class="btn btn--primary" href="{{ site.data.commerce['seeed-reterminal-e1002'].stores.seeed.affiliate_url }}" rel="sponsored nofollow noopener" target="_blank">Buy E1002 · $99</a>
+  <a class="btn btn--primary" href="{{ site.data.commerce['seeed-reterminal-e1003'].stores.seeed.affiliate_url }}" rel="sponsored nofollow noopener" target="_blank">Buy E1003 · $159.90</a>
+  <a class="btn btn--primary" href="{{ site.data.commerce['seeed-reterminal-e1004'].stores.seeed.affiliate_url }}" rel="sponsored nofollow noopener" target="_blank">Buy E1004 · $279.90</a>
+</div>
+
 ## Quick comparison: E1001 vs E1002 vs E1003 vs E1004
 
 | Feature | E1001 | E1002 | E1003 | E1004 |
 |---|---|---|---|---|
 | Display size | 7.5-inch | 7.3-inch | 10.3-inch | 13.3-inch |
+| Resolution | 800 × 480 | 800 × 480 | 1404 × 1872 | 1200 × 1600 |
+| Pixel density (calculated) | ≈124 ppi | ≈128 ppi | ≈227 ppi | ≈150 ppi |
+| Dimensions (manufacturer) | 176 × 120 × 53 mm (with stand) | 176 × 120 × 53 mm (with stand) | 224 × 187 × 18.6 mm | 376 × 311 × 40 mm |
+| Published MSRP (USD) | $69.00 | $99.00 | $159.90 | $279.90 |
 | Display technology | Monochrome ePaper | E Ink Spectra 6 color | Monochrome ePaper | E Ink Spectra 6 color |
 | Grayscale / color | 4-level grayscale | 6 colors | 16-level grayscale | 6 colors |
-| Resolution | 800 × 480 | 800 × 480 | 1404 × 1872 | 1200 × 1600 |
 | Partial refresh | Yes | No | Yes | No |
 | Published refresh time | 2–5 s | 15–20 s | 2–3 s | Approximately 20–40 s* |
 | Capacitive touchscreen | No | No | Yes | No |
@@ -108,8 +131,18 @@ This guide compares the **reTerminal E1001, E1002, E1003 and E1004** using Seeed
 | Processor | ESP32-S3 | ESP32-S3 | ESP32-S3 | ESP32-S3 |
 | PSRAM / Flash | 8 MB / 32 MB | 8 MB / 32 MB | 8 MB / 32 MB | 8 MB / 32 MB |
 | Wireless | Wi-Fi 2.4 GHz + Bluetooth 5.0 | Wi-Fi 2.4 GHz + Bluetooth 5.0 | Wi-Fi 2.4 GHz + Bluetooth 5.0 | Wi-Fi 2.4 GHz + Bluetooth 5.0 |
+| Buy | [Seeed · $69](#buy-e1001) | [Seeed · $99](#buy-e1002) | [Seeed · $159.90](#buy-e1003) | [Seeed · $279.90](#buy-e1004) |
 
-**Important:** Refresh times and battery runtimes are manufacturer-published figures, not independent measurements. Actual results depend on firmware, screen content, refresh frequency, wireless activity and operating conditions. Color models require full-screen refreshes; the monochrome E1001 and E1003 support partial refresh. *For the E1004, Seeed's family overview lists around 20 seconds, while its Arduino cookbook gives a 25–40-second range for six-color panels. The range above reflects this difference between official references.*
+**Important:** Refresh times, battery runtimes, dimensions and MSRP are manufacturer-published figures, not independent measurements. Pixel density is calculated from the published diagonal size and resolution; it is an approximate comparison, not a manufacturer-rated value. Weight is not listed in the current family comparison, so it is omitted rather than estimated. Actual results depend on firmware, screen content, refresh frequency, wireless activity and operating conditions. Color models require full-screen refreshes; the monochrome E1001 and E1003 support partial refresh. *For the E1004, Seeed's family overview lists around 20 seconds, while its Arduino cookbook gives a 25–40-second range for six-color panels. The range above reflects this difference between official references.*
+
+## Which reTerminal E Series should you buy? A quick answer
+
+- **E1001:** lowest-cost monochrome model for text and frequently updated status information.
+- **E1002:** compact full-color model when color matters more than refresh speed.
+- **E1003:** sharpest panel and the only capacitive touchscreen in the family.
+- **E1004:** largest full-color panel for photo frames and information boards.
+
+The E1003 stands out on pixel density at approximately 227 ppi, compared with about 124–150 ppi for the other models. For Home Assistant dashboards that update often, the E1001 or E1003 are generally the more responsive choices because they support partial refresh.
 
 ## What is shared across the reTerminal E Series?
 
@@ -120,6 +153,8 @@ The devices are designed as complete terminals rather than bare ePaper panels. T
 The common platform also means that the same broad development options are available across the family: Seeed's SenseCraft HMI, Arduino and ESPHome. There are, however, version and feature differences to check before choosing a model.
 
 ## reTerminal E1001: compact monochrome ePaper
+
+For full specifications and purchase options, see the [reTerminal E1001 product page](/products/seeed-reterminal-e1001/).
 
 The **E1001** is the straightforward option for text-heavy information boards, calendars, simple dashboards and status displays.
 
@@ -135,6 +170,8 @@ Its 7.5-inch monochrome panel has a resolution of 800 × 480 and supports four g
 
 ## reTerminal E1002: compact full-color ePaper
 
+For full specifications and purchase options, see the [reTerminal E1002 product page](/products/seeed-reterminal-e1002/).
+
 The **E1002** keeps a similar compact format but replaces the monochrome panel with a 7.3-inch E Ink Spectra 6 full-color display. Its resolution is 800 × 480.
 
 Color is useful for photo-style content, visual notices, recipes and dashboards where categories or images benefit from different colors. The trade-off is refresh behavior: the E1002 does not support partial refresh, and Seeed lists a full refresh time of approximately 15–20 seconds.
@@ -148,6 +185,8 @@ Color is useful for photo-style content, visual notices, recipes and dashboards 
 **Choose the E1002 if:** you want color in a smaller ePaper terminal and can accept slower full-screen updates.
 
 ## reTerminal E1003: large monochrome touchscreen
+
+For full specifications and purchase options, see the [reTerminal E1003 product page](/products/seeed-reterminal-e1003/).
 
 The **E1003** is the model to consider when touch interaction matters. It has a 10.3-inch monochrome display with 16 grayscale levels, a resolution of 1404 × 1872 and a capacitive touchscreen.
 
@@ -301,14 +340,7 @@ The best model depends on the display behavior you need, not simply on screen si
 | Direct touch interaction | **E1003** | It is the model with a capacitive touchscreen |
 | TRMNL in color | **Check before buying** | E1002 and E1004 are currently monochrome in the TRMNL workflow |
 
-### Our practical recommendation
-
-- **For a simple information board:** start with the E1001.
-- **For a compact color display:** choose the E1002.
-- **For a touch-enabled dashboard:** choose the E1003.
-- **For a large color photo frame or dashboard:** choose the E1004.
-
-If you are building a Home Assistant display, decide first how often the screen needs to change. A monochrome model with partial refresh may feel much more responsive for frequently updated sensor data, while a color model is better for visual content that can remain on screen for longer.
+For Home Assistant projects, decide how often the screen needs to change. A monochrome model with partial refresh is generally more suitable for frequently updated sensor data, while a color model is better for visual content that can remain on screen for longer.
 
 ## Frequently asked questions
 
@@ -339,6 +371,11 @@ Seeed publishes estimates of up to six months for the E1003 and E1004. Actual ru
 ### Is the E1004 a touchscreen?
 
 No. The E1004 has physical touch buttons, but no capacitive touchscreen. Choose the E1003 if you need to interact directly with the display.
+
+## More ESP32 display resources
+
+- [ESP32 touchscreen displays guide](/esp32-touchscreen-displays-guide/)
+- [ESP32 Board & Display Selector](/tools/esp32-touchscreen-selector/)
 
 ## Official Seeed Studio documentation
 
