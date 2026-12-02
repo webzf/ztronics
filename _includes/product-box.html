@@ -24,7 +24,10 @@ Embedded Nerd Product Box v6 Final
       product=product
       commerce=commerce %}
 
-  {% if product.product_id == "guition-jc8048w550" %}
+  {% if product.product_id == "seeed-reterminal-e1001" or product.product_id == "seeed-reterminal-e1002" %}
+    {% include product-specifications.html product=product %}
+    {% include affiliate-disclosure.html commerce=commerce %}
+  {% elsif product.product_id == "guition-jc8048w550" %}
     {% include guition-cross-sell.html product=product %}
     {% include product-specifications.html product=product %}
     {% include buy-buttons.html product=product.product_id %}
