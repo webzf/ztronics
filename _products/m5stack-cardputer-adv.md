@@ -4,6 +4,9 @@ internal_links: false
 title: "M5Stack Cardputer-Adv: Price, Specs & Buying Guide"
 product_verdict: "A capable pocket-sized ESP32-S3 development platform with an integrated keyboard, display, audio, IMU and expansion bus. Best for portable tools and experimentation; the small screen, compact keyboard and separate radio Caps define its limits."
 editorial_review:
+  rating: 9.5
+  best_rating: 10
+  worst_rating: 1
   author: "Embedded Nerd"
   summary: "The M5Stack Cardputer-Adv brings an ESP32-S3, 56-key keyboard, 1.14-inch colour display, microSD, audio hardware, BMI270 IMU and a 14-pin expansion bus into a compact handheld. Its integrated controls make it a versatile starting point for portable interfaces, diagnostics, learning and custom embedded tools without assembling a separate screen and keyboard. The main compromises are the small 240 × 135 display, compact keyboard, 8 MB flash and the need for an optional Cap when LoRa or GNSS is required."
   methodology: "This editorial assessment is based on M5Stack's published specifications, product documentation, schematics and publicly available product information. Embedded Nerd has not physically tested this unit or the linked seller listing. The assessment evaluates the documented hardware and intended use cases, not measured performance or long-term reliability."
