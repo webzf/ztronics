@@ -73,7 +73,8 @@ guition-esp32-s3-4848s040:
 
     aliexpress:
       enabled: true
-      affiliate_url: "https://s.click.aliexpress.com/e/_c3Z73SPr"
+      affiliate_url: "https://s.click.aliexpress.com/e/_c40CEVrr"
+      previous_affiliate_url: "https://s.click.aliexpress.com/e/_c3Z73SPr"
 
   variants:
     with_relays:
@@ -90,7 +91,7 @@ guition-esp32-s3-4848s040:
       availability: "https://schema.org/InStock"
       affiliate_url: "https://s.click.aliexpress.com/e/_c3Z73SPr"
       redirect_url: "/go/hardware/guition-esp32-s3-4848s040-standard/"
-      last_verified: "2026-10-18"
+      last_verified: "2026-12-02"
 
 #----------------
 
