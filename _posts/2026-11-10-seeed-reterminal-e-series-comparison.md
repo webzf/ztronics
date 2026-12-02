@@ -293,7 +293,7 @@ The four models are available from Seeed Studio and, for the E1001 and E1002, Al
 
 *Affiliate disclosure: This page contains affiliate links to Seeed Studio and AliExpress. Embedded Nerd may earn a commission from qualifying purchases made through these links, at no additional cost to you.*
 
-## Buyer feedback: practical points to consider
+## Buyer feedback (E1001 and E1002 only)
 
 The following observations come from customer reviews of the E1001 and E1002 listings. They are **anecdotal buyer feedback, not tests carried out by Embedded Nerd**, and individual results may vary.
 
