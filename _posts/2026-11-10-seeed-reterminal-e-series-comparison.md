@@ -108,6 +108,8 @@ This guide compares the **reTerminal E1001, E1002, E1003 and E1004** using Seeed
 <div class="seeed-series-quick-buy">
   <a class="btn btn--primary" href="{{ site.data.commerce['seeed-reterminal-e1001'].stores.seeed.affiliate_url }}" rel="sponsored nofollow noopener" target="_blank">Buy E1001 · $69</a>
   <a class="btn btn--primary" href="{{ site.data.commerce['seeed-reterminal-e1002'].stores.seeed.affiliate_url }}" rel="sponsored nofollow noopener" target="_blank">Buy E1002 · $99</a>
+  <a class="btn btn--primary" href="https://s.click.aliexpress.com/e/_c3UDm3Up" rel="sponsored nofollow noopener" target="_blank">Buy E1001 on AliExpress · €71.12</a>
+  <a class="btn btn--primary" href="https://s.click.aliexpress.com/e/_c3Yw9NQd" rel="sponsored nofollow noopener" target="_blank">Buy E1002 on AliExpress · €84.80</a>
   <a class="btn btn--primary" href="{{ site.data.commerce['seeed-reterminal-e1003'].stores.seeed.affiliate_url }}" rel="sponsored nofollow noopener" target="_blank">Buy E1003 · $159.90</a>
   <a class="btn btn--primary" href="{{ site.data.commerce['seeed-reterminal-e1004'].stores.seeed.affiliate_url }}" rel="sponsored nofollow noopener" target="_blank">Buy E1004 · $279.90</a>
 </div>
@@ -134,6 +136,19 @@ This guide compares the **reTerminal E1001, E1002, E1003 and E1004** using Seeed
 | Buy | [Seeed · $69](#buy-e1001) | [Seeed · $99](#buy-e1002) | [Seeed · $159.90](#buy-e1003) | [Seeed · $279.90](#buy-e1004) |
 
 **Important:** Refresh times, battery runtimes, dimensions and MSRP are manufacturer-published figures, not independent measurements. Pixel density is calculated from the published diagonal size and resolution; it is an approximate comparison, not a manufacturer-rated value. Weight is not listed in the current family comparison, so it is omitted rather than estimated. Actual results depend on firmware, screen content, refresh frequency, wireless activity and operating conditions. Color models require full-screen refreshes; the monochrome E1001 and E1003 support partial refresh. *For the E1004, Seeed's family overview lists around 20 seconds, while its Arduino cookbook gives a 25–40-second range for six-color panels. The range above reflects this difference between official references.*
+
+## AliExpress prices: E1001 and E1002
+
+I also checked the two smaller models on the Seeedstudio AI Hardware Store on AliExpress on **2 December 2026**. These are the listing prices displayed at the time of checking, not guaranteed prices.
+
+| Model | AliExpress listing price | Shipping displayed separately | AliExpress |
+|---|---:|---:|---|
+| E1001 | **€71.12** | €18.73 | [Check E1001 on AliExpress](https://s.click.aliexpress.com/e/_c3UDm3Up) |
+| E1002 | **€84.80** | €15.78 | [Check E1002 on AliExpress](https://s.click.aliexpress.com/e/_c3Yw9NQd) |
+
+The listing indicated that VAT was included in the displayed item price. Shipping is shown separately and may change with destination, promotions and checkout conditions; import charges or other fees may also apply. Check the final amount at checkout before ordering. Prices can change without notice.
+
+The E1002 listing was lower than its published Seeed MSRP of $99, while the E1001 listing was €71.12 against a published Seeed MSRP of $69. These figures use different currencies and do not include a live currency conversion, so compare the final checkout totals rather than treating the numbers as a direct like-for-like saving.
 
 ## Which reTerminal E Series should you buy? A quick answer
 
@@ -220,6 +235,25 @@ For the complete product review, hardware details and purchase information, see 
 
 **Choose the E1004 if:** screen size and full-color ePaper matter more than touch input or frequent screen updates.
 
+## reTerminal E Series: dashboard and project examples
+
+These photos show examples of information dashboards and a Home Energy interface displayed on a reTerminal E Series device, plus a view of the product packaging.
+
+<figure>
+  <img src="/assets/images/reterminal-e-series-dashboard-weather-calendar.webp" alt="reTerminal E Series ePaper display showing a dashboard with a clock, weather forecast, monthly calendar, train departure times and market data" loading="lazy" decoding="async" style="width: 100%; max-width: 900px; height: auto;">
+  <figcaption>Example of an information dashboard combining weather, calendar, public transport departures and market data.</figcaption>
+</figure>
+
+<figure>
+  <img src="/assets/images/reterminal-e-series-home-energy-dashboard.webp" alt="reTerminal E Series ePaper display showing a Home Energy dashboard with solar generation, battery charge, grid status, voltage, current and daily energy figures" loading="lazy" decoding="async" style="width: 100%; max-width: 900px; height: auto;">
+  <figcaption>Home Energy dashboard with solar, battery and grid information.</figcaption>
+</figure>
+
+<figure>
+  <img src="/assets/images/reterminal-e-series-unboxing.webp" alt="Seeed Studio reTerminal E Series ePaper display and accessories arranged inside the product packaging, with the Quick Start Guide visible" loading="lazy" decoding="async" style="width: 100%; max-width: 700px; height: auto;">
+  <figcaption>reTerminal E Series packaging and included accessories.</figcaption>
+</figure>
+
 ## Where to buy the Seeed reTerminal E Series
 
 The four models are available from the official Seeed Studio store. Use the links below to check current pricing, stock, shipping options and package contents.
@@ -264,6 +298,24 @@ The four models are available from the official Seeed Studio store. Use the link
 </div>
 
 *Affiliate disclosure: These are affiliate links to the official Seeed Studio store. Embedded Nerd may earn a commission from qualifying purchases at no additional cost to you.*
+
+## Buyer feedback: practical points to consider
+
+The following observations come from customer reviews of the E1001 and E1002 listings. They are **anecdotal buyer feedback, not tests carried out by Embedded Nerd**, and individual results may vary.
+
+### E1001
+
+- Buyers report successful use with ESPHome and Home Assistant, including dashboard and information-display projects.
+- One buyer reported battery life of around two days with a five-minute refresh interval, considerably shorter than the manufacturer's “up to three months” estimate. This illustrates how strongly frequent updates can affect runtime; it is not a typical or independently verified result.
+- Some reviews mention firmware setup or Wi-Fi configuration difficulties. Check the latest setup instructions and community examples before purchase.
+
+### E1002
+
+- Buyers generally mention good build quality, straightforward setup and pleasing image quality.
+- One review reports that a full-colour refresh can take around 20–30 seconds, which is consistent with the slower behavior expected from a full-refresh colour ePaper panel.
+- Some buyers describe the colour display as less bright than expected, and one mentions that the buzzer can be noticeably loud.
+
+These reports are useful context, but they should not replace the published specifications or your own assessment of the intended use.
 
 ## Refresh speed: why monochrome and color behave differently
 
