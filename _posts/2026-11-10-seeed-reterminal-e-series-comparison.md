@@ -8,12 +8,11 @@ page_id: article-seeed-reterminal-e-series-comparison
 translation_id: seeed-reterminal-e-series-comparison
 internal_links: true
 excerpt: "Compare all four Seeed reTerminal E Series ePaper displays: E1001, E1002, E1003 and E1004. Check screen size, color, touch, refresh speed, battery and software compatibility."
-image: /assets/images/reterminal-e-series-dashboard-weather-calendar.webp
 show_date: false
 read_time: false
 last_modified_at: 2026-12-02
 header:
-  overlay_image: /assets/images/reterminal-e-series-dashboard-weather-calendar.webp
+  overlay_image: /assets/images/header3.webp
   overlay_filter: 0.5
 categories:
   - Displays
