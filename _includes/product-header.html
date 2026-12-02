@@ -134,6 +134,24 @@
           </a>
           {% endif %}
         </div>
+      {% elsif product.product_id == "seeed-reterminal-e1001" or product.product_id == "seeed-reterminal-e1002" %}
+        {% assign aliexpress_offer = commerce.stores.aliexpress %}
+        <div class="en-product-cta__buttons">
+          {% if aliexpress_offer.enabled and aliexpress_offer.affiliate_url %}
+          <a class="en-buy-button preferred" href="{{ aliexpress_offer.affiliate_url }}" target="_blank" rel="nofollow sponsored noopener">
+            <span class="en-buy-icon"><i class="fas fa-cart-shopping"></i></span>
+            <span class="en-buy-text"><strong>{% if site.active_lang == 'pt' %}Ver oferta na AliExpress{% elsif site.active_lang == 'fr' %}Voir l’offre sur AliExpress{% elsif site.active_lang == 'de' %}Angebot auf AliExpress ansehen{% elsif site.active_lang == 'es' %}Ver oferta en AliExpress{% elsif site.active_lang == 'it' %}Vedi l’offerta su AliExpress{% elsif site.active_lang == 'nl' %}Bekijk aanbod op AliExpress{% elsif site.active_lang == 'pl' %}Zobacz ofertę na AliExpress{% else %}View Offer on AliExpress{% endif %}</strong><small>{{ product.title }}</small></span>
+            <span class="en-buy-arrow"><i class="fas fa-chevron-right"></i></span>
+          </a>
+          {% endif %}
+          {% if store.enabled and store_url %}
+          <a class="en-buy-button" href="{{ store_url }}" target="_blank" rel="nofollow sponsored noopener">
+            <span class="en-buy-icon"><i class="fas fa-store"></i></span>
+            <span class="en-buy-text"><strong>{% if site.active_lang == 'pt' %}Comprar na Seeed Studio{% elsif site.active_lang == 'fr' %}Acheter chez Seeed Studio{% elsif site.active_lang == 'de' %}Bei Seeed Studio kaufen{% elsif site.active_lang == 'es' %}Comprar en Seeed Studio{% elsif site.active_lang == 'it' %}Acquista su Seeed Studio{% elsif site.active_lang == 'nl' %}Kopen bij Seeed Studio{% elsif site.active_lang == 'pl' %}Kup w Seeed Studio{% else %}Buy from Seeed Studio{% endif %}</strong><small>{{ product.title }}</small></span>
+            <span class="en-buy-arrow"><i class="fas fa-chevron-right"></i></span>
+          </a>
+          {% endif %}
+        </div>
       {% elsif product.product_id == "seeed-xiao-esp32s3" %}
         <div class="en-product-cta__buttons">
           <a class="en-buy-button preferred" href="/go/hardware/seeed-xiao-esp32s3/" target="_blank" rel="nofollow sponsored noopener">
