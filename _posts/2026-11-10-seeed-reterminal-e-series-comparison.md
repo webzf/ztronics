@@ -103,7 +103,7 @@ The main decision is not simply which model has the biggest screen. You also nee
 
 This guide compares the **reTerminal E1001, E1002, E1003 and E1004** using Seeed Studio's published specifications and documentation.
 
-<small>**Updated: 2 December 2026.** Seeed Studio's published MSRPs were checked on 1 December; AliExpress listing prices were checked on 2 December 2026.</small>
+<small>**Updated: 2 December 2026.** Seeed Studio's published MSRPs are shown in US dollars (USD).</small>
 
 <div class="seeed-series-quick-buy">
   <a class="btn btn--primary" href="/products/seeed-reterminal-e1001/">View E1001 product</a>
@@ -122,7 +122,7 @@ This guide compares the **reTerminal E1001, E1002, E1003 and E1004** using Seeed
 | Resolution | 800 × 480 | 800 × 480 | 1404 × 1872 | 1200 × 1600 |
 | Pixel density (calculated) | ≈124 ppi | ≈128 ppi | ≈227 ppi | ≈150 ppi |
 | Dimensions (manufacturer) | 176 × 120 × 53 mm (with stand) | 176 × 120 × 53 mm (with stand) | 224 × 187 × 18.6 mm | 376 × 311 × 40 mm |
-| Published MSRP (USD) | $69.00 | $99.00 | $159.90 | $279.90 |
+| Published MSRP (USD) | US$69.00 | US$99.00 | US$159.90 | US$279.90 |
 | Display technology | Monochrome ePaper | E Ink Spectra 6 color | Monochrome ePaper | E Ink Spectra 6 color |
 | Grayscale / color | 4-level grayscale | 6 colors | 16-level grayscale | 6 colors |
 | Partial refresh | Yes | No | Yes | No |
@@ -133,22 +133,10 @@ This guide compares the **reTerminal E1001, E1002, E1003 and E1004** using Seeed
 | Processor | ESP32-S3 | ESP32-S3 | ESP32-S3 | ESP32-S3 |
 | PSRAM / Flash | 8 MB / 32 MB | 8 MB / 32 MB | 8 MB / 32 MB | 8 MB / 32 MB |
 | Wireless | Wi-Fi 2.4 GHz + Bluetooth 5.0 | Wi-Fi 2.4 GHz + Bluetooth 5.0 | Wi-Fi 2.4 GHz + Bluetooth 5.0 | Wi-Fi 2.4 GHz + Bluetooth 5.0 |
-| Buy | [Seeed · $69](#buy-e1001) | [Seeed · $99](#buy-e1002) | [Seeed · $159.90](#buy-e1003) | [Seeed · $279.90](#buy-e1004) |
+| Product page | [E1001](#buy-e1001) | [E1002](#buy-e1002) | [E1003](#buy-e1003) | [E1004](#buy-e1004) |
 
 **Important:** Refresh times, battery runtimes, dimensions and MSRP are manufacturer-published figures, not independent measurements. Pixel density is calculated from the published diagonal size and resolution; it is an approximate comparison, not a manufacturer-rated value. Weight is not listed in the current family comparison, so it is omitted rather than estimated. Actual results depend on firmware, screen content, refresh frequency, wireless activity and operating conditions. Color models require full-screen refreshes; the monochrome E1001 and E1003 support partial refresh. *For the E1004, Seeed's family overview lists around 20 seconds, while its Arduino cookbook gives a 25–40-second range for six-color panels. The range above reflects this difference between official references.*
 
-## AliExpress prices: E1001 and E1002
-
-I also checked the two smaller models on the Seeedstudio AI Hardware Store on AliExpress on **2 December 2026**. These are the listing prices displayed at the time of checking, not guaranteed prices.
-
-| Model | AliExpress listing price | Shipping displayed separately | AliExpress |
-|---|---:|---:|---|
-| E1001 | **€71.12** | €18.73 | [Check E1001 on AliExpress](https://s.click.aliexpress.com/e/_c3UDm3Up) |
-| E1002 | **€84.80** | €15.78 | [Check E1002 on AliExpress](https://s.click.aliexpress.com/e/_c3Yw9NQd) |
-
-The listing indicated that VAT was included in the displayed item price. Shipping is shown separately and may change with destination, promotions and checkout conditions; import charges or other fees may also apply. Check the final amount at checkout before ordering. Prices can change without notice.
-
-The E1002 listing was lower than its published Seeed MSRP of $99, while the E1001 listing was €71.12 against a published Seeed MSRP of $69. These figures use different currencies and do not include a live currency conversion, so compare the final checkout totals rather than treating the numbers as a direct like-for-like saving.
 
 ## What is shared across the reTerminal E Series?
 
