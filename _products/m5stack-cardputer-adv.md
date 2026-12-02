@@ -1,12 +1,9 @@
 ---
 layout: product
 internal_links: false
-title: "M5Stack Cardputer-Adv: ESP32-S3 Specs, Kits & Buying Guide"
+title: "M5Stack Cardputer-Adv: Price, Specs & Buying Guide"
 product_verdict: "A capable pocket-sized ESP32-S3 development platform with an integrated keyboard, display, audio, IMU and expansion bus. Best for portable tools and experimentation; the small screen, compact keyboard and separate radio Caps define its limits."
 editorial_review:
-  rating: 9.5
-  best_rating: 10
-  worst_rating: 1
   author: "Embedded Nerd"
   summary: "The M5Stack Cardputer-Adv brings an ESP32-S3, 56-key keyboard, 1.14-inch colour display, microSD, audio hardware, BMI270 IMU and a 14-pin expansion bus into a compact handheld. Its integrated controls make it a versatile starting point for portable interfaces, diagnostics, learning and custom embedded tools without assembling a separate screen and keyboard. The main compromises are the small 240 × 135 display, compact keyboard, 8 MB flash and the need for an optional Cap when LoRa or GNSS is required."
   methodology: "This editorial assessment is based on M5Stack's published specifications, product documentation, schematics and publicly available product information. Embedded Nerd has not physically tested this unit or the linked seller listing. The assessment evaluates the documented hardware and intended use cases, not measured performance or long-term reliability."
@@ -19,9 +16,9 @@ editorial_review:
     - "The 240 × 135 display and compact keyboard limit more demanding interfaces and extended typing"
     - "Standalone Cardputer-Adv has no built-in LoRa or GNSS; compatible expansion hardware is required"
     - "8 MB flash can constrain larger firmware and assets"
-    - "Published battery capacity is inconsistent between the latest documentation and the official store listing"
-seo_title: "M5Stack Cardputer-Adv: Price, Specs & Where to Buy"
-seo_description: "M5Stack Cardputer-Adv price, ESP32-S3 specs, differences vs Cardputer v1.1, LoRa and CC1101/NFC Caps, and where to buy."
+    - "M5Stack’s current documentation lists a 1500 mAh battery"
+seo_title: "M5Stack Cardputer-Adv Price & Specs | Buying Guide"
+seo_description: "Compare the M5Stack Cardputer-Adv at US$29.90, its 1.14-inch ESP32-S3 display, expansion options and Meshtastic kit."
 page_id: product-m5stack-cardputer-adv
 product_id: m5stack-cardputer-adv
 category: Development Boards
@@ -81,7 +78,7 @@ specifications:
   - name: Infrared
     value: "Built-in IR emitter"
   - name: Battery
-    value: "1500 mAh in the latest documentation revision; official store listing still shows 1750 mAh"
+    value: "1500 mAh (current official documentation)"
   - name: Dimensions
     value: "84.0 × 54.0 × 19.6 mm"
   - name: Weight
@@ -114,7 +111,9 @@ The standalone Cardputer-Adv does **not** include a LoRa radio. For LoRa or Mesh
 
 ## Where to buy the M5Stack Cardputer-Adv
 
-The AliExpress purchase button links to the affiliate offer supplied for this product. Before checkout, confirm that the selected option is the **standalone Cardputer-Adv** and not a bundle with the Cap LoRa-1262 or the complete Cardputer Mesh Kit.
+The official M5Stack store lists the Cardputer-Adv at **US$29.90**. This is the manufacturer’s current reference price; the AliExpress affiliate listing may vary by seller, destination, shipping and VAT. Confirm that the selected option is the **standalone Cardputer-Adv**, not a Cap or Mesh Kit.
+
+**Price checked on 2 December 2026.** [Check the official M5Stack price and stock](https://shop.m5stack.com/products/m5stack-cardputer-adv-version-esp32-s3). Compare the final checkout total before buying.
 
 *Affiliate disclosure: some links on this page may be affiliate links. If you buy through them, Embedded Nerd may earn a commission at no extra cost to you.*
 
@@ -122,8 +121,8 @@ The AliExpress purchase button links to the affiliate offer supplied for this pr
 
 | If you want to… | Choose | Why |
 |---|---|---|
-| Learn ESP32, prototype or build a pocket tool | **Cardputer-Adv (board only)** | The most direct and least expensive way to get the keyboard, screen and ESP32-S3 platform |
-| Run Meshtastic or experiment with LoRa | **Cardputer Mesh Kit** or ADV + Cap LoRa-1262 | The LoRa radio and GNSS are on the Cap, not on the standalone handheld |
+| Learn ESP32, prototype or build a pocket tool | **Cardputer-Adv (board only)** | Official reference price: US$29.90; compare seller total at checkout |
+| Run Meshtastic or experiment with LoRa | **Cardputer Mesh Kit** or ADV + Cap LoRa-1262 | The radio and GNSS are on the Cap, not the handheld; [buy the Mesh Kit](/go/hardware/m5stack-cardputer-mesh-kit/) for the matched bundle |
 | Experiment with sub-GHz radio and NFC | **Cardputer-Adv + Cap CC1101 & NFC** | Adds the CC1101 transceiver and NFC hardware |
 | Add sensors or peripherals | **Cardputer-Adv + compatible Grove/EXT modules** | Uses the built-in Grove connector and 14-pin expansion bus |
 
@@ -149,16 +148,14 @@ The AliExpress purchase button links to the affiliate offer supplied for this pr
 | Headphone output | 3.5 mm jack |
 | Infrared | IR emitter |
 | Expansion ports | HY2.0-4P Grove + EXT 2.54-14P |
-| Battery | 1500 mAh in latest documentation revision; store listing still states 1750 mAh |
+| Battery | 1500 mAh (current official documentation) |
 | Dimensions | 84.0 × 54.0 × 19.6 mm |
 | Weight | 81 g |
 | Operating temperature | 0–40 °C |
 
 ### A note about the battery specification
 
-There is a discrepancy in M5Stack's own material. The Cardputer-Adv documentation includes a version-change note dated **13 July 2026** stating that the battery capacity changed from 1750 mAh to **1500 mAh**. However, the official store listing still displays 1750 mAh.
-
-For that reason, this page reports the latest documentation revision and flags the store discrepancy rather than presenting the capacity as settled for every unit. Check the seller's hardware revision and package details before purchase.
+M5Stack’s current product documentation and store listing specify a **1500 mAh** battery. The documentation records a change from 1750 mAh to 1500 mAh on 13 July 2026. Check the seller’s hardware revision when ordering older stock.
 
 ## Cardputer-Adv vs Cardputer v1.1
 
@@ -204,7 +201,7 @@ This Cap adds a CC1101 sub-GHz transceiver and NFC functionality. It is intended
 
 A small carry case can help protect the keyboard and screen when the Cardputer is in a bag. It is an optional convenience accessory rather than a requirement for operation.
 
-For the Cap LoRa-1262, an AliExpress listing identified as the M5Stack Cap LoRa-1262 for Cardputer-Adv is available [here](https://pt.aliexpress.com/item/1005012064723771.html). Check the seller, exact Cap model and included antenna before ordering; this is a marketplace listing, not an Embedded Nerd-verified hands-on purchase. We could not confirm a matching AliExpress listing for the Cap CC1101 & NFC, so no marketplace link is provided for that accessory.
+M5Stack lists the Cap LoRa-1262 at **US$14.50** and the Cap CC1101 & NFC at **US$18.95** on its official store. A standalone affiliate link for either Cap has not yet been verified, so use the [complete Cardputer Mesh Kit affiliate offer](/go/hardware/m5stack-cardputer-mesh-kit/) only if you want the full bundle. Check the official [Cardputer-Adv accessories collection](https://shop.m5stack.com/collections/for-cardputer-adv) for current stock. No verified affiliate offer for a purpose-made case is available yet.
 
 ## What can you build with the Cardputer-Adv?
 
@@ -238,7 +235,35 @@ The official documentation includes a pin map, schematics, Arduino quick-start m
 - **Battery-life depends on workload:** display brightness, Wi-Fi, audio, peripherals and firmware all affect runtime. Do not assume a fixed operating time from capacity alone.
 - **Battery listing discrepancy:** the latest documentation revision says 1500 mAh, while the official store listing still says 1750 mAh.
 
+## What to buy with the Cardputer-Adv
+
+For a practical first setup, consider a **32 GB or smaller microSDHC card formatted as FAT32**, a USB-C data cable, and compatible HY2.0-4P Grove modules. A protective case is optional; check the exact Cardputer-Adv dimensions (84 × 54 × 19.6 mm) and keyboard access before ordering. The Mesh Kit includes its LoRa antenna; if buying a separate Cap, confirm the antenna connector and regional frequency band.
+
 ## Frequently asked questions
+
+### What size is the Cardputer-Adv screen?
+
+The Cardputer-Adv has a **1.14-inch ST7789V2 LCD with 240 × 135 pixels**.
+
+### What microSD card size does the Cardputer-Adv support?
+
+M5Stack specifies a microSD slot but does not publish a maximum capacity. A **32 GB or smaller SDHC card formatted as FAT32** is a conservative recommendation, not a confirmed hardware limit; larger cards should be tested with the intended firmware.
+
+### Does the Cardputer-Adv have PSRAM?
+
+M5Stack’s published specifications list **8 MB flash** and do not list PSRAM. Seller claims of 8 MB PSRAM should not be treated as confirmed; flash and PSRAM are different memory types.
+
+### How long does the Cardputer-Adv battery last?
+
+M5Stack does not publish a guaranteed runtime. Battery life depends on display brightness, Wi-Fi/Bluetooth use, audio, SD-card access, firmware and attached modules.
+
+### Can I connect an external display to the Cardputer-Adv?
+
+A compatible SPI display can be connected through the 14-pin EXT expansion bus with suitable wiring and firmware. This is a DIY connection, not a plug-and-play video output.
+
+### Which Caps and modules are compatible with the Cardputer-Adv?
+
+The documented expansion interfaces are the **EXT 2.54-14P bus** and **HY2.0-4P Grove port**. The Cap LoRa-1262 and Cap CC1101 & NFC are examples; check pinout, voltage, frequency and software compatibility for other modules.
 
 ### What is the difference between the Cardputer and Cardputer-Adv?
 
@@ -270,3 +295,18 @@ If you specifically want LoRa, GNSS and Meshtastic in a matched bundle, read the
 - [M5Stack Cardputer-Adv launch article](https://shop.m5stack.com/blogs/news/m5stack-launches-cardputer-adv-upgraded-card-sized-computer-for-rapid-iot-development)
 
 *Editorial note: This is a documentation-based product guide, not a hands-on review. Product images are supplied listing/manufacturer visuals, not photographs taken during an Embedded Nerd hands-on test. Prices, availability, accessory compatibility and hardware revisions can change; verify the exact seller option before ordering.*
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type":"Question","name":"What size is the Cardputer-Adv screen?","acceptedAnswer":{"@type":"Answer","text":"The Cardputer-Adv has a 1.14-inch ST7789V2 LCD with 240 × 135 pixels."}},
+    {"@type":"Question","name":"What microSD card size does the Cardputer-Adv support?","acceptedAnswer":{"@type":"Answer","text":"M5Stack specifies a microSD slot but does not publish a maximum capacity. A 32 GB or smaller SDHC card formatted as FAT32 is a conservative recommendation, not a confirmed hardware limit."}},
+    {"@type":"Question","name":"Does the Cardputer-Adv have PSRAM?","acceptedAnswer":{"@type":"Answer","text":"M5Stack’s published specifications list 8 MB flash and do not list PSRAM."}},
+    {"@type":"Question","name":"How long does the Cardputer-Adv battery last?","acceptedAnswer":{"@type":"Answer","text":"M5Stack does not publish a guaranteed runtime. Battery life depends on display brightness, wireless use, audio, storage access, firmware and attached modules."}},
+    {"@type":"Question","name":"Can I connect an external display to the Cardputer-Adv?","acceptedAnswer":{"@type":"Answer","text":"A compatible SPI display can be connected through the 14-pin EXT expansion bus with suitable wiring and firmware. This is a DIY connection, not a plug-and-play video output."}},
+    {"@type":"Question","name":"Which Caps and modules are compatible with the Cardputer-Adv?","acceptedAnswer":{"@type":"Answer","text":"The documented expansion interfaces are the EXT 2.54-14P bus and HY2.0-4P Grove port. The Cap LoRa-1262 and Cap CC1101 & NFC are examples; check pinout, voltage, frequency and software compatibility for other modules."}}
+  ]
+}
+</script>
