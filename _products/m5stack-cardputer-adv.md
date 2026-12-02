@@ -100,6 +100,12 @@ The **M5Stack Cardputer-Adv** is a card-sized computer built around the ESP32-S3
 
 It is more than a tiny ESP32 development board: the screen, keyboard, speaker, microphone and battery make it useful for building self-contained handheld tools and interfaces without wiring a separate display and input devices.
 
+<div class="notice notice--info">
+<strong>Want Meshtastic? Get the Mesh Kit.</strong> The standalone Cardputer-Adv does not include LoRa. The <a href="/go/hardware/m5stack-cardputer-mesh-kit/" rel="nofollow sponsored">Cardputer Mesh Kit affiliate offer</a> combines the handheld with the LoRa-1262 Cap and antenna.
+</div>
+
+<p><strong>Official price reference: US$29.90</strong> · <a href="/go/hardware/m5stack-cardputer-adv/" rel="nofollow sponsored">Check the Cardputer-Adv AliExpress offer</a> · <em>Price checked 2 December 2026; final seller and delivery price may vary.</em></p>
+
 The standalone Cardputer-Adv does **not** include a LoRa radio. For LoRa or Meshtastic, you need a compatible Cap or the complete [Cardputer Mesh Kit](/products/m5stack-cardputer-mesh-kit/). If you prefer a finished handheld with LoRa and GNSS already integrated rather than an ESP32-S3 development platform with an add-on, compare the [Seeed Wio Tracker L1 Pro](/products/seeed-wio-tracker-l1-pro/); it is sold in separate Meshtastic and MeshCore editions. See the [LoRa & Wireless Devices category](/products/lora-wireless/) for more compatible hardware and mesh-network options.
 
 
@@ -121,10 +127,10 @@ The official M5Stack store lists the Cardputer-Adv at **US$29.90**. This is the 
 
 | If you want to… | Choose | Why |
 |---|---|---|
-| Learn ESP32, prototype or build a pocket tool | **Cardputer-Adv (board only)** | Official reference price: US$29.90; compare seller total at checkout |
+| Learn ESP32, prototype or build a pocket tool | **Cardputer-Adv (board only)** | Official reference price: US$29.90; [check the AliExpress affiliate offer](/go/hardware/m5stack-cardputer-adv/) |
 | Run Meshtastic or experiment with LoRa | **Cardputer Mesh Kit** or ADV + Cap LoRa-1262 | The radio and GNSS are on the Cap, not the handheld; [buy the Mesh Kit](/go/hardware/m5stack-cardputer-mesh-kit/) for the matched bundle |
-| Experiment with sub-GHz radio and NFC | **Cardputer-Adv + Cap CC1101 & NFC** | Adds the CC1101 transceiver and NFC hardware |
-| Add sensors or peripherals | **Cardputer-Adv + compatible Grove/EXT modules** | Uses the built-in Grove connector and 14-pin expansion bus |
+| Experiment with sub-GHz radio and NFC | **Cardputer-Adv + Cap CC1101 & NFC** | Adds the CC1101 transceiver and NFC hardware; [check the official accessories listing](https://shop.m5stack.com/collections/for-cardputer-adv) |
+| Add sensors or peripherals | **Cardputer-Adv + compatible Grove/EXT modules** | Uses the built-in Grove connector and 14-pin expansion bus; [browse official M5Stack accessories](https://shop.m5stack.com/collections/accessories) |
 
 **Buying tip:** if Meshtastic is your main reason for buying, choose the complete [Cardputer Mesh Kit](/products/m5stack-cardputer-mesh-kit/) rather than assuming that the standalone ADV includes the radio or the kit's device-registration eligibility.
 
