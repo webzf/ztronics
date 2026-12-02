@@ -106,10 +106,10 @@ This guide compares the **reTerminal E1001, E1002, E1003 and E1004** using Seeed
 <small>**Updated: 2 December 2026.** Seeed Studio's published MSRPs are shown in US dollars (USD).</small>
 
 <div class="seeed-series-quick-buy">
-  <a class="btn btn--primary" href="/products/seeed-reterminal-e1001/">View E1001 product</a>
-  <a class="btn btn--primary" href="/products/seeed-reterminal-e1002/">View E1002 product</a>
-  <a class="btn btn--primary" href="/products/seeed-reterminal-e1003/">View E1003 product</a>
-  <a class="btn btn--primary" href="/products/seeed-reterminal-e1004/">View E1004 product</a>
+  <a class="btn btn--primary" href="/products/seeed-reterminal-e1001/">reTerminal E1001</a>
+  <a class="btn btn--primary" href="/products/seeed-reterminal-e1002/">reTerminal E1002</a>
+  <a class="btn btn--primary" href="/products/seeed-reterminal-e1003/">reTerminal E1003</a>
+  <a class="btn btn--primary" href="/products/seeed-reterminal-e1004/">reTerminal E1004</a>
 </div>
 
 <small>Affiliate disclosure: this page contains affiliate links to Seeed Studio and AliExpress. Embedded Nerd may earn a commission from qualifying purchases at no additional cost to you.</small>
@@ -148,7 +148,7 @@ The common platform also means that the same broad development options are avail
 
 ## reTerminal E1001: compact monochrome ePaper
 
-For full specifications and purchase options, see the [reTerminal E1001 product page](/products/seeed-reterminal-e1001/).
+For full specifications and purchase options, see the [reTerminal E1001](/products/seeed-reterminal-e1001/).
 
 The **E1001** is the straightforward option for text-heavy information boards, calendars, simple dashboards and status displays.
 
@@ -164,7 +164,7 @@ Its 7.5-inch monochrome panel has a resolution of 800 × 480 and supports four g
 
 ## reTerminal E1002: compact full-color ePaper
 
-For full specifications and purchase options, see the [reTerminal E1002 product page](/products/seeed-reterminal-e1002/).
+For full specifications and purchase options, see the [reTerminal E1002](/products/seeed-reterminal-e1002/).
 
 The **E1002** keeps a similar compact format but replaces the monochrome panel with a 7.3-inch E Ink Spectra 6 full-color display. Its resolution is 800 × 480.
 
@@ -180,7 +180,7 @@ Color is useful for photo-style content, visual notices, recipes and dashboards 
 
 ## reTerminal E1003: large monochrome touchscreen
 
-For full specifications and purchase options, see the [reTerminal E1003 product page](/products/seeed-reterminal-e1003/).
+For full specifications and purchase options, see the [reTerminal E1003](/products/seeed-reterminal-e1003/).
 
 The **E1003** is the model to consider when touch interaction matters. It has a 10.3-inch monochrome display with 16 grayscale levels, a resolution of 1404 × 1872 and a capacitive touchscreen.
 
@@ -210,7 +210,7 @@ The E1004 **does not have a capacitive touchscreen**. It has physical touch butt
 - No capacitive touchscreen; physical touch buttons
 - 5000 mAh battery; manufacturer estimate of up to 6 months
 
-For the complete product review, hardware details and purchase information, see the [Embedded Nerd reTerminal E1004 product page](/products/seeed-reterminal-e1004/).
+For the complete product review, hardware details and purchase information, see the [reTerminal E1004](/products/seeed-reterminal-e1004/).
 
 **Choose the E1004 if:** screen size and full-color ePaper matter more than touch input or frequent screen updates.
 
@@ -241,22 +241,22 @@ The four models are available from Seeed Studio and, for the E1001 and E1002, Al
   <div class="seeed-series-product" id="buy-e1001">
     <h3>reTerminal E1001</h3>
     <p>7.5-inch monochrome ePaper with partial refresh.</p>
-    <a class="btn btn--primary" href="/products/seeed-reterminal-e1001/">View E1001 product</a>
+    <a class="btn btn--primary" href="/products/seeed-reterminal-e1001/">reTerminal E1001</a>
   </div>
   <div class="seeed-series-product" id="buy-e1002">
     <h3>reTerminal E1002</h3>
     <p>7.3-inch Spectra 6 full-color ePaper display.</p>
-    <a class="btn btn--primary" href="/products/seeed-reterminal-e1002/">View E1002 product</a>
+    <a class="btn btn--primary" href="/products/seeed-reterminal-e1002/">reTerminal E1002</a>
   </div>
   <div class="seeed-series-product" id="buy-e1003">
     <h3>reTerminal E1003</h3>
     <p>10.3-inch monochrome ePaper with capacitive touchscreen.</p>
-    <a class="btn btn--primary" href="/products/seeed-reterminal-e1003/">View E1003 product</a>
+    <a class="btn btn--primary" href="/products/seeed-reterminal-e1003/">reTerminal E1003</a>
   </div>
   <div class="seeed-series-product" id="buy-e1004">
     <h3>reTerminal E1004</h3>
     <p>13.3-inch Spectra 6 full-color ePaper display.</p>
-    <a class="btn btn--primary" href="/products/seeed-reterminal-e1004/">View E1004 product</a>
+    <a class="btn btn--primary" href="/products/seeed-reterminal-e1004/">reTerminal E1004</a>
   </div>
 </div>
 
