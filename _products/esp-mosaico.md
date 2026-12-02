@@ -223,7 +223,7 @@ If the ESP-Mosaico is outside your budget, compare the [Waveshare ESP32-S3 AMOLE
 
 | Board | Where to buy | Main trade-off |
 |---|---:|---|---|
-| **Waveshare ESP32-S3-Touch-AMOLED-2.16** | [Check AliExpress offer](/go/hardware/waveshare-esp32-s3-touch-amoled-2-16/){: rel="sponsored nofollow"} · [Waveshare product page](https://www.waveshare.com/esp32-s3-touch-amoled-2.16.htm) | Dual-core ESP32-S3 and 8 MB PSRAM, but no ESP-Mosaico modular ecosystem |
+| **Waveshare ESP32-S3-Touch-AMOLED-2.16** | [Check AliExpress offer](/go/hardware/waveshare-esp32-s3-touch-amoled-2-16/){: rel="sponsored nofollow"} · [Embedded Nerd product page](/products/waveshare-esp32-s3-touch-amoled-2-16/) | Dual-core ESP32-S3 and 8 MB PSRAM, but no ESP-Mosaico modular ecosystem |
 | **Waveshare ESP32-C6-Touch-AMOLED-2.16** | [Check AliExpress offer](/go/hardware/waveshare-esp32-c6-touch-amoled-2-16/){: rel="sponsored nofollow"} · [Product details](/products/waveshare-esp32-c6-touch-amoled-2-16/) | Single-core C6 with Wi-Fi 6 and 802.15.4; no external PSRAM listed |
 
 Both AliExpress links are affiliate links supplied for the respective listings. Check the seller’s current listing, selected battery option, shipping and final checkout details before ordering.
