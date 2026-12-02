@@ -1039,6 +1039,12 @@ seeed-reterminal-e1001:
       product_url: "https://www.seeedstudio.com/reTerminal-E1001-p-6534.html"
       affiliate_url: "https://www.seeedstudio.com/reTerminal-E1001-p-6534.html?sensecap_affiliate=3jSyuVk&referring_service=link"
 
+    aliexpress:
+      enabled: true
+      affiliate: true
+      product_url: "https://s.click.aliexpress.com/e/_c3UDm3Up"
+      affiliate_url: "https://s.click.aliexpress.com/e/_c3UDm3Up"
+
 #----------------
 
 seeed-reterminal-e1002:
@@ -1062,6 +1068,12 @@ seeed-reterminal-e1002:
       affiliate: true
       product_url: "https://www.seeedstudio.com/reTerminal-E1002-p-6533.html"
       affiliate_url: "https://www.seeedstudio.com/reTerminal-E1002-p-6533.html?sensecap_affiliate=3jSyuVk&referring_service=link"
+
+    aliexpress:
+      enabled: true
+      affiliate: true
+      product_url: "https://s.click.aliexpress.com/e/_c3Yw9NQd"
+      affiliate_url: "https://s.click.aliexpress.com/e/_c3Yw9NQd"
 
 #----------------
 
