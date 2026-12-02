@@ -235,6 +235,25 @@ For the complete product review, hardware details and purchase information, see 
 
 **Choose the E1004 if:** screen size and full-color ePaper matter more than touch input or frequent screen updates.
 
+## reTerminal E Series: dashboard and project examples
+
+These photos show examples of information dashboards and a Home Energy interface displayed on a reTerminal E Series device, plus a view of the product packaging.
+
+<figure>
+  <img src="/assets/images/reterminal-e-series-dashboard-weather-calendar.webp" alt="reTerminal E Series ePaper display showing a dashboard with a clock, weather forecast, monthly calendar, train departure times and market data" loading="lazy" decoding="async" style="width: 100%; max-width: 900px; height: auto;">
+  <figcaption>Example of an information dashboard combining weather, calendar, public transport departures and market data.</figcaption>
+</figure>
+
+<figure>
+  <img src="/assets/images/reterminal-e-series-home-energy-dashboard.webp" alt="reTerminal E Series ePaper display showing a Home Energy dashboard with solar generation, battery charge, grid status, voltage, current and daily energy figures" loading="lazy" decoding="async" style="width: 100%; max-width: 900px; height: auto;">
+  <figcaption>Home Energy dashboard with solar, battery and grid information.</figcaption>
+</figure>
+
+<figure>
+  <img src="/assets/images/reterminal-e-series-unboxing.webp" alt="Seeed Studio reTerminal E Series ePaper display and accessories arranged inside the product packaging, with the Quick Start Guide visible" loading="lazy" decoding="async" style="width: 100%; max-width: 700px; height: auto;">
+  <figcaption>reTerminal E Series packaging and included accessories.</figcaption>
+</figure>
+
 ## Where to buy the Seeed reTerminal E Series
 
 The four models are available from the official Seeed Studio store. Use the links below to check current pricing, stock, shipping options and package contents.
