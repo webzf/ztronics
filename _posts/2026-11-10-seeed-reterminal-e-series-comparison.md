@@ -10,7 +10,7 @@ internal_links: true
 excerpt: "Compare all four Seeed reTerminal E Series ePaper displays: E1001, E1002, E1003 and E1004. Check screen size, color, touch, refresh speed, battery and software compatibility."
 show_date: false
 read_time: false
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-02
 header:
   overlay_image: /assets/images/header3.webp
   overlay_filter: 0.5
@@ -103,16 +103,18 @@ The main decision is not simply which model has the biggest screen. You also nee
 
 This guide compares the **reTerminal E1001, E1002, E1003 and E1004** using Seeed Studio's published specifications and documentation.
 
-<small>**Updated: 1 December 2026.** Prices below are Seeed Studio's published MSRPs checked on this date; checkout prices, promotions, shipping and taxes may differ.</small>
+<small>**Updated: 2 December 2026.** Seeed Studio's published MSRPs were checked on 1 December; AliExpress listing prices were checked on 2 December 2026.</small>
 
 <div class="seeed-series-quick-buy">
-  <a class="btn btn--primary" href="{{ site.data.commerce['seeed-reterminal-e1001'].stores.seeed.affiliate_url }}" rel="sponsored nofollow noopener" target="_blank">Buy E1001 · $69</a>
-  <a class="btn btn--primary" href="{{ site.data.commerce['seeed-reterminal-e1002'].stores.seeed.affiliate_url }}" rel="sponsored nofollow noopener" target="_blank">Buy E1002 · $99</a>
-  <a class="btn btn--primary" href="https://s.click.aliexpress.com/e/_c3UDm3Up" rel="sponsored nofollow noopener" target="_blank">Buy E1001 on AliExpress · €71.12</a>
-  <a class="btn btn--primary" href="https://s.click.aliexpress.com/e/_c3Yw9NQd" rel="sponsored nofollow noopener" target="_blank">Buy E1002 on AliExpress · €84.80</a>
-  <a class="btn btn--primary" href="{{ site.data.commerce['seeed-reterminal-e1003'].stores.seeed.affiliate_url }}" rel="sponsored nofollow noopener" target="_blank">Buy E1003 · $159.90</a>
-  <a class="btn btn--primary" href="{{ site.data.commerce['seeed-reterminal-e1004'].stores.seeed.affiliate_url }}" rel="sponsored nofollow noopener" target="_blank">Buy E1004 · $279.90</a>
+  <a class="btn btn--primary" href="{{ site.data.commerce['seeed-reterminal-e1001'].stores.seeed.affiliate_url }}" rel="sponsored nofollow noopener" target="_blank">E1001 · Seeed · $69</a>
+  <a class="btn btn--primary" href="https://s.click.aliexpress.com/e/_c3UDm3Up" rel="sponsored nofollow noopener" target="_blank">E1001 · AliExpress · €71.12</a>
+  <a class="btn btn--primary" href="{{ site.data.commerce['seeed-reterminal-e1002'].stores.seeed.affiliate_url }}" rel="sponsored nofollow noopener" target="_blank">E1002 · Seeed · $99</a>
+  <a class="btn btn--primary" href="https://s.click.aliexpress.com/e/_c3Yw9NQd" rel="sponsored nofollow noopener" target="_blank">E1002 · AliExpress · €84.80</a>
+  <a class="btn btn--primary" href="{{ site.data.commerce['seeed-reterminal-e1003'].stores.seeed.affiliate_url }}" rel="sponsored nofollow noopener" target="_blank">E1003 · Seeed · $159.90</a>
+  <a class="btn btn--primary" href="{{ site.data.commerce['seeed-reterminal-e1004'].stores.seeed.affiliate_url }}" rel="sponsored nofollow noopener" target="_blank">E1004 · Seeed · $279.90</a>
 </div>
+
+<small>Affiliate disclosure: this page contains affiliate links to Seeed Studio and AliExpress. Embedded Nerd may earn a commission from qualifying purchases at no additional cost to you.</small>
 
 ## Quick comparison: E1001 vs E1002 vs E1003 vs E1004
 
@@ -149,15 +151,6 @@ I also checked the two smaller models on the Seeedstudio AI Hardware Store on Al
 The listing indicated that VAT was included in the displayed item price. Shipping is shown separately and may change with destination, promotions and checkout conditions; import charges or other fees may also apply. Check the final amount at checkout before ordering. Prices can change without notice.
 
 The E1002 listing was lower than its published Seeed MSRP of $99, while the E1001 listing was €71.12 against a published Seeed MSRP of $69. These figures use different currencies and do not include a live currency conversion, so compare the final checkout totals rather than treating the numbers as a direct like-for-like saving.
-
-## Which reTerminal E Series should you buy? A quick answer
-
-- **E1001:** lowest-cost monochrome model for text and frequently updated status information.
-- **E1002:** compact full-color model when color matters more than refresh speed.
-- **E1003:** sharpest panel and the only capacitive touchscreen in the family.
-- **E1004:** largest full-color panel for photo frames and information boards.
-
-The E1003 stands out on pixel density at approximately 227 ppi, compared with about 124–150 ppi for the other models. For Home Assistant dashboards that update often, the E1001 or E1003 are generally the more responsive choices because they support partial refresh.
 
 ## What is shared across the reTerminal E Series?
 
@@ -256,13 +249,13 @@ These photos show examples of information dashboards and a Home Energy interface
 
 ## Where to buy the Seeed reTerminal E Series
 
-The four models are available from the official Seeed Studio store. Use the links below to check current pricing, stock, shipping options and package contents.
+The four models are available from Seeed Studio and, for the E1001 and E1002, AliExpress. Use the links below to check current pricing, stock and package contents.
 
 <div class="seeed-series-products">
   <div class="seeed-series-product" id="buy-e1001">
     <figure>
-      <img src="https://files.seeedstudio.com/wiki/reterminal_e10xx/img/24.jpg" alt="Seeed Studio reTerminal E1001 7.5-inch monochrome ePaper terminal" loading="lazy" decoding="async" style="width: 100%; max-width: 420px; height: auto;">
-      <figcaption>Image: Seeed Studio documentation.</figcaption>
+      <img src="/assets/images/reterminal-e-series-home-energy-dashboard.webp" alt="reTerminal E Series ePaper display showing a Home Energy dashboard with solar generation, battery charge and grid status; illustrative project photo, not a model-specific product shot" loading="lazy" decoding="async" style="width: 100%; max-width: 420px; height: auto;">
+      <figcaption>Example project photo from the reTerminal E Series.</figcaption>
     </figure>
     <h3>reTerminal E1001</h3>
     <p>7.5-inch monochrome ePaper with partial refresh.</p>
@@ -270,7 +263,7 @@ The four models are available from the official Seeed Studio store. Use the link
   </div>
   <div class="seeed-series-product" id="buy-e1002">
     <figure>
-      <img src="https://files.seeedstudio.com/wiki/reterminal_e10xx/img/25.jpg" alt="Seeed Studio reTerminal E1002 7.3-inch full-color ePaper terminal" loading="lazy" decoding="async" style="width: 100%; max-width: 420px; height: auto;">
+      <img src="/assets/images/reterminal-e-series-dashboard-weather-calendar.webp" alt="reTerminal E Series ePaper display showing a clock, weather forecast, calendar and train departures; illustrative project photo, not a model-specific product shot" loading="lazy" decoding="async" style="width: 100%; max-width: 420px; height: auto;">
       <figcaption>Image: Seeed Studio documentation.</figcaption>
     </figure>
     <h3>reTerminal E1002</h3>
@@ -279,7 +272,7 @@ The four models are available from the official Seeed Studio store. Use the link
   </div>
   <div class="seeed-series-product" id="buy-e1003">
     <figure>
-      <img src="https://files.seeedstudio.com/wiki/reterminal_e10xx/img/e1003/2-reTerminal-E1003-Epaper-Display.jpg" alt="Seeed Studio reTerminal E1003 10.3-inch monochrome ePaper touchscreen terminal" loading="lazy" decoding="async" style="width: 100%; max-width: 420px; height: auto;">
+      <img src="/assets/images/reterminal-e-series-unboxing.webp" alt="Seeed Studio reTerminal E Series display and accessories in the product packaging; family-level illustrative photo, not a model-specific product shot" loading="lazy" decoding="async" style="width: 100%; max-width: 420px; height: auto;">
       <figcaption>Image: Seeed Studio documentation.</figcaption>
     </figure>
     <h3>reTerminal E1003</h3>
@@ -288,7 +281,7 @@ The four models are available from the official Seeed Studio store. Use the link
   </div>
   <div class="seeed-series-product" id="buy-e1004">
     <figure>
-      <img src="https://files.seeedstudio.com/wiki/reterminal_e10xx/img/e1004/mainpic2.jpeg" alt="Seeed Studio reTerminal E1004 13.3-inch full-color ePaper terminal" loading="lazy" decoding="async" style="width: 100%; max-width: 420px; height: auto;">
+      <img src="/assets/images/reterminal-e-series-unboxing.webp" alt="Seeed Studio reTerminal E Series display and accessories in the product packaging; family-level illustrative photo, not a model-specific product shot" loading="lazy" decoding="async" style="width: 100%; max-width: 420px; height: auto;">
       <figcaption>Image: Seeed Studio documentation.</figcaption>
     </figure>
     <h3>reTerminal E1004</h3>
@@ -297,9 +290,9 @@ The four models are available from the official Seeed Studio store. Use the link
   </div>
 </div>
 
-*Affiliate disclosure: These are affiliate links to the official Seeed Studio store. Embedded Nerd may earn a commission from qualifying purchases at no additional cost to you.*
+*Affiliate disclosure: This page contains affiliate links to Seeed Studio and AliExpress. Embedded Nerd may earn a commission from qualifying purchases made through these links, at no additional cost to you.*
 
-## Buyer feedback: practical points to consider
+## Buyer feedback (E1001 and E1002 only)
 
 The following observations come from customer reviews of the E1001 and E1002 listings. They are **anecdotal buyer feedback, not tests carried out by Embedded Nerd**, and individual results may vary.
 
@@ -479,6 +472,10 @@ No. The E1004 has physical touch buttons, but no capacitive touchscreen. Choose 
 
 - [ESP32 touchscreen displays guide](/esp32-touchscreen-displays-guide/)
 - [ESP32 Board & Display Selector](/tools/esp32-touchscreen-selector/)
+- [Sunton ESP32 display setup, pinout and ESPHome guide](/sunton-esp32-8048s043c-guide/)
+- [Guition ESP32-S3-4848S040 pinout and ESPHome guide](/guition-esp32-s3-4848s040-pinout-esphome/)
+- [Seeed reTerminal E Series ESPHome display cookbook](https://wiki.seeedstudio.com/reterminal_e10xx_esphome/)
+- [Seeed ESPHome hardware controls and Home Assistant cookbook](https://wiki.seeedstudio.com/reterminal_e10xx_with_esphome_advanced/)
 
 ## Official Seeed Studio documentation
 
