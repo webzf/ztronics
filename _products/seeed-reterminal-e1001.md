@@ -90,9 +90,6 @@ Check the official Seeed Studio listing for current price, stock, shipping desti
 
 [Buy from Seeed Studio](/go/hardware/seeed-reterminal-e1001/)
 
-<a class="btn btn--primary" href="https://s.click.aliexpress.com/e/_c3UDm3Up" rel="sponsored nofollow noopener" target="_blank">Buy reTerminal E1001 on AliExpress</a>
-
-This is an affiliate link. Embedded Nerd may earn a commission from qualifying purchases at no additional cost to the buyer.
 
 ## Compare the reTerminal E Series
 
