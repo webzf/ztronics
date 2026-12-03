@@ -133,9 +133,23 @@ The official M5Stack store lists the Cardputer-Adv at **US$29.90**. This is the 
 | Learn ESP32, prototype or build a pocket tool | **Cardputer-Adv (board only)** | Official reference price: US$29.90; [check the AliExpress affiliate offer](/go/hardware/m5stack-cardputer-adv/) |
 | Run Meshtastic or experiment with LoRa | **Cardputer Mesh Kit** or ADV + Cap LoRa-1262 | The radio and GNSS are on the Cap, not the handheld; [buy the Mesh Kit](/go/hardware/m5stack-cardputer-mesh-kit/) for the matched bundle |
 | Experiment with sub-GHz radio and NFC | **Cardputer-Adv + Cap CC1101 & NFC** | Adds the CC1101 transceiver and NFC hardware; [check the official accessories listing](https://shop.m5stack.com/collections/for-cardputer-adv) |
+| Add LoRa and GNSS to the standalone unit | **Cap LoRa-1262** | [AliExpress affiliate offer](https://s.click.aliexpress.com/e/_c3EB330N) · [Amazon affiliate listing](https://www.amazon.com/dp/B0GWGXXKQT?tag=embeddedner0e-20) · [M5Stack official specifications](https://shop.m5stack.com/products/cap-lora-1262-for-cardputer-adv-sx1262-atgm336h) |
 | Add sensors or peripherals | **Cardputer-Adv + compatible Grove/EXT modules** | Uses the built-in Grove connector and 14-pin expansion bus; [browse official M5Stack accessories](https://shop.m5stack.com/collections/accessories) |
 
 **Buying tip:** if Meshtastic is your main reason for buying, choose the complete [Cardputer Mesh Kit](/products/m5stack-cardputer-mesh-kit/) rather than assuming that the standalone ADV includes the radio or the kit's device-registration eligibility.
+
+## Cardputer family: original, V1.1, Adv and Zero
+
+The name can be confusing: **CardputerZero is not an ESP32-S3 revision**. It uses a Raspberry Pi Compute Module 0 platform and targets a different class of portable Linux-capable projects.
+
+| Model | Main platform | Display and keyboard | Distinguishing hardware | Best fit |
+|---|---|---|---|---|
+| Cardputer (K132) | ESP32-S3 / Stamp-S3 | 1.14-inch 240 × 135; 56 keys | Original audio design, Grove, microSD; battery split between the handheld and base | Lower-cost ESP32 experimentation with the original hardware layout |
+| Cardputer V1.1 | ESP32-S3 / Stamp-S3 | 1.14-inch 240 × 135; 56 keys | Refined original Cardputer generation; retains the original architecture and expansion layout | Buyers specifically seeking the original Cardputer form factor |
+| **Cardputer-Adv (K132-Adv)** | **ESP32-S3 / Stamp-S3A** | **1.14-inch 240 × 135; 56 keys** | **ES8311 audio codec, 3.5 mm audio jack, BMI270 IMU and EXT 14-pin expansion bus** | **The most flexible ESP32-S3 Cardputer for add-on hardware and custom handheld tools** |
+| CardputerZero | Raspberry Pi Compute Module 0 (RP3A0) | 1.9-inch 320 × 170; 46 keys | 512 MB RAM, camera, Ethernet, USB host/OTG and video output | More capable Linux-oriented experiments, camera projects and portable computing |
+
+The original Cardputer and V1.1 share the ESP32-S3 foundation and compact 56-key, 1.14-inch format. The Adv is the better match when you need its newer audio path, IMU and 14-pin expansion bus. Choose CardputerZero for its Raspberry Pi/Linux-oriented platform, not as a drop-in ESP32 upgrade. Compare the manufacturer's [original Cardputer documentation](https://docs.m5stack.com/en/core/Cardputer), [Cardputer V1.1 documentation](https://docs.m5stack.com/en/core/Cardputer_v1.1) and [CardputerZero documentation](https://docs.m5stack.com/en/CardputerZero).
 
 ## Cardputer-Adv specifications
 
