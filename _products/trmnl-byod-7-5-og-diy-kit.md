@@ -189,12 +189,6 @@ The official TRMNL device is the ready-made route, while BYOD means bringing or 
 
 Choose the official device if you value a finished product and a simpler setup. Choose the DIY kit if you want to assemble the hardware, explore ESPHome or Arduino, or customise the enclosure and software.
 
-## Buyer feedback and review context
-
-The official Seeed Studio product listing includes customer reviews for this kit. These can be useful for checking recent buyer experiences with delivery, assembly and initial setup before ordering. Review counts and seller feedback can change, so consult the [current Seeed Studio listing](https://www.seeedstudio.com/TRMNL-7-5-Inch-OG-DIY-Kit-p-6481.html?sensecap_affiliate=3jSyuVk&referring_service=link) for the latest comments.
-
-Embedded Nerd has not independently tested this kit and does not present marketplace feedback as hands-on test results. In particular, check recent comments for the exact kit contents and remember that the enclosure and TRMNL BYOD license are separate.
-
 ## Frequently asked questions
 
 ### Does the kit include the TRMNL BYOD license?
