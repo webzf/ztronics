@@ -8,11 +8,11 @@ seo_description: "Review the Waveshare ESP32-P4-WIFI6-Touch-LCD-7B: 7-inch 1024�
 product_id: waveshare-esp32-p4-wifi6-touch-lcd-7b
 category: Displays
 manufacturer: "Waveshare"
-image: https://www.waveshare.com/img/devkit/ESP32-P4-WIFI6-Touch-LCD-7B/ESP32-P4-WIFI6-Touch-LCD-7B-details-1.jpg
+image: https://raw.githubusercontent.com/waveshareteam/ESP32-P4-WIFI6-Touch-LCD-7B/main/assets/ESP32-P4-WIFI6-Touch-LCD-7B-details-1.jpg
 alt: "Waveshare ESP32-P4-WIFI6-Touch-LCD-7B 7 inch touchscreen development board"
 header:
-  teaser: https://www.waveshare.com/img/devkit/ESP32-P4-WIFI6-Touch-LCD-7B/ESP32-P4-WIFI6-Touch-LCD-7B-details-1.jpg
-og_image: https://www.waveshare.com/img/devkit/ESP32-P4-WIFI6-Touch-LCD-7B/ESP32-P4-WIFI6-Touch-LCD-7B-details-1.jpg
+  teaser: https://raw.githubusercontent.com/waveshareteam/ESP32-P4-WIFI6-Touch-LCD-7B/main/assets/ESP32-P4-WIFI6-Touch-LCD-7B-details-1.jpg
+og_image: https://raw.githubusercontent.com/waveshareteam/ESP32-P4-WIFI6-Touch-LCD-7B/main/assets/ESP32-P4-WIFI6-Touch-LCD-7B-details-1.jpg
 excerpt: "Waveshare ESP32-P4-WIFI6-Touch-LCD-7B with a 7-inch 1024×600 IPS touchscreen, ESP32-P4, 32MB PSRAM, Wi-Fi 6, Bluetooth 5, MIPI-DSI and rich HMI interfaces."
 description: "The Waveshare ESP32-P4-WIFI6-Touch-LCD-7B is a high-performance 7-inch HMI development board based on ESP32-P4 and ESP32-C6, with 1024×600 capacitive touch, MIPI-DSI, MIPI-CSI, audio, CAN, RS485, Wi-Fi 6 and Bluetooth 5."
 categories:
