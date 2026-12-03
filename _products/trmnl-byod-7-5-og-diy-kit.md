@@ -8,6 +8,12 @@ category: Displays
 manufacturer: "Seeed Studio / TRMNL"
 title: "TRMNL BYOD 7.5-inch E-Ink DIY Kit: Specs, License & Price"
 product_verdict: "A capable 7.5-inch e-paper dashboard kit built around the XIAO ESP32-S3 Plus. A good fit for TRMNL, Home Assistant and custom Arduino projects, but remember that the enclosure is not included and the TRMNL BYOD platform license costs extra."
+schema_offer:
+  price: "39.80"
+  currency: "USD"
+  url: "https://s.click.aliexpress.com/e/_c3X1CJ41"
+  name: "TRMNL BYOD 7.5-inch OG DIY Kit"
+  availability: "https://schema.org/InStock"
 seo_title: "TRMNL BYOD 7.5-inch DIY Kit: Specs, License & Price"
 seo_description: "TRMNL 7.5-inch OG DIY Kit with 800×480 e-paper, XIAO ESP32-S3 Plus and 2000mAh battery. Check Home Assistant support, the extra BYOD license and where to buy."
 excerpt: "7.5-inch 800×480 monochrome e-paper kit with XIAO ESP32-S3 Plus, 2000mAh rechargeable battery and TRMNL BYOD, ESPHome and Arduino support."
@@ -70,7 +76,7 @@ english_url: /products/trmnl-byod-7-5-og-diy-kit/
   <img src="https://files.seeedstudio.com/wiki/XIAO_Gadget/TRMNL_Kit_Pic/head.webp" alt="TRMNL 7.5-inch OG DIY Kit with its e-paper display and XIAO ESP32-S3 Plus controller" loading="eager">
   <a class="en-product-hero-aliexpress" href="https://s.click.aliexpress.com/e/_c3X1CJ41" target="_blank" rel="nofollow sponsored noopener">
     <i class="fas fa-cart-shopping" aria-hidden="true"></i>
-    <span>Check price on AliExpress</span>
+    <span>Check price on AliExpress · US$39.80</span>
   </a>
 </div>
 
@@ -182,6 +188,12 @@ Frequent refreshes, Wi-Fi connections, custom firmware, signal quality and the t
 The official TRMNL device is the ready-made route, while BYOD means bringing or assembling compatible hardware yourself. This Seeed kit supplies the main hardware for a 7.5-inch OG-style build, but you still need to account for the enclosure and the separate platform license if you want TRMNL's hosted features.
 
 Choose the official device if you value a finished product and a simpler setup. Choose the DIY kit if you want to assemble the hardware, explore ESPHome or Arduino, or customise the enclosure and software.
+
+## Buyer feedback and review context
+
+The official Seeed Studio product listing includes customer reviews for this kit. These can be useful for checking recent buyer experiences with delivery, assembly and initial setup before ordering. Review counts and seller feedback can change, so consult the [current Seeed Studio listing](https://www.seeedstudio.com/TRMNL-7-5-Inch-OG-DIY-Kit-p-6481.html?sensecap_affiliate=3jSyuVk&referring_service=link) for the latest comments.
+
+Embedded Nerd has not independently tested this kit and does not present marketplace feedback as hands-on test results. In particular, check recent comments for the exact kit contents and remember that the enclosure and TRMNL BYOD license are separate.
 
 ## Frequently asked questions
 
