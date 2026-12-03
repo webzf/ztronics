@@ -131,7 +131,7 @@ The official M5Stack store lists the Cardputer-Adv at **US$29.90**. This is the 
 | If you want to… | Choose | Why |
 |---|---|---|
 | Learn ESP32, prototype or build a pocket tool | **Cardputer-Adv (board only)** | Official reference price: US$29.90; [check the AliExpress affiliate offer](/go/hardware/m5stack-cardputer-adv/) |
-| Run Meshtastic or experiment with LoRa | **Cardputer Mesh Kit** or ADV + Cap LoRa-1262 | The radio and GNSS are on the Cap, not the handheld; [buy the Mesh Kit](/go/hardware/m5stack-cardputer-mesh-kit/) or add the [Cap via AliExpress](https://s.click.aliexpress.com/e/_c3EB330N) / [Amazon](https://www.amazon.com/dp/B0GWGXXKQT?tag=embeddedner0e-20) |
+| Run Meshtastic or experiment with LoRa | **Cardputer Mesh Kit** or ADV + Cap LoRa-1262 | The radio and GNSS are on the Cap, not the handheld; [buy the Mesh Kit](/go/hardware/m5stack-cardputer-mesh-kit/) or add the Cap: <a href="https://s.click.aliexpress.com/e/_c3EB330N" target="_blank" rel="nofollow sponsored noopener">AliExpress</a> · <a href="https://www.amazon.com/dp/B0GWGXXKQT?tag=embeddedner0e-20" target="_blank" rel="nofollow sponsored noopener">Amazon</a> |
 | Experiment with sub-GHz radio and NFC | **Cardputer-Adv + Cap CC1101 & NFC** | Adds the CC1101 transceiver and NFC hardware; [check the official accessories listing](https://shop.m5stack.com/collections/for-cardputer-adv) |
 | Add sensors or peripherals | **Cardputer-Adv + compatible Grove/EXT modules** | Uses the built-in Grove connector and 14-pin expansion bus; [browse official M5Stack accessories](https://shop.m5stack.com/collections/accessories) |
 
