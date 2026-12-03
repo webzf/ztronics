@@ -16,6 +16,10 @@ sidebar:
 
 Explore dedicated LoRa hardware and wireless devices for off-grid communication, location sharing, remote monitoring and embedded projects. This category brings together ready-to-use mesh devices and communication hardware that can connect projects beyond conventional Wi-Fi and mobile networks.
 
+
+
+For a compact keyboard-based ESP32-S3 platform, see the [M5Stack Cardputer-Adv](/products/m5stack-cardputer-adv/). The standalone handheld has no LoRa radio; add a compatible Cap or choose the [Cardputer Mesh Kit](/products/m5stack-cardputer-mesh-kit/) for a matched Meshtastic bundle.
+
 {% include products-list.html category=page.category %}
 
 ## Meshtastic and MeshCore devices
