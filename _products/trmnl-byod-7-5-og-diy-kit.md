@@ -8,6 +8,23 @@ category: Displays
 manufacturer: "Seeed Studio / TRMNL"
 title: "TRMNL BYOD 7.5-inch E-Ink DIY Kit: Specs, License & Price"
 product_verdict: "A capable 7.5-inch e-paper dashboard kit built around the XIAO ESP32-S3 Plus. A good fit for TRMNL, Home Assistant and custom Arduino projects, but remember that the enclosure is not included and the TRMNL BYOD platform license costs extra."
+editorial_review:
+  rating: 8.8
+  best_rating: 10
+  worst_rating: 1
+  author: "Embedded Nerd"
+  summary: "The TRMNL BYOD 7.5-inch OG DIY Kit is a compelling low-power e-paper platform, combining an 800 × 480 monochrome display, XIAO ESP32-S3 Plus controller and 2000mAh battery. Its flexibility across TRMNL, ESPHome/Home Assistant and Arduino makes it useful for custom dashboards, but the missing enclosure and separately purchased TRMNL BYOD license reduce its overall value."
+  methodology: "This editorial assessment is based on the manufacturer's published specifications, documentation and the seller's listing. Embedded Nerd has not physically tested this exact kit; refresh figures, battery-life claims, compatibility and included accessories have not been independently verified."
+  pros:
+    - "Large 7.5-inch, 800 × 480 monochrome e-paper display"
+    - "XIAO ESP32-S3 Plus controller with support for TRMNL BYOD, ESPHome and Arduino"
+    - "Included 2000mAh rechargeable battery for low-power dashboard projects"
+    - "Flexible DIY platform with scope for custom firmware and 3D-printed enclosures"
+  cons:
+    - "Enclosure is not included and must be sourced or printed separately"
+    - "TRMNL BYOD platform license costs extra"
+    - "Monochrome e-paper is not suited to colour content, touch interaction or frequent animation"
+    - "Advertised battery life and refresh times are manufacturer figures, not independently tested results"
 schema_offer:
   price: "39.80"
   currency: "USD"
