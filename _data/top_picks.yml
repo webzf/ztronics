@@ -62,3 +62,14 @@ items:
     guide_url: ""
     guide_label: ""
     featured: false
+  - id: m5stack-cardputer-adv
+    name: "M5Stack Cardputer-Adv"
+    description: "Pocket-sized ESP32-S3 computer with a 56-key keyboard, colour display, audio, IMU and expansion bus."
+    url: "/products/m5stack-cardputer-adv/"
+    image: "/assets/images/products/cardputer-adv-front.webp"
+    image_alt: "M5Stack Cardputer-Adv handheld ESP32-S3 computer with integrated keyboard and display"
+    width: 560
+    height: 560
+    guide_url: "/products/m5stack-cardputer-mesh-kit/"
+    guide_label: "Compare the Mesh Kit"
+    featured: false
