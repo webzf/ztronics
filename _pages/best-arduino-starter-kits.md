@@ -55,6 +55,9 @@ Once you have chosen your board, put it to work with practical projects. Learn t
 
 **Affiliate disclosure:** Embedded Nerd may earn a commission from qualifying purchases made through links on this page, at no extra cost to you.
 
+If you are looking beyond traditional Arduino starter kits for a compact, self-contained ESP32-S3 development device, take a look at the [M5Stack Cardputer-Adv](/products/m5stack-cardputer-adv/). It is not a beginner component kit: it combines a keyboard, display and audio in one handheld, and can be expanded for wireless experiments.
+
+
 ## Quick picks
 
 ### Best for learning: Arduino Starter Kit (UNO R3)
