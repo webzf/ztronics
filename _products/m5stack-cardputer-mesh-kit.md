@@ -23,6 +23,7 @@ categories:
   - LoRa
   - Meshtastic
   - Wireless
+  - LoRa & Wireless Devices
 tags:
   - M5Stack
   - Cardputer

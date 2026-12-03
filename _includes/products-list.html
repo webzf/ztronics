@@ -1,11 +1,14 @@
-{% assign products = site.products | where:"category", include.category | sort:"title" %}
+{% assign products = site.products | where:"category", include.category %}
+{% assign secondary_products = site.products | where_exp:"product", "product.categories contains include.category" %}
 
-{% if products.size > 0 %}
+{% if products.size > 0 or secondary_products.size > 0 %}
   {% for product in products %}
     {% include product-card.html product=product %}
-
-
-
+  {% endfor %}
+  {% for product in secondary_products %}
+    {% unless product.category == include.category %}
+      {% include product-card.html product=product %}
+    {% endunless %}
   {% endfor %}
 {% else %}
 > No products are currently available in this category.
