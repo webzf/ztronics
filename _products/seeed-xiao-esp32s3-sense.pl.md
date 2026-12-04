@@ -113,9 +113,9 @@ Jeśli potrzebujesz tylko standardowej płytki bez kamery, mikrofonu i rozszerze
 Najważniejszą kwestią przed podłączaniem urządzeń są **współdzielone piny**. Mikrofon, karta SD i dioda użytkownika korzystają z GPIO dostępnych również na złączu. Poniższe tabele pokazują dokładnie, które piny są współdzielone.
 
 <div class="en-product-cta__buttons">
-  <a class="en-buy-button" href="/go/hardware/seeed-xiao-esp32s3-sense/" target="_blank" rel="nofollow sponsored noopener"><span class="en-buy-icon"><i class="fas fa-cart-shopping"></i></span><span class="en-buy-text"><strong>Sprawdź cenę — XIAO ESP32S3 Sense</strong><small>AliExpress · sprawdź wersję kamery i goldpiny</small></span><span class="en-buy-arrow"><i class="fas fa-chevron-right"></i></span></a>
-  <a class="en-buy-button" href="https://www.amazon.com/Seeed-Studio-XIAO-ESP32-Sense/dp/B0C69FFVHH?tag=embeddednerd2-20" target="_blank" rel="nofollow sponsored noopener"><span class="en-buy-icon"><i class="fab fa-amazon"></i></span><span class="en-buy-text"><strong>Sprawdź cenę — Amazon</strong><small>Upewnij się, że to wersja Sense i sprawdź akcesoria</small></span><span class="en-buy-arrow"><i class="fas fa-chevron-right"></i></span></a>
-  <a class="en-buy-button" href="https://www.seeedstudio.com/Seeed-Studio-XIAO-ESP32S3-Sense-Pre-Soldered-p-6335.html?sensecap_affiliate=3jSyuVk&referring_service=link" target="_blank" rel="nofollow sponsored noopener"><span class="en-buy-icon"><i class="fas fa-store"></i></span><span class="en-buy-text"><strong>Kup w Seeed Studio (przylutowane goldpiny)</strong><small>Oficjalny sklep · wersja z fabrycznie przylutowanymi goldpinami</small></span><span class="en-buy-arrow"><i class="fas fa-chevron-right"></i></span></a>
+  <a class="en-buy-button" href="https://s.click.aliexpress.com/e/_c3UYr2l3" target="_blank" rel="nofollow sponsored noopener"><span class="en-buy-icon"><i class="fas fa-cart-shopping"></i></span><span class="en-buy-text"><strong>Sprawdź cenę — XIAO ESP32S3 Sense — $20.48</strong><small>AliExpress · sprawdź wersję kamery i goldpiny</small></span><span class="en-buy-arrow"><i class="fas fa-chevron-right"></i></span></a>
+  <a class="en-buy-button" href="https://www.amazon.com/Seeed-Studio-XIAO-ESP32-Sense/dp/B0C69FFVHH?tag=embeddednerd2-20" target="_blank" rel="nofollow sponsored noopener"><span class="en-buy-icon"><i class="fab fa-amazon"></i></span><span class="en-buy-text"><strong>Sprawdź cenę — Amazon — $27.99</strong><small>Upewnij się, że to wersja Sense i sprawdź akcesoria</small></span><span class="en-buy-arrow"><i class="fas fa-chevron-right"></i></span></a>
+  <a class="en-buy-button" href="https://www.seeedstudio.com/Seeed-Studio-XIAO-ESP32S3-Sense-Pre-Soldered-p-6335.html?sensecap_affiliate=3jSyuVk&referring_service=link" target="_blank" rel="nofollow sponsored noopener"><span class="en-buy-icon"><i class="fas fa-store"></i></span><span class="en-buy-text"><strong>Kup w Seeed Studio (przylutowane goldpiny) — $19.90</strong><small>Oficjalny sklep · wersja z fabrycznie przylutowanymi goldpinami</small></span><span class="en-buy-arrow"><i class="fas fa-chevron-right"></i></span></a>
 </div>
 
 ## Pinout XIAO ESP32S3 Sense w skrócie
@@ -282,7 +282,7 @@ Embedded Nerd może otrzymać prowizję od kwalifikujących się zakupów dokona
 
 
 <ul>
-  <li><a href="/go/hardware/seeed-xiao-esp32s3-sense/" target="_blank" rel="nofollow sponsored noopener">AliExpress — sprawdź cenę i wariant</a></li>
+  <li><a href="https://s.click.aliexpress.com/e/_c3UYr2l3" target="_blank" rel="nofollow sponsored noopener">AliExpress — sprawdź cenę i wariant</a></li>
   <li><a href="https://www.amazon.com/Seeed-Studio-XIAO-ESP32-Sense/dp/B0C69FFVHH?tag=embeddednerd2-20" target="_blank" rel="nofollow sponsored noopener">Amazon — Seeed Studio XIAO ESP32S3 Sense</a></li>
   <li><a href="https://www.seeedstudio.com/Seeed-Studio-XIAO-ESP32S3-Sense-Pre-Soldered-p-6335.html?sensecap_affiliate=3jSyuVk&referring_service=link" target="_blank" rel="nofollow sponsored noopener">Seeed Studio XIAO ESP32S3 Sense — oficjalny sklep</a></li>
 </ul>
