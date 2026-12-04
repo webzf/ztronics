@@ -113,9 +113,9 @@ Se precisas apenas da placa normal, sem câmara, microfone ou expansão microSD,
 O ponto mais importante antes de ligares periféricos são os **pinos partilhados**: o microfone, o cartão SD e o LED de utilizador reutilizam GPIO que também estão disponíveis no conector. As tabelas abaixo mostram exatamente quais.
 
 <div class="en-product-cta__buttons">
-  <a class="en-buy-button" href="/go/hardware/seeed-xiao-esp32s3-sense/" target="_blank" rel="nofollow sponsored noopener"><span class="en-buy-icon"><i class="fas fa-cart-shopping"></i></span><span class="en-buy-text"><strong>Consultar preço — XIAO ESP32S3 Sense</strong><small>AliExpress · confirma a câmara e os headers</small></span><span class="en-buy-arrow"><i class="fas fa-chevron-right"></i></span></a>
-  <a class="en-buy-button" href="https://www.amazon.com/Seeed-Studio-XIAO-ESP32-Sense/dp/B0C69FFVHH?tag=embeddednerd2-20" target="_blank" rel="nofollow sponsored noopener"><span class="en-buy-icon"><i class="fab fa-amazon"></i></span><span class="en-buy-text"><strong>Consultar preço — Amazon</strong><small>Confirma a versão Sense e os acessórios incluídos</small></span><span class="en-buy-arrow"><i class="fas fa-chevron-right"></i></span></a>
-  <a class="en-buy-button" href="https://www.seeedstudio.com/Seeed-Studio-XIAO-ESP32S3-Sense-Pre-Soldered-p-6335.html?sensecap_affiliate=3jSyuVk&referring_service=link" target="_blank" rel="nofollow sponsored noopener"><span class="en-buy-icon"><i class="fas fa-store"></i></span><span class="en-buy-text"><strong>Comprar na Seeed Studio (headers soldados)</strong><small>Loja oficial · versão com headers pré-soldados</small></span><span class="en-buy-arrow"><i class="fas fa-chevron-right"></i></span></a>
+  <a class="en-buy-button" href="https://s.click.aliexpress.com/e/_c3UYr2l3" target="_blank" rel="nofollow sponsored noopener"><span class="en-buy-icon"><i class="fas fa-cart-shopping"></i></span><span class="en-buy-text"><strong>Consultar preço — XIAO ESP32S3 Sense — $20.48</strong><small>AliExpress · confirma a câmara e os headers</small></span><span class="en-buy-arrow"><i class="fas fa-chevron-right"></i></span></a>
+  <a class="en-buy-button" href="https://www.amazon.com/Seeed-Studio-XIAO-ESP32-Sense/dp/B0C69FFVHH?tag=embeddednerd2-20" target="_blank" rel="nofollow sponsored noopener"><span class="en-buy-icon"><i class="fab fa-amazon"></i></span><span class="en-buy-text"><strong>Consultar preço — Amazon — $27.99</strong><small>Confirma a versão Sense e os acessórios incluídos</small></span><span class="en-buy-arrow"><i class="fas fa-chevron-right"></i></span></a>
+  <a class="en-buy-button" href="https://www.seeedstudio.com/Seeed-Studio-XIAO-ESP32S3-Sense-Pre-Soldered-p-6335.html?sensecap_affiliate=3jSyuVk&referring_service=link" target="_blank" rel="nofollow sponsored noopener"><span class="en-buy-icon"><i class="fas fa-store"></i></span><span class="en-buy-text"><strong>Comprar na Seeed Studio (headers soldados) — $19.90</strong><small>Loja oficial · versão com headers pré-soldados</small></span><span class="en-buy-arrow"><i class="fas fa-chevron-right"></i></span></a>
 </div>
 
 ## Pinout do XIAO ESP32S3 Sense em resumo
@@ -281,7 +281,7 @@ Confirma que o anúncio corresponde à versão **Sense**, qual o modelo da câma
 Como afiliado, o Embedded Nerd pode receber uma comissão por compras elegíveis, sem custos adicionais para ti.
 
 <ul>
-  <li><a href="/go/hardware/seeed-xiao-esp32s3-sense/" target="_blank" rel="nofollow sponsored noopener">AliExpress — consultar preço e variante</a></li>
+  <li><a href="https://s.click.aliexpress.com/e/_c3UYr2l3" target="_blank" rel="nofollow sponsored noopener">AliExpress — consultar preço e variante</a></li>
   <li><a href="https://www.amazon.com/Seeed-Studio-XIAO-ESP32-Sense/dp/B0C69FFVHH?tag=embeddednerd2-20" target="_blank" rel="nofollow sponsored noopener">Amazon — Seeed Studio XIAO ESP32S3 Sense</a></li>
   <li><a href="https://www.seeedstudio.com/Seeed-Studio-XIAO-ESP32S3-Sense-Pre-Soldered-p-6335.html?sensecap_affiliate=3jSyuVk&referring_service=link" target="_blank" rel="nofollow sponsored noopener">Seeed Studio XIAO ESP32S3 Sense (headers soldados) — loja oficial</a></li>
 </ul>
