@@ -60,7 +60,7 @@ description: "Browse the Embedded Nerd hardware directory: development boards, E
     </div>
   </nav>
 
-  {% assign featured_ids = "arduino-uno-q|m5stack-cardputer-adv|guition-esp32-s3-4848s040|waveshare-esp32-p4-wifi6-touch-lcd-7b|esp32-devkit" | split: "|" %}
+  {% assign featured_ids = "arduino-uno-q|m5stack-cardputer-adv|guition-esp32-s3-4848s040|waveshare-esp32-p4-wifi6-touch-lcd-7b" | split: "|" %}
   <section class="en-featured-section" aria-labelledby="en-featured-title">
     <div class="en-section-heading">
       <div>
