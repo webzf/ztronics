@@ -121,9 +121,9 @@ Heb je alleen het standaardbord zonder camera, microfoon of microSD-uitbreiding 
 Het belangrijkste aandachtspunt voordat je iets aansluit, zijn de **gedeelde pinnen**: de microfoon, SD-kaart en gebruikers-led gebruiken GPIO's die ook op de header beschikbaar zijn. De onderstaande pintabellen tonen precies welke.
 
 <div class="en-product-cta__buttons">
-  <a class="en-buy-button" href="/go/hardware/seeed-xiao-esp32s3-sense/" target="_blank" rel="nofollow sponsored noopener"><span class="en-buy-icon"><i class="fas fa-cart-shopping"></i></span><span class="en-buy-text"><strong>Prijs bekijken — XIAO ESP32S3 Sense</strong><small>AliExpress · controleer cameraversie en headers</small></span><span class="en-buy-arrow"><i class="fas fa-chevron-right"></i></span></a>
-  <a class="en-buy-button" href="https://www.amazon.com/Seeed-Studio-XIAO-ESP32-Sense/dp/B0C69FFVHH?tag=embeddednerd2-20" target="_blank" rel="nofollow sponsored noopener"><span class="en-buy-icon"><i class="fab fa-amazon"></i></span><span class="en-buy-text"><strong>Prijs bekijken — Amazon</strong><small>Controleer de Sense-versie en meegeleverde accessoires</small></span><span class="en-buy-arrow"><i class="fas fa-chevron-right"></i></span></a>
-  <a class="en-buy-button" href="https://www.seeedstudio.com/Seeed-Studio-XIAO-ESP32S3-Sense-Pre-Soldered-p-6335.html?sensecap_affiliate=3jSyuVk&referring_service=link" target="_blank" rel="nofollow sponsored noopener"><span class="en-buy-icon"><i class="fas fa-store"></i></span><span class="en-buy-text"><strong>Kopen — Seeed Studio (voorgemonteerde headers)</strong><small>Officiële winkel · versie met voorgesoldeerde headers</small></span><span class="en-buy-arrow"><i class="fas fa-chevron-right"></i></span></a>
+  <a class="en-buy-button" href="https://s.click.aliexpress.com/e/_c3UYr2l3" target="_blank" rel="nofollow sponsored noopener"><span class="en-buy-icon"><i class="fas fa-cart-shopping"></i></span><span class="en-buy-text"><strong>Prijs bekijken — XIAO ESP32S3 Sense — $20.48</strong><small>AliExpress · controleer cameraversie en headers</small></span><span class="en-buy-arrow"><i class="fas fa-chevron-right"></i></span></a>
+  <a class="en-buy-button" href="https://www.amazon.com/Seeed-Studio-XIAO-ESP32-Sense/dp/B0C69FFVHH?tag=embeddednerd2-20" target="_blank" rel="nofollow sponsored noopener"><span class="en-buy-icon"><i class="fab fa-amazon"></i></span><span class="en-buy-text"><strong>Prijs bekijken — Amazon — $27.99</strong><small>Controleer de Sense-versie en meegeleverde accessoires</small></span><span class="en-buy-arrow"><i class="fas fa-chevron-right"></i></span></a>
+  <a class="en-buy-button" href="https://www.seeedstudio.com/Seeed-Studio-XIAO-ESP32S3-Sense-Pre-Soldered-p-6335.html?sensecap_affiliate=3jSyuVk&referring_service=link" target="_blank" rel="nofollow sponsored noopener"><span class="en-buy-icon"><i class="fas fa-store"></i></span><span class="en-buy-text"><strong>Kopen — Seeed Studio (voorgemonteerde headers) — $19.90</strong><small>Officiële winkel · versie met voorgesoldeerde headers</small></span><span class="en-buy-arrow"><i class="fas fa-chevron-right"></i></span></a>
 </div>
 
 ## XIAO ESP32S3 Sense-pinout in het kort
@@ -290,7 +290,7 @@ Als affiliate kan Embedded Nerd een commissie ontvangen uit in aanmerking komend
 
 
 <ul>
-  <li><a href="/go/hardware/seeed-xiao-esp32s3-sense/" target="_blank" rel="nofollow sponsored noopener">AliExpress — controleer prijs en uitvoering</a></li>
+  <li><a href="https://s.click.aliexpress.com/e/_c3UYr2l3" target="_blank" rel="nofollow sponsored noopener">AliExpress — controleer prijs en uitvoering</a></li>
   <li><a href="https://www.amazon.com/Seeed-Studio-XIAO-ESP32-Sense/dp/B0C69FFVHH?tag=embeddednerd2-20" target="_blank" rel="nofollow sponsored noopener">Amazon — Seeed Studio XIAO ESP32S3 Sense</a></li>
   <li><a href="https://www.seeedstudio.com/Seeed-Studio-XIAO-ESP32S3-Sense-Pre-Soldered-p-6335.html?sensecap_affiliate=3jSyuVk&referring_service=link" target="_blank" rel="nofollow sponsored noopener">Seeed Studio XIAO ESP32S3 Sense — officiële winkel</a></li>
 </ul>
