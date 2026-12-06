@@ -1,0 +1,22 @@
+{% assign commerce = site.data.commerce['guition-jc4827w543'] %}
+{% assign resistive = commerce.variants.resistive %}
+{% assign capacitive = commerce.variants.capacitive %}
+<div class="en-product-cta__buttons en-product-cta__buttons--variants">
+  <a class="en-buy-button" href="{{ resistive.product_url }}" target="_blank" rel="noopener noreferrer">
+    <span class="en-buy-icon"><i class="fas fa-hand-pointer"></i></span>
+    <span class="en-buy-text">
+      <strong>{% if site.active_lang == 'pt' %}Toque resistivo — €28{% elsif site.active_lang == 'it' %}Touch resistivo — €28{% elsif site.active_lang == 'nl' %}Resistieve touch — €28{% elsif site.active_lang == 'pl' %}Dotyk rezystancyjny — €28{% else %}Resistive Touch — €28{% endif %}</strong>
+      <small>JC4827W543R · XPT2046</small>
+    </span>
+    <span class="en-buy-arrow"><i class="fas fa-chevron-right"></i></span>
+  </a>
+  <a class="en-buy-button preferred" href="{{ capacitive.product_url }}" target="_blank" rel="noopener noreferrer">
+    <span class="en-buy-icon"><i class="fas fa-hand-pointer"></i></span>
+    <span class="en-buy-text">
+      <strong>{% if site.active_lang == 'pt' %}Toque capacitivo — €31{% elsif site.active_lang == 'it' %}Touch capacitivo — €31{% elsif site.active_lang == 'nl' %}Capacitieve touch — €31{% elsif site.active_lang == 'pl' %}Dotyk pojemnościowy — €31{% else %}Capacitive Touch — €31{% endif %}</strong>
+      <small>JC4827W543C · GT911 · {% if site.active_lang == 'pt' %}Recomendado{% elsif site.active_lang == 'it' %}Consigliato{% elsif site.active_lang == 'nl' %}Aanbevolen{% elsif site.active_lang == 'pl' %}Polecany{% else %}Recommended{% endif %}</small>
+    </span>
+    <span class="en-buy-arrow"><i class="fas fa-chevron-right"></i></span>
+  </a>
+</div>
+<p class="en-affiliate-note">{% if site.active_lang == 'pt' %}Ambos os botões abrem o mesmo anúncio AliExpress. Seleciona a variante R ou C na página do vendedor. Preços indicativos do anúncio; confirma portes, IVA e total no checkout.{% elsif site.active_lang == 'it' %}Entrambi i pulsanti aprono la stessa inserzione AliExpress. Seleziona la variante R o C nella pagina del venditore. Prezzi indicati per l’inserzione; verifica spedizione, IVA e totale al checkout.{% elsif site.active_lang == 'nl' %}Beide knoppen openen dezelfde AliExpress-aanbieding. Selecteer variant R of C op de verkoperspagina. Vermelde aanbiedingsprijzen; controleer verzending, btw en het totaal bij het afrekenen.{% elsif site.active_lang == 'pl' %}Oba przyciski otwierają tę samą ofertę AliExpress. Wybierz wariant R lub C na stronie sprzedawcy. Podane ceny oferty; sprawdź wysyłkę, VAT i kwotę końcową przy kasie.{% else %}Both buttons open the same AliExpress listing. Select the R or C variant on the seller page. Listed offer prices; check shipping, VAT and the final checkout total.{% endif %}</p>
