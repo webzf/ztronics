@@ -114,6 +114,10 @@ The E1001 does not have a capacitive touchscreen. Its ESPHome use is therefore f
 - **Battery expectations:** the up-to-three-month figure is a manufacturer estimate, not a guaranteed runtime. Frequent Wi-Fi activity and screen updates reduce battery life.
 - **Color limitation:** this is a monochrome, four-level grayscale panel. For full color, compare the E1002 or E1004.
 
+
+
+Explore the other models: [reTerminal E1002](/products/seeed-reterminal-e1002/) · [reTerminal E1003](/products/seeed-reterminal-e1003/) · [reTerminal E1004](/products/seeed-reterminal-e1004/).
+
 ## Compare the reTerminal E Series
 
 See the [Embedded Nerd comparison of all four reTerminal E Series models](/seeed-reterminal-e-series-comparison/) to compare display size, color, touch support, refresh speed, battery life and software compatibility.
