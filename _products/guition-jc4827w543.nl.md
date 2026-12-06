@@ -122,7 +122,7 @@ related:
 
 De **Guition JC4827W543** is een ESP32-S3-HMI-bord met een 4,3-inch IPS-scherm met een resolutie van 480×272. Het combineert een ESP32-S3-WROOM-1-N4R8-module, 8 MB OPI PSRAM, 4 MB Flash, draadloze connectiviteit en keuze uit resistieve of capacitieve touch. Het is een interessante optie voor Home Assistant-panelen, LVGL-interfaces, kleine besturingssystemen en embedded dashboards.
 
-De AliExpress-aanbieding die voor deze pagina is opgegeven, toont twee prijzen: **€28 voor de resistieve JC4827W543R** en **€31 voor de capacitieve JC4827W543C**. Beide knoppen openen dezelfde aanbieding; selecteer op de verkoperspagina de juiste uitvoering voordat je afrekent. De prijzen zijn voor deze aanbieding opgegeven en kunnen wijzigen. Controleer verzending, btw en het totaalbedrag voor Portugal.
+Indicatieve AliExpress-prijzen: **€28 voor de resistieve JC4827W543R** en **€31 voor de capacitieve JC4827W543C**. De aankooplink opent dezelfde aanbieding; selecteer R of C op AliExpress. Verzendkosten en btw verschillen per bestemming.
 
 ## Is de Guition JC4827W543 het kopen waard?
 
@@ -210,7 +210,7 @@ Controleer vóór het bestellen zorgvuldig de gekozen variant en de inhoud van d
 
 1. Kies **JC4827W543R** voor resistieve touch of **JC4827W543C** voor capacitieve touch.
 2. Controleer of de aanbieding alleen het display/controllerbord bevat of ook kabels en accessoires.
-3. Controleer of de geselecteerde optie nog de verwachte prijs toont en bekijk verzending, btw en the destination.
+3. Controleer de actuele prijs van de gekozen uitvoering en de verzendkosten en btw voor jouw bestemming.
 4. Controleer de PCB-revisie voordat je een pinout of firmwareconfiguratie gebruikt.
 
 De twee aankoopknoppen hieronder openen dezelfde AliExpress-aanbieding. Selecteer de overeenkomstige R- of C-optie op de verkoperspagina voordat je betaalt. De getoonde prijzen zijn door de site-eigenaar aangeleverd en garanderen niet het uiteindelijke afrekenbedrag.
