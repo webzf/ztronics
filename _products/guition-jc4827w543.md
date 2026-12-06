@@ -239,7 +239,7 @@ For most finger-operated dashboards, yes. The €3 premium is small relative to 
 ## Compare other ESP32 touchscreen displays
 
 | Board | Display | Indicative price | Main difference |
-|---|---|---|
+|---|---|---|---|
 | **Guition JC4827W543** | 4.3-inch, 480×272 | **€28–€31** | Affordable ESP32-S3 panel with resistive or capacitive touch |
 | [Guition JC8048W550](/products/guition-jc8048w550/) | 5-inch, 800×480 | Not verified | Larger, higher-resolution landscape screen |
 | [Sunton ESP32-8048S043C](/products/sunton-esp32-8048s043c/) | 4.3-inch, 800×480 | Not verified | Same screen size but higher resolution |
