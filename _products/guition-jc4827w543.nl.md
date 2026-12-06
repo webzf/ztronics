@@ -13,6 +13,7 @@ available_languages:
   - pt
   - de
   - es
+  - fr
 english_url: /products/guition-jc4827w543/
 german_url: /de/products/guition-jc4827w543/
 spanish_url: /es/products/guition-jc4827w543/
@@ -20,6 +21,7 @@ italian_url: /it/products/guition-jc4827w543/
 dutch_url: /nl/products/guition-jc4827w543/
 polish_url: /pl/products/guition-jc4827w543/
 portuguese_url: /pt/products/guition-jc4827w543/
+french_url: /fr/products/guition-jc4827w543/
 internal_links: true
 title: "Guition JC4827W543: specificaties, pinout, ESPHome en prijs"
 product_verdict: "Beoordeling op basis van specificaties: 4,3-inch ESP32-S3-HMI met 480×272 IPS, 8 MB PSRAM en twee touchopties."
