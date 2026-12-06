@@ -2379,7 +2379,7 @@
           "width": 480,
           "height": 272
         },
-        "aspect_ratio": "5:3",
+        "aspect_ratio": null,
         "controller": "NV3041A",
         "interface": "QSPI"
       },
@@ -2415,7 +2415,7 @@
         "touch_gpio": [],
         "microsd": true,
         "battery": null,
-        "battery_charging": true,
+        "battery_charging": null,
         "power_input": null,
         "connectors": [],
         "buttons": null,
@@ -2448,13 +2448,13 @@
       "data_quality": "verified_manufacturer",
       "software": {
         "lvgl": {
-          "support": true,
-          "level": "ready",
-          "framework": "Arduino, ESP-IDF"
+          "support": null,
+          "level": null,
+          "framework": null
         }
       },
       "features": {
-        "battery": true,
+        "battery": null,
         "imu": null,
         "rtc": null,
         "audio": null
@@ -2515,7 +2515,7 @@
           "width": 480,
           "height": 272
         },
-        "aspect_ratio": "5:3",
+        "aspect_ratio": null,
         "controller": "NV3041A",
         "interface": "QSPI"
       },
@@ -2551,7 +2551,7 @@
         "touch_gpio": [],
         "microsd": true,
         "battery": null,
-        "battery_charging": true,
+        "battery_charging": null,
         "power_input": null,
         "connectors": [],
         "buttons": null,
@@ -2584,13 +2584,13 @@
       "data_quality": "verified_manufacturer",
       "software": {
         "lvgl": {
-          "support": true,
-          "level": "ready",
-          "framework": "Arduino, ESP-IDF"
+          "support": null,
+          "level": null,
+          "framework": null
         }
       },
       "features": {
-        "battery": true,
+        "battery": null,
         "imu": null,
         "rtc": null,
         "audio": null
