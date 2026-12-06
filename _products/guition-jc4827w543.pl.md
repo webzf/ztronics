@@ -210,10 +210,10 @@ Przed zamówieniem dokładnie sprawdź wybrany wariant i zawartość zestawu:
 
 1. Wybierz **JC4827W543R** dla dotyku rezystancyjnego lub **JC4827W543C** dla pojemnościowego.
 2. Sprawdź, czy oferta obejmuje tylko płytkę z wyświetlaczem, czy również przewody i akcesoria.
-3. Upewnij się, że wybrana opcja nadal ma oczekiwaną cenę; sprawdź wysyłkę, VAT i the destination.
+3. Sprawdź aktualną cenę wybranego wariantu oraz koszty wysyłki i VAT dla miejsca dostawy.
 4. Sprawdź rewizję PCB przed użyciem pinoutu lub konfiguracji firmware.
 
-Oba przyciski zakupu poniżej otwierają tę samą ofertę AliExpress. Przed płatnością wybierz odpowiednią opcję R lub C na stronie sprzedawcy. Podane ceny pochodzą od właściciela strony i nie gwarantują końcowej kwoty przy kasie.
+Link AliExpress otwiera tę samą ofertę. Przed płatnością wybierz wariant R lub C. Ceny orientacyjne: 28 € za R i 31 € za C; wysyłka i VAT zależą od miejsca dostawy.
 
 ## FAQ
 
