@@ -16,23 +16,23 @@ guition-jc4827w543:
   stores:
     aliexpress:
       enabled: true
-      affiliate: false
+      affiliate: true
       product_id: "1005006729377800"
-      product_url: "https://pt.aliexpress.com/item/1005006729377800.html?spm=a2g0n.productlist.0.0.78841c57ATsRZT&aff_platform=msite&m_page_id=&gclid=&pdp_ext_f=%7B%22order%22%3A%224334%22%2C%22spu_best_type%22%3A%22price%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D&pdp_npi=6%40dis%21EUR%2128.10%2128.10%21%21%21197.73%21197.73%21%402103962917965674902291366e0d56%2112000038112486568%21sea%21PT%211597348%21ABX%211%210%21n_tag%3A-29910%3Bd%3Ae6f0ac92%3Bm03_new_user%3A-29895&algo_pvid=f407d89a-4991-452a-8701-53b1fe4eefdc&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005006729377800%7C_p_origin_prod%3A&aff_trace_key=e20bb92aa06746ecaec9a8e77064c6d1-1796560153043-02681-_c4djpv4N"
+      product_url: "https://s.click.aliexpress.com/e/_c4eIdZ17"
 
   variants:
     resistive:
       label: "JC4827W543R — Resistive touch"
       price: "€28"
-      product_url: "https://pt.aliexpress.com/item/1005006729377800.html?spm=a2g0n.productlist.0.0.78841c57ATsRZT&aff_platform=msite&m_page_id=&gclid=&pdp_ext_f=%7B%22order%22%3A%224334%22%2C%22spu_best_type%22%3A%22price%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D&pdp_npi=6%40dis%21EUR%2128.10%2128.10%21%21%21197.73%21197.73%21%402103962917965674902291366e0d56%2112000038112486568%21sea%21PT%211597348%21ABX%211%210%21n_tag%3A-29910%3Bd%3Ae6f0ac92%3Bm03_new_user%3A-29895&algo_pvid=f407d89a-4991-452a-8701-53b1fe4eefdc&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005006729377800%7C_p_origin_prod%3A&aff_trace_key=e20bb92aa06746ecaec9a8e77064c6d1-1796560153043-02681-_c4djpv4N"
+      product_url: "https://s.click.aliexpress.com/e/_c4eIdZ17"
       enabled: true
-      affiliate: false
+      affiliate: true
     capacitive:
       label: "JC4827W543C — Capacitive touch"
       price: "€31"
-      product_url: "https://pt.aliexpress.com/item/1005006729377800.html?spm=a2g0n.productlist.0.0.78841c57ATsRZT&aff_platform=msite&m_page_id=&gclid=&pdp_ext_f=%7B%22order%22%3A%224334%22%2C%22spu_best_type%22%3A%22price%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D&pdp_npi=6%40dis%21EUR%2128.10%2128.10%21%21%21197.73%21197.73%21%402103962917965674902291366e0d56%2112000038112486568%21sea%21PT%211597348%21ABX%211%210%21n_tag%3A-29910%3Bd%3Ae6f0ac92%3Bm03_new_user%3A-29895&algo_pvid=f407d89a-4991-452a-8701-53b1fe4eefdc&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005006729377800%7C_p_origin_prod%3A&aff_trace_key=e20bb92aa06746ecaec9a8e77064c6d1-1796560153043-02681-_c4djpv4N"
+      product_url: "https://s.click.aliexpress.com/e/_c4eIdZ17"
       enabled: true
-      affiliate: false
+      affiliate: true
 
 #----------------
 #----------------
