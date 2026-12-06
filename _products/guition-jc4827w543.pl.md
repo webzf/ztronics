@@ -112,6 +112,9 @@ related:
   - sunton-esp32-8048s043c
   - waveshare-esp32-s3-touch-lcd-4-3
 ---
+
+{% include guition-jc4827w543-variant-buttons.html %}
+
 **Guition JC4827W543** to moduł HMI ESP32-S3 z ekranem IPS 4,3 cala o rozdzielczości 480×272. Łączy moduł ESP32-S3-WROOM-1-N4R8, 8 MB PSRAM OPI, 4 MB Flash, łączność bezprzewodową oraz dwa warianty dotyku: rezystancyjny i pojemnościowy. To interesująca opcja do paneli Home Assistant, interfejsów LVGL, małych systemów sterowania i wbudowanych pulpitów.
 
 Wskazana dla tej strony oferta AliExpress pokazuje dwie ceny: **28 € za rezystancyjny JC4827W543R** i **31 € za pojemnościowy JC4827W543C**. Oba przyciski prowadzą do tej samej oferty — przed zakupem wybierz właściwy wariant na stronie sprzedawcy. Ceny zostały podane dla tej oferty i mogą się zmienić; sprawdź wysyłkę, VAT i końcową kwotę dla Portugalii.
