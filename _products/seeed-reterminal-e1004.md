@@ -2,9 +2,28 @@
 layout: product
 internal_links: true
 title: "Seeed Studio reTerminal E1004 13.3-inch Full-Color ePaper Display"
-product_verdict: "A large, low-power ESP32-S3 ePaper terminal for photo frames, information boards and dashboards that do not need frequent screen updates. Its 13.3-inch Spectra 6 panel is impressive, but full refreshes take roughly 20–40 seconds, depending on the published source and refresh mode and it has no touchscreen."
-seo_title: "Seeed reTerminal E1004: Specs, ESPHome & Where to Buy"
-seo_description: "Seeed Studio reTerminal E1004 specs: 13.3-inch Spectra 6 color ePaper, 1200×1600 resolution, ESP32-S3, 5000mAh battery, ESPHome and Home Assistant support."
+product_verdict: "A large 13.3-inch full-color ESP32-S3 ePaper terminal for photo frames, notices and dashboards that update occasionally. Spectra 6 color and a 5000mAh battery are appealing, but the lack of capacitive touch and partial refresh makes it a specialist display rather than a responsive control panel."
+editorial_review:
+  rating: 8.5
+  best_rating: 10
+  worst_rating: 1
+  author: "Embedded Nerd"
+  summary: "The reTerminal E1004 is the large-format color option in the E Series, pairing a 13.3-inch 1200 × 1600 E Ink Spectra 6 panel with an ESP32-S3, 8MB PSRAM, 32MB Flash, microSD expansion and a 5000mAh battery. Its size and color output suit photo frames, notices and visual dashboards. The long full-screen refresh and absence of capacitive touch are important limitations for interactive projects."
+  methodology: "This editorial assessment is based on Seeed Studio's published specifications, product documentation and ESPHome/Arduino resources. Embedded Nerd has not physically tested the E1004 or independently measured refresh speed or battery life. The score reflects its large color display, connectivity and expansion features, balanced against its slow full-refresh behavior and lack of capacitive touch."
+  pros:
+    - "Large 13.3-inch 1200 × 1600 Spectra 6 full-color ePaper display"
+    - "ESP32-S3 with 8MB PSRAM and 32MB Flash"
+    - "5000mAh battery and microSD expansion, with a 16GB card included according to Seeed"
+    - "Temperature and humidity sensing, Wi-Fi, Bluetooth and buzzer"
+    - "Seeed provides ESPHome, Arduino and SenseCraft HMI resources"
+  cons:
+    - "No capacitive touchscreen; physical buttons provide basic interaction"
+    - "No partial refresh; full-screen updates take roughly 20–40 seconds in published guidance"
+    - "Not suitable for animation or dashboards that need frequent visual updates"
+    - "ESPHome display driver requires ESPHome 2026.7.0 or later"
+    - "The up-to-six-month battery figure is a manufacturer estimate and varies with use"
+seo_title: "Seeed reTerminal E1004 Review: 13.3-inch Color ePaper"
+seo_description: "Is the reTerminal E1004 worth it? 13.3-inch Spectra 6 color ePaper specs, ESP32-S3, ESPHome setup, Home Assistant support and buying advice."
 product_id: seeed-reterminal-e1004
 category: Displays
 manufacturer: "Seeed Studio"
@@ -236,3 +255,6 @@ Not for dashboards that need frequent visual updates. Its full-color panel takes
 The E1004 is only one of four devices in the reTerminal E Series. The E1001 and E1003 use monochrome panels with partial refresh, while the E1002 and E1004 use full-color Spectra 6 panels with slower full-screen updates.
 
 See the [official reTerminal E Series comparison](https://wiki.seeedstudio.com/reterminal_e10xx_main_page/) for the current model matrix. Read the [Embedded Nerd comparison of all four reTerminal E Series models](/seeed-reterminal-e-series-comparison/) to compare display size, color, touch, refresh speed, battery life and software compatibility.
+
+
+Explore the other models: [reTerminal E1001](/products/seeed-reterminal-e1001/) · [reTerminal E1002](/products/seeed-reterminal-e1002/) · [reTerminal E1003](/products/seeed-reterminal-e1003/).
