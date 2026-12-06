@@ -11,7 +11,11 @@ available_languages:
   - nl
   - pl
   - pt
+  - de
+  - es
 english_url: /products/guition-jc4827w543/
+german_url: /de/products/guition-jc4827w543/
+spanish_url: /es/products/guition-jc4827w543/
 italian_url: /it/products/guition-jc4827w543/
 dutch_url: /nl/products/guition-jc4827w543/
 polish_url: /pl/products/guition-jc4827w543/
@@ -24,11 +28,11 @@ seo_description: "Guida al Guition JC4827W543: display IPS 480×272, ESP32-S3, c
 product_id: guition-jc4827w543
 category: Displays
 manufacturer: "Guition"
-image: "https://devices.esphome.io/assets/images/guition-jc4827w543c-8b0d624fb2b54a455ff7aa14b86a9ccb.jpg"
+image: "/assets/images/products/jc4827w543-front.webp"
 header:
-  og_image: "https://devices.esphome.io/assets/images/guition-jc4827w543c-8b0d624fb2b54a455ff7aa14b86a9ccb.jpg"
+  og_image: "/assets/images/products/jc4827w543-front.webp"
   og_image_alt: "Guition JC4827W543C con display touch ESP32-S3 da 4,3 pollici"
-  teaser: "https://devices.esphome.io/assets/images/guition-jc4827w543c-8b0d624fb2b54a455ff7aa14b86a9ccb.jpg"
+  teaser: "/assets/images/products/jc4827w543-front.webp"
 alt: "Guition JC4827W543C con display touch ESP32-S3 da 4,3 pollici"
 excerpt: "Guition JC4827W543 con ESP32-S3, display IPS da 4,3 pollici 480×272, 8 MB PSRAM, 4 MB Flash e touch resistivo o capacitivo."
 description: "Guition JC4827W543 è una scheda con display IPS da 4,3 pollici 480×272, ESP32-S3, 8 MB PSRAM OPI, 4 MB Flash, Wi-Fi, Bluetooth, microSD e varianti touch resistiva o capacitiva."
@@ -114,6 +118,22 @@ related:
 ---
 
 {% include guition-jc4827w543-variant-buttons.html %}
+
+
+<div class="en-product-gallery">
+  <figure>
+    <img src="{{ '/assets/images/products/jc4827w543-front.webp' | relative_url }}" alt="Guition JC4827W543 4.3-inch ESP32-S3 display powered on, showing a colourful image" loading="lazy" width="1536" height="1024">
+    <figcaption>4.3-inch 480×272 IPS display in operation.</figcaption>
+  </figure>
+  <figure>
+    <img src="{{ '/assets/images/products/jc4827w543-board.webp' | relative_url }}" alt="Back of the Guition JC4827W543 board showing the ESP32-S3 module, connectors and model marking" loading="lazy" width="1536" height="1024">
+    <figcaption>Rear of the PCB, with the ESP32-S3 module and board connectors.</figcaption>
+  </figure>
+  <figure>
+    <img src="{{ '/assets/images/products/jc4827w543-package.webp' | relative_url }}" alt="Guition JC4827W543 board and included cable inside the package" loading="lazy" width="1536" height="1024">
+    <figcaption>Board and included accessories as shown in the package.</figcaption>
+  </figure>
+</div>
 
 Il **Guition JC4827W543** è una scheda HMI ESP32-S3 con display IPS da 4,3 pollici e risoluzione 480×272. Integra un modulo ESP32-S3-WROOM-1-N4R8, 8 MB di PSRAM OPI, 4 MB di Flash, connettività wireless e due opzioni touch: resistiva o capacitiva. È interessante per pannelli Home Assistant, interfacce LVGL, piccoli sistemi di controllo e dashboard embedded.
 
