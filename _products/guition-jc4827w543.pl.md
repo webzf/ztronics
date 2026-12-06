@@ -21,10 +21,10 @@ dutch_url: /nl/products/guition-jc4827w543/
 polish_url: /pl/products/guition-jc4827w543/
 portuguese_url: /pt/products/guition-jc4827w543/
 internal_links: true
-title: "Guition JC4827W543 ESP32-S3: ekran dotykowy 4,3 cala"
-product_verdict: "Niedrogi moduł HMI ESP32-S3 z ekranem IPS 4,3 cala i dwoma opcjami dotyku. Wersja pojemnościowa wydaje się lepszym wyborem za dopłatą tylko 3 €, ale sprawdź dokładny model."
-seo_title: "Guition JC4827W543: recenzja, pinout, ESPHome i cena"
-seo_description: "Przewodnik Guition JC4827W543: ekran IPS 480×272, ESP32-S3, dotyk rezystancyjny i pojemnościowy, pinout, ESPHome, LVGL i ceny AliExpress."
+title: "Guition JC4827W543: specyfikacja, pinout, ESPHome i cena"
+product_verdict: "Ocena na podstawie specyfikacji: panel HMI ESP32-S3 4,3 cala, IPS 480×272, 8 MB PSRAM i dwa warianty dotyku."
+seo_title: "Guition JC4827W543: specyfikacja, pinout i cena"
+seo_description: "Guition JC4827W543: ekran IPS 480×272, ESP32-S3, dotyk rezystancyjny lub pojemnościowy, pinout i konfiguracja ESPHome."
 product_id: guition-jc4827w543
 category: Displays
 manufacturer: "Guition"
@@ -82,21 +82,6 @@ specifications:
     value: "Wejście 5 V; płytka obsługuje również akumulator"
   - name: Wymiary płytki
     value: "120,0 × 70,2 mm"
-editorial_review:
-  rating: 8.4
-  best_rating: 10
-  worst_rating: 1
-  author: "Embedded Nerd"
-  summary: "Ocena redakcyjna oparta na specyfikacji, a nie na testach praktycznych. JC4827W543 oferuje interesującą platformę dotykową ESP32-S3 w tej cenie; wersja pojemnościowa jest szczególnie atrakcyjna przy dopłacie tylko 3 €. Główne ograniczenia to 4 MB Flash oraz konieczność sprawdzenia sterowników i rewizji płytki."
-  pros:
-    - "Ekran IPS 4,3 cala i 480×272"
-    - "8 MB PSRAM OPI"
-    - "Dwie opcje dotyku"
-    - "Wi-Fi, Bluetooth i rozszerzenie microSD"
-  cons:
-    - "Tylko 4 MB Flash"
-    - "Należy sprawdzić piny i sterowniki dokładnej rewizji"
-    - "Embedded Nerd nie przeprowadził jeszcze testu fizycznego"
 permalink: /products/guition-jc4827w543/
 links:
   - title: "Oficjalna specyfikacja Guition JC4827W543"
@@ -137,7 +122,7 @@ related:
 
 **Guition JC4827W543** to moduł HMI ESP32-S3 z ekranem IPS 4,3 cala o rozdzielczości 480×272. Łączy moduł ESP32-S3-WROOM-1-N4R8, 8 MB PSRAM OPI, 4 MB Flash, łączność bezprzewodową oraz dwa warianty dotyku: rezystancyjny i pojemnościowy. To interesująca opcja do paneli Home Assistant, interfejsów LVGL, małych systemów sterowania i wbudowanych pulpitów.
 
-Wskazana dla tej strony oferta AliExpress pokazuje dwie ceny: **28 € za rezystancyjny JC4827W543R** i **31 € za pojemnościowy JC4827W543C**. Oba przyciski prowadzą do tej samej oferty — przed zakupem wybierz właściwy wariant na stronie sprzedawcy. Ceny zostały podane dla tej oferty i mogą się zmienić; sprawdź wysyłkę, VAT i końcową kwotę dla Portugalii.
+Orientacyjne ceny na AliExpress: **28 € za JC4827W543R z dotykiem rezystancyjnym** i **31 € za JC4827W543C z dotykiem pojemnościowym**. Link zakupu otwiera tę samą ofertę; wybierz R lub C na AliExpress. Koszt wysyłki i VAT zależą od miejsca dostawy.
 
 ## Czy warto kupić Guition JC4827W543?
 
@@ -225,7 +210,7 @@ Przed zamówieniem dokładnie sprawdź wybrany wariant i zawartość zestawu:
 
 1. Wybierz **JC4827W543R** dla dotyku rezystancyjnego lub **JC4827W543C** dla pojemnościowego.
 2. Sprawdź, czy oferta obejmuje tylko płytkę z wyświetlaczem, czy również przewody i akcesoria.
-3. Upewnij się, że wybrana opcja nadal ma oczekiwaną cenę; sprawdź wysyłkę, VAT i dostawę do Portugalii.
+3. Upewnij się, że wybrana opcja nadal ma oczekiwaną cenę; sprawdź wysyłkę, VAT i the destination.
 4. Sprawdź rewizję PCB przed użyciem pinoutu lub konfiguracji firmware.
 
 Oba przyciski zakupu poniżej otwierają tę samą ofertę AliExpress. Przed płatnością wybierz odpowiednią opcję R lub C na stronie sprzedawcy. Podane ceny pochodzą od właściciela strony i nie gwarantują końcowej kwoty przy kasie.
