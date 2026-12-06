@@ -115,6 +115,25 @@
           </a>
           {% endif %}
         </div>
+      {% elsif product.product_id == "waveshare-esp32-p4-wifi6-touch-lcd-7b" %}
+        {% assign amazon_offer = commerce.stores.amazon %}
+        {% assign aliexpress_offer = commerce.stores.aliexpress %}
+        <div class="en-product-cta__buttons">
+          {% if aliexpress_offer.enabled and aliexpress_offer.affiliate_url %}
+          <a class="en-buy-button preferred" href="{{ aliexpress_offer.affiliate_url }}" target="_blank" rel="nofollow sponsored noopener">
+            <span class="en-buy-icon"><i class="fas fa-cart-shopping"></i></span>
+            <span class="en-buy-text"><strong>{% if site.active_lang == 'pt' %}Ver oferta na AliExpress{% elsif site.active_lang == 'fr' %}Voir l’offre sur AliExpress{% elsif site.active_lang == 'de' %}Angebot bei AliExpress ansehen{% elsif site.active_lang == 'es' %}Ver oferta en AliExpress{% else %}View Offer on AliExpress{% endif %}</strong><small>Waveshare ESP32-P4-WIFI6-Touch-LCD-7B</small></span>
+            <span class="en-buy-arrow"><i class="fas fa-chevron-right"></i></span>
+          </a>
+          {% endif %}
+          {% if amazon_offer.enabled and amazon_offer.affiliate_url %}
+          <a class="en-buy-button" href="{{ amazon_offer.affiliate_url }}" target="_blank" rel="nofollow sponsored noopener">
+            <span class="en-buy-icon"><i class="fab fa-amazon"></i></span>
+            <span class="en-buy-text"><strong>{% if site.active_lang == 'pt' %}Consultar preço na Amazon{% elsif site.active_lang == 'fr' %}Consulter le prix sur Amazon{% elsif site.active_lang == 'de' %}Preis bei Amazon prüfen{% elsif site.active_lang == 'es' %}Consultar precio en Amazon{% else %}Check Price on Amazon{% endif %}</strong><small>Waveshare ESP32-P4-WIFI6-Touch-LCD-7B</small></span>
+            <span class="en-buy-arrow"><i class="fas fa-chevron-right"></i></span>
+          </a>
+          {% endif %}
+        </div>
       {% elsif product.product_id == "waveshare-esp32-s3-touch-lcd-7" %}
         {% assign amazon_offer = commerce.stores.amazon %}
         {% assign aliexpress_offer = commerce.stores.aliexpress %}
