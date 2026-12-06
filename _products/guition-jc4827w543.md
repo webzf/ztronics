@@ -127,7 +127,7 @@ Indicative AliExpress prices: **€28 for the resistive JC4827W543R** and **€3
 
 At these prices, the JC4827W543 is worth considering if you want an integrated ESP32-S3 and a 4.3-inch touchscreen without assembling a separate display and controller. The capacitive version is our preferred option: the €3 difference is modest and capacitive touch is generally more comfortable for modern dashboard interfaces.
 
-This is a specification-based editorial assessment, not a hands-on review. We have not independently tested the board, measured power consumption or validated every firmware configuration. Treat community pinouts and example configurations as starting points and verify them against your board revision.
+This is a specification-based editorial verdict, not a hands-on test. We have not independently tested the board, measured power consumption or validated every firmware configuration. Treat community pinouts and example configurations as starting points and verify them against your board revision.
 
 ## Resistive vs capacitive: which version should you choose?
 
