@@ -2460,7 +2460,8 @@
         "audio": null
       },
       "manufacturer_sku": "JC4827W543R",
-      "image": "/assets/images/products/jc4827w543-front.webp"
+      "image": "/assets/images/products/jc4827w543-front.webp",
+      "commerce_id": "guition-jc4827w543"
     },
     {
       "id": "guition-jc4827w543c",
@@ -2596,7 +2597,8 @@
         "audio": null
       },
       "manufacturer_sku": "JC4827W543C",
-      "image": "/assets/images/products/jc4827w543-front.webp"
+      "image": "/assets/images/products/jc4827w543-front.webp",
+      "commerce_id": "guition-jc4827w543"
     }
   ]
 }
