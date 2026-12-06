@@ -45,17 +45,17 @@ specifications:
   - name: Auflösung
     value: "480 × 272"
   - name: Controlador de pantalla
-    value: "NV3041A in aktuellen Community-Konfigurationen; Revision prüfen"
+    value: "NV3041A en las configuraciones comunitarias actuales; verifica la revisión"
   - name: Interfaz de pantalla
     value: "QSPI"
   - name: Touch
-    value: "JC4827W543R: resistiv (XPT2046); JC4827W543C: kapazitiv (GT911)"
+    value: "JC4827W543R: resistiva (XPT2046); JC4827W543C: capacitiva (GT911)"
   - name: Conectividad
-    value: "2,4-GHz-WLAN und Bluetooth"
+    value: "Wi-Fi de 2,4 GHz y Bluetooth"
   - name: Almacenamiento
     value: "TF / microSD"
   - name: Alimentación
-    value: "5-V-Eingang"
+    value: "Entrada de 5 V"
   - name: Dimensiones de la placa
     value: "120.0 × 70.2 mm"
 editorial_review:
