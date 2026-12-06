@@ -21,10 +21,10 @@ dutch_url: /nl/products/guition-jc4827w543/
 polish_url: /pl/products/guition-jc4827w543/
 portuguese_url: /pt/products/guition-jc4827w543/
 internal_links: true
-title: "Guition JC4827W543 ESP32-S3: 4,3-inch touchscreen"
-product_verdict: "Een betaalbare ESP32-S3-HMI met een 4,3-inch IPS-scherm en twee touchopties. De capacitieve versie lijkt voor slechts €3 extra de betere keuze, maar controleer het exacte model."
-seo_title: "Guition JC4827W543: review, pinout, ESPHome en prijs"
-seo_description: "Guition JC4827W543-gids: 480×272 IPS-scherm, ESP32-S3, resistieve versus capacitieve touch, pinout, ESPHome, LVGL en AliExpress-prijzen."
+title: "Guition JC4827W543: specificaties, pinout, ESPHome en prijs"
+product_verdict: "Beoordeling op basis van specificaties: 4,3-inch ESP32-S3-HMI met 480×272 IPS, 8 MB PSRAM en twee touchopties."
+seo_title: "Guition JC4827W543: specificaties, pinout en prijs"
+seo_description: "Guition JC4827W543-gids: 4,3-inch 480×272 IPS-scherm, ESP32-S3, resistieve of capacitieve touch, pinout en ESPHome."
 product_id: guition-jc4827w543
 category: Displays
 manufacturer: "Guition"
@@ -82,21 +82,6 @@ specifications:
     value: "5V-ingang; de print ondersteunt ook een accu"
   - name: Afmetingen print
     value: "120,0 × 70,2 mm"
-editorial_review:
-  rating: 8.4
-  best_rating: 10
-  worst_rating: 1
-  author: "Embedded Nerd"
-  summary: "Redactionele beoordeling op basis van specificaties, geen praktijktest. De JC4827W543 biedt een interessant ESP32-S3-touchplatform voor deze prijs; de capacitieve versie is met slechts €3 extra bijzonder aantrekkelijk. De belangrijkste aandachtspunten zijn 4 MB Flash en het controleren van drivers en printrevisie."
-  pros:
-    - "4,3-inch 480×272 IPS-scherm"
-    - "8 MB OPI PSRAM"
-    - "Twee touchopties"
-    - "Wi-Fi, Bluetooth en microSD-uitbreiding"
-  cons:
-    - "Slechts 4 MB Flash"
-    - "Pinnen en drivers van de exacte revisie controleren"
-    - "Nog niet fysiek getest door Embedded Nerd"
 permalink: /products/guition-jc4827w543/
 links:
   - title: "Officiële Guition JC4827W543-specificaties"
@@ -225,7 +210,7 @@ Controleer vóór het bestellen zorgvuldig de gekozen variant en de inhoud van d
 
 1. Kies **JC4827W543R** voor resistieve touch of **JC4827W543C** voor capacitieve touch.
 2. Controleer of de aanbieding alleen het display/controllerbord bevat of ook kabels en accessoires.
-3. Controleer of de geselecteerde optie nog de verwachte prijs toont en bekijk verzending, btw en levering naar Portugal.
+3. Controleer of de geselecteerde optie nog de verwachte prijs toont en bekijk verzending, btw en the destination.
 4. Controleer de PCB-revisie voordat je een pinout of firmwareconfiguratie gebruikt.
 
 De twee aankoopknoppen hieronder openen dezelfde AliExpress-aanbieding. Selecteer de overeenkomstige R- of C-optie op de verkoperspagina voordat je betaalt. De getoonde prijzen zijn door de site-eigenaar aangeleverd en garanderen niet het uiteindelijke afrekenbedrag.
