@@ -2,6 +2,24 @@
 layout: product
 internal_links: true
 title: "Seeed Studio reTerminal E1001 7.5-inch Monochrome ePaper Display"
+product_verdict: "A practical 7.5-inch monochrome ePaper terminal for low-power dashboards and information boards. Partial refresh makes it more responsive than the color E1002, but the four-level grayscale panel and lack of touch input limit interactive use."
+editorial_review:
+  rating: 8.6
+  best_rating: 10
+  worst_rating: 1
+  author: "Embedded Nerd"
+  summary: "The reTerminal E1001 combines a 7.5-inch 800 × 480 monochrome ePaper panel with an ESP32-S3, 8MB PSRAM, 32MB Flash, Wi-Fi, Bluetooth and a 2000mAh battery. Partial refresh is its main advantage for status boards and periodically updated Home Assistant dashboards. Its straightforward monochrome display is practical, but it has no capacitive touchscreen and only four grayscale levels."
+  methodology: "This editorial assessment is based on Seeed Studio's published specifications, product documentation and ESPHome/Arduino resources. Embedded Nerd has not physically tested the E1001. The score reflects documented hardware capability, integration resources and stated limitations, not laboratory measurements or long-term battery testing."
+  pros:
+    - "7.5-inch 800 × 480 monochrome ePaper display suited to readable information panels"
+    - "Partial refresh supports quicker updates than the color E1002 and E1004"
+    - "ESP32-S3, 32MB Flash, 8MB PSRAM, Wi-Fi and Bluetooth in an integrated terminal"
+    - "Seeed provides ESPHome and Arduino documentation for the E Series"
+  cons:
+    - "No capacitive touchscreen, so it is not a direct-touch control panel"
+    - "Four grayscale levels offer less tonal detail than the E1003's 16 levels"
+    - "The 2000mAh battery's up-to-three-month figure is a manufacturer estimate and depends on usage"
+    - "The smaller 7.5-inch panel may be restrictive for dense dashboards"
 seo_title: "Seeed reTerminal E1001 Review: Specs & ESPHome"
 seo_description: "Is the reTerminal E1001 worth it? 7.5-inch monochrome ePaper specs, ESP32-S3, partial refresh, ESPHome setup and Home Assistant ideas."
 product_id: seeed-reterminal-e1001
