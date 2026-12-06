@@ -210,7 +210,7 @@ Antes de encomendar, verifica cuidadosamente a variante e o conteúdo da embalag
 
 1. Seleciona **JC4827W543R** para toque resistivo ou **JC4827W543C** para toque capacitivo.
 2. Confirma se o anúncio inclui apenas a placa com ecrã ou também cabos e acessórios.
-3. Verifica se a opção selecionada mantém o preço indicado e confirma portes, IVA e the destination.
+3. Confirma o preço atual da opção escolhida, bem como os portes e o IVA aplicáveis ao destino.
 4. Confirma a revisão da PCB antes de utilizares um pinout ou uma configuração de firmware.
 
 Os dois botões de compra abaixo abrem o mesmo anúncio AliExpress. Seleciona a opção R ou C correspondente na página do vendedor antes de pagar. Os preços apresentados foram fornecidos pelo proprietário do site e não garantem o total final no checkout.
