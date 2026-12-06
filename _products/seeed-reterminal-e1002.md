@@ -113,6 +113,10 @@ The E1002 has no capacitive touchscreen. Plan the interface around displayed inf
 - **Battery expectations:** Seeed's up-to-three-month figure is a published estimate. Refresh frequency, Wi-Fi use and firmware affect actual runtime.
 - **Color trade-off:** Spectra 6 provides color, but the E1002 is not the right choice for frequent partial updates.
 
+
+
+Explore the other models: [reTerminal E1001](/products/seeed-reterminal-e1001/) · [reTerminal E1003](/products/seeed-reterminal-e1003/) · [reTerminal E1004](/products/seeed-reterminal-e1004/).
+
 ## Compare the reTerminal E Series
 
 See the [Embedded Nerd comparison of all four reTerminal E Series models](/seeed-reterminal-e-series-comparison/) to compare display size, color, touch support, refresh speed, battery life and software compatibility.
