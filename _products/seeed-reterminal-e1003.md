@@ -121,6 +121,10 @@ The E1003's capacitive touch controller is GT911. Seeed's advanced cookbook incl
 - **Battery expectations:** the up-to-six-month figure is a manufacturer estimate. Actual runtime depends on refresh frequency, wireless activity, firmware and touch usage.
 - **Color limitation:** the E1003 is monochrome. Choose an E1002 or E1004 for Spectra 6 color.
 
+
+
+Explore the other models: [reTerminal E1001](/products/seeed-reterminal-e1001/) · [reTerminal E1002](/products/seeed-reterminal-e1002/) · [reTerminal E1004](/products/seeed-reterminal-e1004/).
+
 ## Compare the reTerminal E Series
 
 See the [Embedded Nerd comparison of all four reTerminal E Series models](/seeed-reterminal-e-series-comparison/) to compare display size, color, touch support, refresh speed, battery life and software compatibility.
