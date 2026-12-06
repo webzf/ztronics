@@ -70,6 +70,8 @@ For a demanding GUI, check the exact board rather than selecting it only because
 
 The Embedded Nerd catalog includes 4.3-inch ESP32 display hardware such as the Waveshare ESP32-S3-Touch-LCD-4.3, with an 800×480 IPS display, RGB interface, capacitive touch, I²C touch, 16 MB Flash and 8 MB PSRAM.
 
+For a lower-resolution, lower-cost alternative, see the [Guition JC4827W543](/products/guition-jc4827w543/), a 4.3-inch 480×272 ESP32-S3 board available with resistive or capacitive touch. Its pixel count is about one-third of an 800×480 panel, reducing framebuffer demands.
+
 See the product page for the exact hardware configuration and documentation.
 
 You can also compare the [Waveshare ESP32-S3-Touch-LCD-4.3 product page](/products/waveshare-esp32-s3-touch-lcd-4-3/) with other hardware returned by the selector.
