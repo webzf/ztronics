@@ -2,7 +2,7 @@
 {% assign resistive = commerce.variants.resistive %}
 {% assign capacitive = commerce.variants.capacitive %}
 <div class="en-product-cta__buttons en-product-cta__buttons--variants">
-  <a class="en-buy-button" href="{{ resistive.product_url }}" target="_blank" rel="noopener noreferrer">
+  <a class="en-buy-button" href="{{ commerce.stores.aliexpress.product_url }}" target="_blank" rel="nofollow sponsored noopener">
     <span class="en-buy-icon"><i class="fas fa-hand-pointer"></i></span>
     <span class="en-buy-text">
       <strong>{% if site.active_lang == 'pt' %}Toque resistivo — €28{% elsif site.active_lang == 'it' %}Touch resistivo — €28{% elsif site.active_lang == 'nl' %}Resistieve touch — €28{% elsif site.active_lang == 'pl' %}Dotyk rezystancyjny — €28{% else %}Resistive Touch — €28{% endif %}</strong>
@@ -10,7 +10,7 @@
     </span>
     <span class="en-buy-arrow"><i class="fas fa-chevron-right"></i></span>
   </a>
-  <a class="en-buy-button preferred" href="{{ capacitive.product_url }}" target="_blank" rel="noopener noreferrer">
+  <a class="en-buy-button preferred" href="{{ commerce.stores.aliexpress.product_url }}" target="_blank" rel="nofollow sponsored noopener">
     <span class="en-buy-icon"><i class="fas fa-hand-pointer"></i></span>
     <span class="en-buy-text">
       <strong>{% if site.active_lang == 'pt' %}Toque capacitivo — €31{% elsif site.active_lang == 'it' %}Touch capacitivo — €31{% elsif site.active_lang == 'nl' %}Capacitieve touch — €31{% elsif site.active_lang == 'pl' %}Dotyk pojemnościowy — €31{% else %}Capacitive Touch — €31{% endif %}</strong>
