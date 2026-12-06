@@ -5,7 +5,7 @@ locale: es-ES
 toc_label: Contenido
 page_id: product-guition-jc4827w543
 translation_id: guition-jc4827w543
-available_languages: [en, de, es, it, nl, pl, pt]
+available_languages: [en, de, es, it, nl, pl, pt, fr]
 english_url: /products/guition-jc4827w543/
 german_url: /de/products/guition-jc4827w543/
 spanish_url: /es/products/guition-jc4827w543/
@@ -13,6 +13,7 @@ italian_url: /it/products/guition-jc4827w543/
 dutch_url: /nl/products/guition-jc4827w543/
 polish_url: /pl/products/guition-jc4827w543/
 portuguese_url: /pt/products/guition-jc4827w543/
+french_url: /fr/products/guition-jc4827w543/
 internal_links: true
 title: "Guition JC4827W543: especificaciones, pinout, ESPHome y precio"
 product_verdict: "Valoración basada en especificaciones: HMI ESP32-S3 de 4,3 pulgadas, pantalla IPS 480×272, 8 MB de PSRAM y dos opciones táctiles."
