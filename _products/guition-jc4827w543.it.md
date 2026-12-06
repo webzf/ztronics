@@ -21,10 +21,10 @@ dutch_url: /nl/products/guition-jc4827w543/
 polish_url: /pl/products/guition-jc4827w543/
 portuguese_url: /pt/products/guition-jc4827w543/
 internal_links: true
-title: "Guition JC4827W543 ESP32-S3: display touch da 4,3 pollici"
-product_verdict: "Un HMI ESP32-S3 economico con display IPS da 4,3 pollici e due opzioni touch. La versione capacitiva sembra conveniente con soli 3 € in più, ma verifica il codice esatto."
-seo_title: "Guition JC4827W543: recensione, pinout, ESPHome e prezzo"
-seo_description: "Guida al Guition JC4827W543: display IPS 480×272, ESP32-S3, confronto touch resistivo e capacitivo, pinout, ESPHome, LVGL e prezzi AliExpress."
+title: "Guition JC4827W543: specifiche, pinout, ESPHome e prezzo"
+product_verdict: "Valutazione basata sulle specifiche: HMI ESP32-S3 da 4,3 pollici con IPS 480×272, 8 MB PSRAM e due opzioni touch."
+seo_title: "Guition JC4827W543: specifiche, pinout e prezzo"
+seo_description: "Guida al Guition JC4827W543: display IPS 480×272, ESP32-S3, touch resistivo o capacitivo, pinout e configurazione ESPHome."
 product_id: guition-jc4827w543
 category: Displays
 manufacturer: "Guition"
@@ -82,21 +82,6 @@ specifications:
     value: "Ingresso 5 V; la scheda supporta anche una batteria"
   - name: Dimensioni scheda
     value: "120,0 × 70,2 mm"
-editorial_review:
-  rating: 8.4
-  best_rating: 10
-  worst_rating: 1
-  author: "Embedded Nerd"
-  summary: "Valutazione editoriale basata sulle specifiche, non su un test pratico. JC4827W543 offre una piattaforma touch ESP32-S3 interessante per il prezzo; la versione capacitiva è particolarmente interessante con soli 3 € in più. I principali limiti sono i 4 MB di Flash e la necessità di verificare driver e revisione della scheda."
-  pros:
-    - "Display IPS da 4,3 pollici e 480×272"
-    - "8 MB di PSRAM OPI"
-    - "Due opzioni touch"
-    - "Wi-Fi, Bluetooth e slot microSD"
-  cons:
-    - "Solo 4 MB di Flash"
-    - "Verificare pin e driver della revisione esatta"
-    - "Non è stato ancora testato fisicamente da Embedded Nerd"
 permalink: /products/guition-jc4827w543/
 links:
   - title: "Specifiche ufficiali Guition JC4827W543"
@@ -137,7 +122,7 @@ related:
 
 Il **Guition JC4827W543** è una scheda HMI ESP32-S3 con display IPS da 4,3 pollici e risoluzione 480×272. Integra un modulo ESP32-S3-WROOM-1-N4R8, 8 MB di PSRAM OPI, 4 MB di Flash, connettività wireless e due opzioni touch: resistiva o capacitiva. È interessante per pannelli Home Assistant, interfacce LVGL, piccoli sistemi di controllo e dashboard embedded.
 
-L’inserzione AliExpress indicata per questa pagina mostra due prezzi: **28 € per la versione resistiva JC4827W543R** e **31 € per la versione capacitiva JC4827W543C**. Entrambi i pulsanti aprono la stessa inserzione: seleziona la variante corretta prima di completare l’acquisto. I prezzi sono quelli forniti per questa inserzione e possono cambiare; verifica spedizione, IVA e totale finale per il Portogallo.
+Prezzi indicativi su AliExpress: **28 € per JC4827W543R con touch resistivo** e **31 € per JC4827W543C con touch capacitivo**. Il link di acquisto apre la stessa inserzione; seleziona R o C su AliExpress. Spedizione e IVA variano in base alla destinazione.
 
 ## Vale la pena acquistare Guition JC4827W543?
 
@@ -225,7 +210,7 @@ Prima di ordinare, controlla attentamente la variante e il contenuto della confe
 
 1. Seleziona **JC4827W543R** per il touch resistivo o **JC4827W543C** per il touch capacitivo.
 2. Verifica se l’inserzione include solo la scheda display/controller oppure anche cavi e accessori.
-3. Controlla che l’opzione selezionata mostri ancora il prezzo previsto e verifica spedizione, IVA e consegna in Portogallo.
+3. Controlla che l’opzione selezionata mostri ancora il prezzo previsto e verifica spedizione, IVA e the destination.
 4. Verifica la revisione della PCB prima di usare un pinout o una configurazione firmware.
 
 I due pulsanti qui sotto aprono la stessa inserzione AliExpress. Seleziona la corrispondente opzione R o C nella pagina del venditore prima di pagare. I prezzi mostrati sono stati forniti dal proprietario del sito e non garantiscono il totale finale al checkout.
