@@ -183,7 +183,7 @@ La placa no es un dispositivo Home Assistant listo para usar. Tendrás que crear
 
 1. Selecciona **JC4827W543R** para tacto resistivo o **JC4827W543C** para capacitivo.
 2. Comprueba si el anuncio incluye solo la placa con pantalla o también cables y accesorios.
-3. Verifica el precio de la opción elegida, el envío, el IVA y la the destination.
+3. Comprueba el precio actual de la variante elegida, además del envío y el IVA aplicables al destino.
 4. Comprueba la revisión de la PCB antes de utilizar un pinout o una configuración de firmware.
 
 Los dos botones de compra abren el mismo anuncio de AliExpress. Selecciona allí la variante R o C correspondiente antes de pagar.
