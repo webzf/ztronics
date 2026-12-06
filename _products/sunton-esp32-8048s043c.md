@@ -160,4 +160,6 @@ For wiring, code, touch setup and known limitations, read the [pinout & setup gu
 - [ESP32 display boards with PSRAM](/tools/esp32-touchscreen-selector/esp32-display-psram/)
 - [ESP32 Touchscreen Displays Guide](/esp32-touchscreen-displays-guide/)
 - [Waveshare ESP32-S3-Touch-LCD-4.3](/products/waveshare-esp32-s3-touch-lcd-4-3/)
+
+- [Guition JC4827W543](/products/guition-jc4827w543/) — a lower-cost 4.3-inch 480×272 alternative with resistive or capacitive touch.
 - [Guition ESP32-S3-4848S040](/products/guition-esp32-s3-4848s040/) — a smaller square 4-inch 480×480 alternative.
