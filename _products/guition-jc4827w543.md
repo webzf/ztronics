@@ -20,10 +20,10 @@ dutch_url: /nl/products/guition-jc4827w543/
 polish_url: /pl/products/guition-jc4827w543/
 portuguese_url: /pt/products/guition-jc4827w543/
 internal_links: true
-title: "Guition JC4827W543 ESP32-S3 4.3-Inch Touch Display"
-product_verdict: "An affordable 4.3-inch ESP32-S3 HMI with 480×272 IPS display, 8MB PSRAM and two touch options. The capacitive version looks like the better buy for just €3 more, but check the exact SKU."
-seo_title: "Guition JC4827W543: Review, Pinout, ESPHome & Price"
-seo_description: "Guition JC4827W543 review and guide: 4.3-inch 480×272 ESP32-S3 display, resistive vs capacitive touch, pinout, ESPHome, LVGL and AliExpress prices."
+title: "Guition JC4827W543: Specs, Pinout, ESPHome & Price"
+product_verdict: "Specification-based verdict: a low-cost 4.3-inch ESP32-S3 HMI with 480×272 IPS display, 8MB PSRAM and resistive or capacitive touch options."
+seo_title: "Guition JC4827W543: Specs, Pinout, ESPHome & Price"
+seo_description: "Guition JC4827W543 specs, 4.3-inch 480×272 display, ESP32-S3, resistive vs capacitive touch, pinout, ESPHome setup and price."
 product_id: guition-jc4827w543
 category: Displays
 manufacturer: "Guition"
@@ -81,21 +81,6 @@ specifications:
     value: "5 V input; battery support is provided on the board"
   - name: Board Dimensions
     value: "120.0 × 70.2 mm"
-editorial_review:
-  rating: 8.4
-  best_rating: 10
-  worst_rating: 1
-  author: "Embedded Nerd"
-  summary: "Specification-based editorial assessment, not a hands-on test. The JC4827W543 offers a useful ESP32-S3 touchscreen platform at a competitive price; the capacitive variant is especially attractive for a €3 premium. The limited 4MB Flash and the need to verify display and touch drivers are the main caveats."
-  pros:
-    - "4.3-inch 480×272 IPS display"
-    - "8MB OPI PSRAM"
-    - "Two touch options to suit different budgets"
-    - "Wi-Fi, Bluetooth and microSD expansion"
-  cons:
-    - "Only 4MB Flash"
-    - "Pin and driver details should be checked against the exact revision"
-    - "No hands-on Embedded Nerd test has been performed"
 permalink: /products/guition-jc4827w543/
 links:
   - title: "Official Guition JC4827W543 specifications"
@@ -136,7 +121,7 @@ related:
 
 The **Guition JC4827W543** is a compact 4.3-inch ESP32-S3 HMI board with a 480×272 IPS display. It combines an ESP32-S3-WROOM-1-N4R8 module, 8MB OPI PSRAM, 4MB Flash, wireless connectivity and a choice of resistive or capacitive touch. It is an interesting option for Home Assistant panels, LVGL interfaces, small control systems and embedded dashboards.
 
-The AliExpress listing supplied for this page shows two prices: **€28 for the resistive JC4827W543R** and **€31 for the capacitive JC4827W543C**. Both buttons lead to the same listing, where you must select the correct touch option before checkout. Prices are the values supplied for this listing and may change; confirm shipping, VAT and the final Portugal checkout total.
+Indicative AliExpress prices: **€28 for the resistive JC4827W543R** and **€31 for the capacitive JC4827W543C**. The purchase link opens the same listing for both variants; select R or C on AliExpress. Shipping and VAT vary by destination, so confirm the final price before ordering.
 
 ## Is the Guition JC4827W543 worth buying?
 
@@ -224,10 +209,10 @@ Before ordering, check the selected variant and package contents carefully:
 
 1. Select **JC4827W543R** for resistive touch or **JC4827W543C** for capacitive touch.
 2. Check whether the listing includes the display/controller board only or additional cables and accessories.
-3. Confirm the selected option still shows the expected price and check shipping, VAT and delivery to Portugal.
+3. Check the current price for the selected option, plus shipping and VAT for your delivery destination.
 4. Verify the PCB revision before using a pinout or firmware configuration.
 
-The two purchase buttons below open the same AliExpress listing. Select the corresponding R or C option on the seller page before paying. The prices shown here are listing prices supplied by the site owner, not a guarantee of the final checkout total.
+The AliExpress link opens the shared listing. Select the corresponding R or C variant on the seller page before paying. Indicative prices are €28 for R and €31 for C; shipping and VAT vary by destination.
 
 ## FAQ
 
@@ -253,11 +238,11 @@ For most finger-operated dashboards, yes. The €3 premium is small relative to 
 
 ## Compare other ESP32 touchscreen displays
 
-| Board | Display | Main difference |
+| Board | Display | Indicative price | Main difference |
 |---|---|---|
-| **Guition JC4827W543** | 4.3-inch, 480×272 | Affordable ESP32-S3 panel with resistive or capacitive touch |
-| [Guition JC8048W550](/products/guition-jc8048w550/) | 5-inch, 800×480 | Larger, higher-resolution landscape screen |
-| [Sunton ESP32-8048S043C](/products/sunton-esp32-8048s043c/) | 4.3-inch, 800×480 | Same screen size but higher resolution |
-| [Waveshare ESP32-S3-Touch-LCD-4.3](/products/waveshare-esp32-s3-touch-lcd-4-3/) | 4.3-inch, 800×480 | Alternative 4.3-inch ESP32-S3 platform |
+| **Guition JC4827W543** | 4.3-inch, 480×272 | **€28–€31** | Affordable ESP32-S3 panel with resistive or capacitive touch |
+| [Guition JC8048W550](/products/guition-jc8048w550/) | 5-inch, 800×480 | Not verified | Larger, higher-resolution landscape screen |
+| [Sunton ESP32-8048S043C](/products/sunton-esp32-8048s043c/) | 4.3-inch, 800×480 | Not verified | Same screen size but higher resolution |
+| [Waveshare ESP32-S3-Touch-LCD-4.3](/products/waveshare-esp32-s3-touch-lcd-4-3/) | 4.3-inch, 800×480 | Not verified | Alternative 4.3-inch ESP32-S3 platform |
 
-For more options, use the [ESP32 Touchscreen Selector](/tools/esp32-touchscreen-selector/) to compare display size, resolution, touch technology and controller platforms.
+An 800×480 panel has 384,000 pixels, compared with 130,560 pixels on 480×272 — almost **three times the pixel count**. The higher-resolution options offer more workspace, while the JC4827W543 has a lower pixel and framebuffer burden. For more options, use the [ESP32 Touchscreen Selector](/tools/esp32-touchscreen-selector/) to compare display size, resolution, touch technology and controller platforms.
