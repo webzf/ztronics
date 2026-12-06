@@ -2325,6 +2325,278 @@
       },
       "image": "/assets/images/products/guition-jc8048w550-kit.webp",
       "image_alt": "Guition JC8048W550 5-inch 800×480 ESP32-S3 touchscreen module"
+    },
+    {
+      "id": "guition-jc4827w543r",
+      "name": "Guition JC4827W543R — Resistive Touch",
+      "manufacturer": "Guition",
+      "product_type": "board_with_display",
+      "category": "board_with_display",
+      "description": "4.3-inch ESP32-S3 display board with 480×272 IPS panel, 8MB OPI PSRAM and resistive touch.",
+      "product_url": "/products/guition-jc4827w543/",
+      "documentation_url": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/FTPData/UEditor/file/2026121/1768961095791/JC4827W543%20Specifications-EN.pdf",
+      "tags": [
+        "Guition",
+        "ESP32-S3",
+        "480x272",
+        "QSPI",
+        "resistive-touch",
+        "XPT2046"
+      ],
+      "esp32": {
+        "family": [
+          "ESP32-S3"
+        ],
+        "exact_mcu": "ESP32-S3",
+        "cores": null,
+        "cpu_frequency_mhz": null,
+        "flash_mb": 4,
+        "ram_mb": null,
+        "psram_mb": 8
+      },
+      "wireless": {
+        "wifi": true,
+        "bluetooth": true,
+        "ble": true
+      },
+      "usb": {
+        "usb_available": true,
+        "usb_type": null,
+        "native_usb": null,
+        "uart_bridge": null,
+        "native_usb_functionality": [],
+        "usb_notes": null
+      },
+      "display": {
+        "display_present": true,
+        "technology": "TFT",
+        "monochrome": false,
+        "color": true,
+        "transparent": null,
+        "shape": "rectangular",
+        "size_inches": 4.3,
+        "resolution": {
+          "width": 480,
+          "height": 272
+        },
+        "aspect_ratio": "5:3",
+        "controller": "NV3041A",
+        "interface": "QSPI"
+      },
+      "touch": {
+        "touch": true,
+        "touch_type": "resistive",
+        "touch_controller": "XPT2046",
+        "touch_interface": "SPI"
+      },
+      "interfaces": {
+        "i2c": false,
+        "spi": true,
+        "uart": true,
+        "rgb": false,
+        "other": []
+      },
+      "display_touch_bus": {
+        "display_bus": "QSPI",
+        "touch_bus": "SPI",
+        "shared_bus": false,
+        "separate_bus": true,
+        "chip_select": null,
+        "dc": null,
+        "irq": null,
+        "reset": null,
+        "relevant_gpio": []
+      },
+      "hardware": {
+        "total_gpio": null,
+        "free_gpio": null,
+        "reserved_gpio": [],
+        "display_gpio": [],
+        "touch_gpio": [],
+        "microsd": true,
+        "battery": null,
+        "battery_charging": true,
+        "power_input": null,
+        "connectors": [],
+        "buttons": null,
+        "led": null,
+        "camera": null,
+        "audio": null,
+        "sensors": [],
+        "other_peripherals": []
+      },
+      "certification": {
+        "ce": null,
+        "fcc": null,
+        "other": []
+      },
+      "physical": {
+        "dimensions": "120.0 × 70.2 mm",
+        "mounting_holes": null,
+        "form_factor": null
+      },
+      "sources": [
+        {
+          "type": "manufacturer-documentation",
+          "url": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/FTPData/UEditor/file/2026121/1768961095791/JC4827W543%20Specifications-EN.pdf"
+        },
+        {
+          "type": "embedded-nerd-product",
+          "url": "/products/guition-jc4827w543/"
+        }
+      ],
+      "data_quality": "verified_manufacturer",
+      "software": {
+        "lvgl": {
+          "support": true,
+          "level": "ready",
+          "framework": "Arduino, ESP-IDF"
+        }
+      },
+      "features": {
+        "battery": true,
+        "imu": null,
+        "rtc": null,
+        "audio": null
+      },
+      "manufacturer_sku": "JC4827W543R",
+      "image": "/assets/images/products/jc4827w543-front.webp"
+    },
+    {
+      "id": "guition-jc4827w543c",
+      "name": "Guition JC4827W543C — Capacitive Touch",
+      "manufacturer": "Guition",
+      "product_type": "board_with_display",
+      "category": "board_with_display",
+      "description": "4.3-inch ESP32-S3 display board with 480×272 IPS panel, 8MB OPI PSRAM and capacitive touch.",
+      "product_url": "/products/guition-jc4827w543/",
+      "documentation_url": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/FTPData/UEditor/file/2026121/1768961095791/JC4827W543%20Specifications-EN.pdf",
+      "tags": [
+        "Guition",
+        "ESP32-S3",
+        "480x272",
+        "QSPI",
+        "capacitive-touch",
+        "GT911"
+      ],
+      "esp32": {
+        "family": [
+          "ESP32-S3"
+        ],
+        "exact_mcu": "ESP32-S3",
+        "cores": null,
+        "cpu_frequency_mhz": null,
+        "flash_mb": 4,
+        "ram_mb": null,
+        "psram_mb": 8
+      },
+      "wireless": {
+        "wifi": true,
+        "bluetooth": true,
+        "ble": true
+      },
+      "usb": {
+        "usb_available": true,
+        "usb_type": null,
+        "native_usb": null,
+        "uart_bridge": null,
+        "native_usb_functionality": [],
+        "usb_notes": null
+      },
+      "display": {
+        "display_present": true,
+        "technology": "TFT",
+        "monochrome": false,
+        "color": true,
+        "transparent": null,
+        "shape": "rectangular",
+        "size_inches": 4.3,
+        "resolution": {
+          "width": 480,
+          "height": 272
+        },
+        "aspect_ratio": "5:3",
+        "controller": "NV3041A",
+        "interface": "QSPI"
+      },
+      "touch": {
+        "touch": true,
+        "touch_type": "capacitive",
+        "touch_controller": "GT911",
+        "touch_interface": "I2C"
+      },
+      "interfaces": {
+        "i2c": true,
+        "spi": false,
+        "uart": true,
+        "rgb": false,
+        "other": []
+      },
+      "display_touch_bus": {
+        "display_bus": "QSPI",
+        "touch_bus": "I2C",
+        "shared_bus": false,
+        "separate_bus": true,
+        "chip_select": null,
+        "dc": null,
+        "irq": null,
+        "reset": null,
+        "relevant_gpio": []
+      },
+      "hardware": {
+        "total_gpio": null,
+        "free_gpio": null,
+        "reserved_gpio": [],
+        "display_gpio": [],
+        "touch_gpio": [],
+        "microsd": true,
+        "battery": null,
+        "battery_charging": true,
+        "power_input": null,
+        "connectors": [],
+        "buttons": null,
+        "led": null,
+        "camera": null,
+        "audio": null,
+        "sensors": [],
+        "other_peripherals": []
+      },
+      "certification": {
+        "ce": null,
+        "fcc": null,
+        "other": []
+      },
+      "physical": {
+        "dimensions": "120.0 × 70.2 mm",
+        "mounting_holes": null,
+        "form_factor": null
+      },
+      "sources": [
+        {
+          "type": "manufacturer-documentation",
+          "url": "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/FTPData/UEditor/file/2026121/1768961095791/JC4827W543%20Specifications-EN.pdf"
+        },
+        {
+          "type": "embedded-nerd-product",
+          "url": "/products/guition-jc4827w543/"
+        }
+      ],
+      "data_quality": "verified_manufacturer",
+      "software": {
+        "lvgl": {
+          "support": true,
+          "level": "ready",
+          "framework": "Arduino, ESP-IDF"
+        }
+      },
+      "features": {
+        "battery": true,
+        "imu": null,
+        "rtc": null,
+        "audio": null
+      },
+      "manufacturer_sku": "JC4827W543C",
+      "image": "/assets/images/products/jc4827w543-front.webp"
     }
   ]
 }
