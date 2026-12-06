@@ -617,3 +617,30 @@
   width: 100%;
   height: auto;
 }
+
+
+/* JC4827W543 product photo gallery */
+.en-product-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0 2rem;
+}
+.en-product-gallery figure {
+  margin: 0;
+  min-width: 0;
+}
+.en-product-gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  border-radius: 8px;
+}
+.en-product-gallery figcaption {
+  margin-top: 0.45rem;
+  font-size: 0.875rem;
+  line-height: 1.45;
+  opacity: 0.8;
+}
