@@ -2,14 +2,14 @@
 layout: product
 internal_links: true
 title: "Seeed Studio reTerminal E1001 7.5-inch Monochrome ePaper Display"
-seo_title: "Seeed reTerminal E1001: Specs, ESPHome & Where to Buy"
-seo_description: "Seeed Studio reTerminal E1001 specs: 7.5-inch monochrome ePaper, 800×480 resolution, ESP32-S3, 2000mAh battery and Home Assistant support."
+seo_title: "Seeed reTerminal E1001 Review: Specs & ESPHome"
+seo_description: "Is the reTerminal E1001 worth it? 7.5-inch monochrome ePaper specs, ESP32-S3, partial refresh, ESPHome setup and Home Assistant ideas."
 product_id: seeed-reterminal-e1001
 category: Displays
 manufacturer: "Seeed Studio"
 image: "https://files.seeedstudio.com/wiki/reterminal_e10xx/img/24.jpg"
 alt: "Seeed Studio reTerminal E1001 7.5-inch Monochrome ePaper Display"
-excerpt: "A 7.5-inch monochrome ESP32-S3 ePaper terminal with partial refresh, low-power operation and support for ESPHome and Home Assistant."
+excerpt: "A 7.5-inch monochrome ESP32-S3 ePaper terminal with partial refresh, low-power operation and ESPHome and Home Assistant support."
 description: "A 7.5-inch monochrome ESP32-S3 ePaper terminal with partial refresh, low-power operation and support for ESPHome and Home Assistant."
 permalink: /products/seeed-reterminal-e1001/
 header:
@@ -90,6 +90,29 @@ Check the official Seeed Studio listing for current price, stock, shipping desti
 
 [Buy from Seeed Studio](/go/hardware/seeed-reterminal-e1001/)
 
+
+## Is the reTerminal E1001 worth it?
+
+The E1001 is the entry-level monochrome model in the E Series. Its strongest advantage is the combination of a 7.5-inch display, partial refresh and a relatively accessible published starting price. It makes sense for calendars, room status, task lists and Home Assistant dashboards where a few updates per minute are sufficient.
+
+Choose it over the E1002 if refresh speed and monochrome readability matter more than color. Choose the E1003 if you need a much higher-resolution panel or direct capacitive touch input.
+
+## ESPHome setup and Home Assistant
+
+Seeed documents ESPHome support for all four E Series models. The practical workflow is to select **reTerminal E1001** in Seeed's E-Series Firmware Hub, choose the onboard features required by the project, generate the matching YAML and add it to the ESPHome dashboard in Home Assistant.
+
+The E1001 does not have a capacitive touchscreen. Its ESPHome use is therefore focused on displaying information and using the onboard controls and peripherals documented by Seeed.
+
+- [Seeed reTerminal E-Series Firmware Hub and model overview](https://wiki.seeedstudio.com/reterminal_e10xx_main_page/)
+- [Official ESPHome display cookbook](https://wiki.seeedstudio.com/reterminal_e10xx_esphome/)
+- [ESPHome peripherals, battery and low-power cookbook](https://wiki.seeedstudio.com/reterminal_e10xx_with_esphome_advanced/)
+
+## Real-world project considerations
+
+- **Good fit:** room dashboards, calendars, reminders, status panels and text-heavy information boards.
+- **Refresh behavior:** partial refresh is supported; Seeed publishes an approximate 2–5 second refresh figure. Actual results depend on the content and firmware.
+- **Battery expectations:** the up-to-three-month figure is a manufacturer estimate, not a guaranteed runtime. Frequent Wi-Fi activity and screen updates reduce battery life.
+- **Color limitation:** this is a monochrome, four-level grayscale panel. For full color, compare the E1002 or E1004.
 
 ## Compare the reTerminal E Series
 
