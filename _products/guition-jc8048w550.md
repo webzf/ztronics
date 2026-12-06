@@ -267,6 +267,8 @@ The 5-inch landscape display, ESP32-S3 and touch interface make it a suitable ha
 |---|---|---|---|---|
 | **Guition JC8048W550** | 5-inch, 800×480 | NTP / RTP / CTP options | 8MB / 16MB | Larger landscape HMI and monitoring dashboards |
 | [Guition ESP32-S3-4848S040](/products/guition-esp32-s3-4848s040/) | 4-inch, 480×480 | Capacitive | Check product listing | Compact square dashboards |
+
+| [Guition JC4827W543](/products/guition-jc4827w543/) | 4.3-inch, 480×272 | Resistive / capacitive | 8MB / 4MB | Lower-cost, lower-resolution HMI |
 | [Sunton ESP32-8048S043C](/products/sunton-esp32-8048s043c/) | 4.3-inch, 800×480 | Capacitive GT911 | 8MB / 16MB | Smaller 800×480 ESP32-S3 projects |
 | [Waveshare ESP32-S3-Touch-LCD-4.3](/products/waveshare-esp32-s3-touch-lcd-4-3/) | 4.3-inch, 800×480 | Capacitive GT911 | 8MB / 16MB | Alternative 4.3-inch touchscreen platform |
 | [Waveshare ESP32-S3-Touch-LCD-7](/products/waveshare-esp32-s3-touch-lcd-7/) | 7-inch, 800×480 | 5-point capacitive | 8MB / 16MB | Larger 7-inch panel with CAN and RS485 interfaces |
