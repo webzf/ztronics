@@ -20,6 +20,7 @@ guition-jc4827w543:
       product_id: "1005006729377800"
       product_url: "https://s.click.aliexpress.com/e/_c4eIdZ17"
       affiliate_url: "https://s.click.aliexpress.com/e/_c4eIdZ17"
+      last_verified: "2026-12-06"
 
   variants:
     resistive:
@@ -782,7 +783,7 @@ waveshare-esp32-p4-wifi6-touch-lcd-3-4c:
 
 waveshare-esp32-p4-wifi6-touch-lcd-7b:
 
-  preferred_store: amazon
+  preferred_store: aliexpress
 
   notes: "AliExpress and Amazon affiliate offers verified for the ESP32-P4-WIFI6-Touch-LCD-7B."
 
