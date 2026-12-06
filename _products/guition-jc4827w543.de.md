@@ -183,7 +183,7 @@ Das Board ist kein sofort einsatzbereites Home-Assistant-Gerät. Die Oberfläche
 
 1. **JC4827W543R** für resistiven oder **JC4827W543C** für kapazitiven Touch auswählen.
 2. Prüfen, ob nur das Displayboard oder auch Kabel und Zubehör enthalten sind.
-3. Preis, Versand, Mehrwertsteuer und Lieferung nach the destination kontrollieren.
+3. Prüfe den aktuellen Preis der gewählten Variante sowie Versandkosten und Mehrwertsteuer für dein Lieferland.
 4. Vor der Verwendung eines Pinouts oder einer Firmware-Konfiguration die PCB-Revision prüfen.
 
 Beide Kaufschaltflächen öffnen dasselbe AliExpress-Angebot. Wähle dort vor dem Bezahlen die passende R- oder C-Variante aus.
