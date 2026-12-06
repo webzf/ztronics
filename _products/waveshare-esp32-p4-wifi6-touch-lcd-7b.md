@@ -103,8 +103,6 @@ This board makes most sense for a **larger, more demanding HMI** where 1024×600
 
 Before ordering, verify the exact 7B model, required power supply, connectors and accessories. Compare compatible board formats in the [ESP32 display selector](/tools/esp32-touchscreen-selector/), then check the manufacturer's documentation for the final hardware details.
 
-
-
 ## Overview
 
 The **Waveshare ESP32-P4-WIFI6-Touch-LCD-7B** is a high-performance 7-inch HMI development board built around the ESP32-P4 and an ESP32-C6 wireless co-processor.
@@ -185,9 +183,6 @@ The official Waveshare store currently lists the board in standard and camera-bu
 - **[Buy from Waveshare (official store)](https://www.waveshare.com/product/iot-communication/short-range-wireless/esp32-p4-wifi6-touch-lcd-7b.htm)** — official purchase page; choose the standard version or the camera bundle as required.
 - **[Check the AliExpress listing](https://www.aliexpress.com/item/1005010055870735.html)** — marketplace option; verify the seller, exact SKU and included accessories before purchase.
 
-These are currently direct product links, not confirmed Embedded Nerd affiliate links. Replace them with your own affiliate URLs if you have approved tracking links for these exact offers. Prices, stock and shipping costs can change.
-
 ## Development Resources
 
 Waveshare provides Arduino and ESP-IDF examples for the ESP32-P4-WIFI6-Touch-LCD-7B. The official documentation should be checked for current ESP32-P4 toolchain and component requirements before starting a project.
-
