@@ -9,10 +9,10 @@ product_id: waveshare-esp32-c6-touch-amoled-1-8
 category: Displays
 manufacturer: "Waveshare"
 
-image: "https://www.waveshare.com/img/devkit/ESP32-C6-Touch-AMOLED-1.8/ESP32-C6-Touch-AMOLED-1.8-details-7.jpg"
+image: "https://www.waveshare.com/img/devkit/ESP32-C6-Touch-AMOLED-1.8/ESP32-C6-Touch-AMOLED-1.8-details-7.jpg?v=20261206"
 header:
-  teaser: "https://www.waveshare.com/img/devkit/ESP32-C6-Touch-AMOLED-1.8/ESP32-C6-Touch-AMOLED-1.8-details-7.jpg"
-  og_image: "https://www.waveshare.com/img/devkit/ESP32-C6-Touch-AMOLED-1.8/ESP32-C6-Touch-AMOLED-1.8-details-7.jpg"
+  teaser: "https://www.waveshare.com/img/devkit/ESP32-C6-Touch-AMOLED-1.8/ESP32-C6-Touch-AMOLED-1.8-details-7.jpg?v=20261206"
+  og_image: "https://www.waveshare.com/img/devkit/ESP32-C6-Touch-AMOLED-1.8/ESP32-C6-Touch-AMOLED-1.8-details-7.jpg?v=20261206"
   og_image_alt: "Waveshare ESP32-C6-Touch-AMOLED-1.8 1.8 inch ESP32-C6 AMOLED touchscreen board"
 alt: "Waveshare ESP32-C6-Touch-AMOLED-1.8 1.8 inch ESP32-C6 AMOLED touchscreen board"
 
