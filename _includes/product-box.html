@@ -27,6 +27,9 @@ Embedded Nerd Product Box v6 Final
   {% if product.product_id == "seeed-reterminal-e1001" or product.product_id == "seeed-reterminal-e1002" %}
     {% include product-specifications.html product=product %}
     {% include affiliate-disclosure.html commerce=commerce %}
+  {% elsif product.product_id == "guition-jc4827w543" %}
+    {% include product-specifications.html product=product %}
+    {% include guition-jc4827w543-variant-buttons.html %}
   {% elsif product.product_id == "guition-jc8048w550" %}
     {% include guition-cross-sell.html product=product %}
     {% include product-specifications.html product=product %}
