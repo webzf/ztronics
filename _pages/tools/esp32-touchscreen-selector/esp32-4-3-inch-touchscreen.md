@@ -112,6 +112,7 @@ ESP32-S3 boards can be well suited to this class of project, especially when the
 
 - [Waveshare ESP32-S3-Touch-LCD-4.3](/products/waveshare-esp32-s3-touch-lcd-4-3/) — 4.3-inch 800×480 RGB touchscreen.
 - [Sunton ESP32-8048S043C](/products/sunton-esp32-8048s043c/) — another 4.3-inch 800×480 ESP32-S3 touchscreen option.
+- [Guition JC4827W543](/products/guition-jc4827w543/) — 4.3-inch 480×272 ESP32-S3 board with resistive or capacitive touch.
 
 ## Related selectors
 
