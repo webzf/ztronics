@@ -23,6 +23,22 @@ portuguese_url: /pt/products/guition-jc4827w543/
 internal_links: true
 title: "Guition JC4827W543: specificaties, pinout, ESPHome en prijs"
 product_verdict: "Beoordeling op basis van specificaties: 4,3-inch ESP32-S3-HMI met 480×272 IPS, 8 MB PSRAM en twee touchopties."
+editorial_review:
+  rating: 8.9
+  best_rating: 10
+  worst_rating: 1
+  author: "Embedded Nerd"
+  summary: "De JC4827W543 combineert een ESP32-S3, 4,3-inch IPS-scherm, 8 MB PSRAM en microSD-uitbreiding voor een aantrekkelijke prijs. De keuze tussen resistieve en capacitieve touch maakt het bord veelzijdig. De belangrijkste beperking is de resolutie van 480×272 ten opzichte van 800×480-alternatieven; controleer daarom de firmwarecompatibiliteit van de QSPI-configuratie."
+  methodology: "Deze redactionele beoordeling is gebaseerd op de specificaties van de fabrikant, beschikbare documentatie en hardware-informatie uit de community. Embedded Nerd heeft het bord niet fysiek getest. De score weerspiegelt gedocumenteerde functies, veelzijdigheid en prijspositionering, niet gemeten prestaties of betrouwbaarheid op lange termijn."
+  pros:
+    - "ESP32-S3 met 8 MB OPI-PSRAM en 4 MB Flash"
+    - "4,3-inch IPS-scherm met resistieve of capacitieve touch"
+    - "microSD-uitbreiding en Wi-Fi/Bluetooth-connectiviteit"
+    - "Compact bord met een aantrekkelijke richtprijs"
+  cons:
+    - "480×272 heeft een lagere resolutie dan gangbare 800×480-alternatieven"
+    - "De firmwareconfiguratie voor display en touch kan bordspecifieke aanpassingen vereisen"
+    - "Geen onafhankelijke praktijktests of gemeten stroomverbruik"
 seo_title: "Guition JC4827W543: specificaties, pinout en prijs"
 seo_description: "Guition JC4827W543-gids: 4,3-inch 480×272 IPS-scherm, ESP32-S3, resistieve of capacitieve touch, pinout en ESPHome."
 product_id: guition-jc4827w543
