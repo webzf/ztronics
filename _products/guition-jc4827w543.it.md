@@ -128,7 +128,7 @@ Prezzi indicativi su AliExpress: **28 € per JC4827W543R con touch resistivo** 
 
 A questi prezzi, JC4827W543 merita attenzione se cerchi un ESP32-S3 integrato con un touchscreen da 4,3 pollici, senza assemblare separatamente display e controller. La nostra scelta è la versione capacitiva: la differenza di 3 € è contenuta e il touch capacitivo è generalmente più comodo per le dashboard moderne.
 
-Questa è una valutazione editoriale basata sulle specifiche, non una recensione pratica. Non abbiamo testato fisicamente la scheda, misurato i consumi o verificato tutte le configurazioni firmware. Usa pinout ed esempi della community come punto di partenza e controllali per la revisione esatta della scheda.
+Questa è una valutazione editoriale basata sulle specifiche, non un test pratico. Non abbiamo testato fisicamente la scheda, misurato i consumi o verificato tutte le configurazioni firmware. Usa pinout ed esempi della community come punto di partenza e controllali per la revisione esatta della scheda.
 
 ## Touch resistivo o capacitivo: quale scegliere?
 
@@ -210,7 +210,7 @@ Prima di ordinare, controlla attentamente la variante e il contenuto della confe
 
 1. Seleziona **JC4827W543R** per il touch resistivo o **JC4827W543C** per il touch capacitivo.
 2. Verifica se l’inserzione include solo la scheda display/controller oppure anche cavi e accessori.
-3. Controlla che l’opzione selezionata mostri ancora il prezzo previsto e verifica spedizione, IVA e the destination.
+3. Controlla il prezzo aggiornato della variante scelta, oltre alle spese di spedizione e all’IVA applicabili alla destinazione.
 4. Verifica la revisione della PCB prima di usare un pinout o una configurazione firmware.
 
 I due pulsanti qui sotto aprono la stessa inserzione AliExpress. Seleziona la corrispondente opzione R o C nella pagina del venditore prima di pagare. I prezzi mostrati sono stati forniti dal proprietario del sito e non garantiscono il totale finale al checkout.
