@@ -23,6 +23,22 @@ portuguese_url: /pt/products/guition-jc4827w543/
 internal_links: true
 title: "Guition JC4827W543: specyfikacja, pinout, ESPHome i cena"
 product_verdict: "Ocena na podstawie specyfikacji: panel HMI ESP32-S3 4,3 cala, IPS 480×272, 8 MB PSRAM i dwa warianty dotyku."
+editorial_review:
+  rating: 8.9
+  best_rating: 10
+  worst_rating: 1
+  author: "Embedded Nerd"
+  summary: "JC4827W543 łączy ESP32-S3, 4,3-calowy ekran IPS, 8 MB PSRAM i obsługę kart microSD w atrakcyjnej cenie. Wybór między dotykiem rezystancyjnym i pojemnościowym zwiększa wszechstronność. Głównym ograniczeniem jest rozdzielczość 480×272 w porównaniu z modelami 800×480; należy dokładnie sprawdzić zgodność firmware z konfiguracją QSPI."
+  methodology: "Ta ocena redakcyjna opiera się na specyfikacji producenta, dostępnej dokumentacji i informacjach sprzętowych społeczności. Embedded Nerd nie testował fizycznie tej płytki. Ocena uwzględnia udokumentowane funkcje, wszechstronność i pozycjonowanie cenowe, a nie zmierzoną wydajność ani niezawodność długoterminową."
+  pros:
+    - "ESP32-S3 z 8 MB OPI PSRAM i 4 MB Flash"
+    - "4,3-calowy ekran IPS z dotykiem rezystancyjnym lub pojemnościowym"
+    - "Obsługa microSD oraz łączność Wi-Fi/Bluetooth"
+    - "Kompaktowa płytka z atrakcyjną ceną orientacyjną"
+  cons:
+    - "Rozdzielczość 480×272 jest niższa niż w popularnych alternatywach 800×480"
+    - "Konfiguracja firmware ekranu i dotyku może wymagać zmian dla konkretnej rewizji"
+    - "Brak niezależnych testów praktycznych i pomiarów poboru mocy"
 seo_title: "Guition JC4827W543: specyfikacja, pinout i cena"
 seo_description: "Guition JC4827W543: ekran IPS 480×272, ESP32-S3, dotyk rezystancyjny lub pojemnościowy, pinout i konfiguracja ESPHome."
 product_id: guition-jc4827w543
