@@ -1,22 +1,10 @@
 {% assign commerce = site.data.commerce['guition-jc4827w543'] %}
-{% assign resistive = commerce.variants.resistive %}
-{% assign capacitive = commerce.variants.capacitive %}
-<div class="en-product-cta__buttons en-product-cta__buttons--variants">
-  <a class="en-buy-button" href="{{ commerce.stores.aliexpress.product_url }}" target="_blank" rel="nofollow sponsored noopener">
-    <span class="en-buy-icon"><i class="fas fa-hand-pointer"></i></span>
-    <span class="en-buy-text">
-      <strong>{% if site.active_lang == 'de' %}Resistiver Touch — €28{% elsif site.active_lang == 'es' %}Táctil resistiva — €28{% elsif site.active_lang == 'pt' %}Toque resistivo — €28{% elsif site.active_lang == 'it' %}Touch resistivo — €28{% elsif site.active_lang == 'nl' %}Resistieve touch — €28{% elsif site.active_lang == 'pl' %}Dotyk rezystancyjny — €28{% else %}Resistive Touch — €28{% endif %}</strong>
-      <small>JC4827W543R · XPT2046</small>
-    </span>
-    <span class="en-buy-arrow"><i class="fas fa-chevron-right"></i></span>
-  </a>
-  <a class="en-buy-button preferred" href="{{ commerce.stores.aliexpress.product_url }}" target="_blank" rel="nofollow sponsored noopener">
-    <span class="en-buy-icon"><i class="fas fa-hand-pointer"></i></span>
-    <span class="en-buy-text">
-      <strong>{% if site.active_lang == 'de' %}Kapazitiver Touch — €31{% elsif site.active_lang == 'es' %}Táctil capacitiva — €31{% elsif site.active_lang == 'pt' %}Toque capacitivo — €31{% elsif site.active_lang == 'it' %}Touch capacitivo — €31{% elsif site.active_lang == 'nl' %}Capacitieve touch — €31{% elsif site.active_lang == 'pl' %}Dotyk pojemnościowy — €31{% else %}Capacitive Touch — €31{% endif %}</strong>
-      <small>JC4827W543C · GT911 · {% if site.active_lang == 'de' %}Empfohlen{% elsif site.active_lang == 'es' %}Recomendada{% elsif site.active_lang == 'pt' %}Recomendado{% elsif site.active_lang == 'it' %}Consigliato{% elsif site.active_lang == 'nl' %}Aanbevolen{% elsif site.active_lang == 'pl' %}Polecany{% else %}Recommended{% endif %}</small>
-    </span>
-    <span class="en-buy-arrow"><i class="fas fa-chevron-right"></i></span>
-  </a>
-</div>
-<p class="en-affiliate-note">{% if site.active_lang == 'de' %}Beide Schaltflächen öffnen dasselbe AliExpress-Angebot. Wähle auf der Verkäuferseite die Variante R oder C. Angegebene Angebotspreise; Versand, Mehrwertsteuer und Endpreis im Checkout prüfen.{% elsif site.active_lang == 'es' %}Ambos botones abren el mismo anuncio de AliExpress. Selecciona la variante R o C en la página del vendedor. Precios indicados en el anuncio; comprueba el envío, el IVA y el total final al pagar.{% elsif site.active_lang == 'pt' %}Ambos os botões abrem o mesmo anúncio AliExpress. Seleciona a variante R ou C na página do vendedor. Preços indicativos do anúncio; confirma portes, IVA e total no checkout.{% elsif site.active_lang == 'it' %}Entrambi i pulsanti aprono la stessa inserzione AliExpress. Seleziona la variante R o C nella pagina del venditore. Prezzi indicati per l’inserzione; verifica spedizione, IVA e totale al checkout.{% elsif site.active_lang == 'nl' %}Beide knoppen openen dezelfde AliExpress-aanbieding. Selecteer variant R of C op de verkoperspagina. Vermelde aanbiedingsprijzen; controleer verzending, btw en het totaal bij het afrekenen.{% elsif site.active_lang == 'pl' %}Oba przyciski otwierają tę samą ofertę AliExpress. Wybierz wariant R lub C na stronie sprzedawcy. Podane ceny oferty; sprawdź wysyłkę, VAT i kwotę końcową przy kasie.{% else %}Both buttons open the same AliExpress listing. Select the R or C variant on the seller page. Listed offer prices; check shipping, VAT and the final checkout total.{% endif %}</p>
+<a class="en-buy-button preferred" href="{{ commerce.stores.aliexpress.product_url }}" target="_blank" rel="nofollow sponsored noopener">
+  <span class="en-buy-icon"><i class="fas fa-hand-pointer"></i></span>
+  <span class="en-buy-text">
+    <strong>{% if site.active_lang == 'de' %}Touch-Variante auf AliExpress auswählen{% elsif site.active_lang == 'es' %}Elegir variante táctil en AliExpress{% elsif site.active_lang == 'pt' %}Escolher variante de toque no AliExpress{% elsif site.active_lang == 'it' %}Scegli la variante touch su AliExpress{% elsif site.active_lang == 'nl' %}Touchvariant kiezen op AliExpress{% elsif site.active_lang == 'pl' %}Wybierz wariant dotyku na AliExpress{% else %}Choose touch variant on AliExpress{% endif %}</strong>
+    <small>JC4827W543R · XPT2046 / JC4827W543C · GT911</small>
+  </span>
+  <span class="en-buy-arrow"><i class="fas fa-chevron-right"></i></span>
+</a>
+<p class="en-affiliate-note">{% if site.active_lang == 'de' %}Richtpreise: 28 € für resistiven Touch (R) und 31 € für kapazitiven Touch (C). Der Link öffnet dasselbe Angebot; wähle die gewünschte Variante. Versand und Mehrwertsteuer variieren je nach Lieferland.{% elsif site.active_lang == 'es' %}Precios orientativos: 28 € para tacto resistivo (R) y 31 € para capacitivo (C). El enlace abre el mismo anuncio; selecciona la variante deseada. El envío y el IVA varían según el destino.{% elsif site.active_lang == 'pt' %}Preços indicativos: 28 € para toque resistivo (R) e 31 € para capacitivo (C). O link abre o mesmo anúncio; seleciona a variante pretendida. Os portes e o IVA variam conforme o destino.{% elsif site.active_lang == 'it' %}Prezzi indicativi: 28 € per il touch resistivo (R) e 31 € per quello capacitivo (C). Il link apre la stessa inserzione; seleziona la variante desiderata. Spedizione e IVA variano in base alla destinazione.{% elsif site.active_lang == 'nl' %}Richtprijzen: €28 voor resistieve touch (R) en €31 voor capacitieve touch (C). De link opent dezelfde aanbieding; selecteer de gewenste variant. Verzendkosten en btw verschillen per bestemming.{% elsif site.active_lang == 'pl' %}Ceny orientacyjne: 28 € za dotyk rezystancyjny (R) i 31 € za pojemnościowy (C). Link otwiera tę samą ofertę; wybierz odpowiedni wariant. Koszt wysyłki i VAT zależą od miejsca dostawy.{% else %}Indicative prices: €28 for resistive touch (R) and €31 for capacitive touch (C). The link opens the same listing; select your preferred variant there. Shipping and VAT vary by destination.{% endif %}</p>
