@@ -123,15 +123,15 @@ related:
 <div class="en-product-gallery">
   <figure>
     <img src="{{ '/assets/images/products/jc4827w543-front.webp' | relative_url }}" alt="Guition JC4827W543 4.3-inch ESP32-S3 display powered on, showing a colourful image" loading="lazy" width="1536" height="1024">
-    <figcaption>4.3-inch 480×272 IPS display in operation.</figcaption>
+    <figcaption>Ecrã IPS de 4,3 polegadas e 480×272 em funcionamento.</figcaption>
   </figure>
   <figure>
     <img src="{{ '/assets/images/products/jc4827w543-board.webp' | relative_url }}" alt="Back of the Guition JC4827W543 board showing the ESP32-S3 module, connectors and model marking" loading="lazy" width="1536" height="1024">
-    <figcaption>Rear of the PCB, with the ESP32-S3 module and board connectors.</figcaption>
+    <figcaption>Parte traseira da PCB, com o módulo ESP32-S3 e os conectores.</figcaption>
   </figure>
   <figure>
     <img src="{{ '/assets/images/products/jc4827w543-package.webp' | relative_url }}" alt="Guition JC4827W543 board and included cable inside the package" loading="lazy" width="1536" height="1024">
-    <figcaption>Board and included accessories as shown in the package.</figcaption>
+    <figcaption>Placa e acessórios incluídos na embalagem.</figcaption>
   </figure>
 </div>
 
