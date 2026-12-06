@@ -2,6 +2,24 @@
 layout: product
 internal_links: true
 title: "Seeed Studio reTerminal E1002 7.3-inch Full-Color ePaper Display"
+product_verdict: "A compact full-color ePaper terminal for artwork, notices and dashboards that change occasionally. Spectra 6 color is its main attraction, but full-screen-only refresh and the lack of touch input make it less suitable for interactive or frequently updated dashboards."
+editorial_review:
+  rating: 8.3
+  best_rating: 10
+  worst_rating: 1
+  author: "Embedded Nerd"
+  summary: "The reTerminal E1002 brings a 7.3-inch 800 × 480 E Ink Spectra 6 color display to an ESP32-S3 platform with 8MB PSRAM, 32MB Flash, wireless connectivity and a 2000mAh battery. It is an appealing choice for color information boards and photo-style displays. Its full-screen refresh cycle is much slower than partial-refresh monochrome models, so the intended content should change infrequently."
+  methodology: "This editorial assessment is based on Seeed Studio's published specifications, product documentation and ESPHome/Arduino resources. Embedded Nerd has not physically tested the E1002. The score reflects documented hardware capability, color-display usefulness, integration resources and refresh limitations, not laboratory measurements or long-term battery testing."
+  pros:
+    - "7.3-inch E Ink Spectra 6 panel provides full-color output"
+    - "ESP32-S3 with 8MB PSRAM and 32MB Flash"
+    - "Integrated battery and wireless connectivity for low-power display projects"
+    - "Suitable for photo frames, visual notices and dashboards with infrequent updates"
+  cons:
+    - "No partial refresh; full-screen updates take approximately 15–20 seconds in Seeed's published guidance"
+    - "No capacitive touchscreen for direct interaction"
+    - "Color ePaper refresh behavior is unsuitable for animation or rapidly changing dashboards"
+    - "The up-to-three-month battery figure is a manufacturer estimate, not a guaranteed runtime"
 seo_title: "Seeed reTerminal E1002 Review: Color ePaper Specs"
 seo_description: "Is the reTerminal E1002 worth it? 7.3-inch Spectra 6 color ePaper specs, ESP32-S3, refresh behavior, ESPHome and Home Assistant setup."
 product_id: seeed-reterminal-e1002
