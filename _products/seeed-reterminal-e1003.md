@@ -77,6 +77,8 @@ links:
     description: "Official hardware and software documentation for the E Series."
     url: "https://wiki.seeedstudio.com/reterminal_e10xx_main_page/"
 related:
+  - seeed-reterminal-e1001
+  - seeed-reterminal-e1002
   - seeed-reterminal-e1004
 ---
 The E1003 combines a large 10.3-inch monochrome ePaper panel with a capacitive touchscreen. It is the interactive model in the reTerminal E Series and is a strong option for Home Assistant control panels, room dashboards and interfaces where touch input matters.
