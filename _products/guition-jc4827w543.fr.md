@@ -131,6 +131,8 @@ related:
 
 Le **Guition JC4827W543** est une carte IHM compacte équipée d'un ESP32-S3 et d'un écran IPS de 4,3 pouces en 480×272 pixels. Elle intègre un module ESP32-S3-WROOM-1-N4R8, 8 Mo de PSRAM OPI, 4 Mo de mémoire Flash, une connectivité sans fil et un choix entre tactile résistif et capacitif. C'est une option intéressante pour les panneaux Home Assistant, les interfaces LVGL, les petits systèmes de commande et les tableaux de bord embarqués.
 
+Pour comparer plus largement les tailles d'écran, les technologies tactiles et les interfaces d'affichage ESP32, consultez notre [guide des écrans tactiles ESP32](/esp32-touchscreen-displays-guide/).
+
 Prix indicatifs sur AliExpress : **28 € pour le JC4827W543R à tactile résistif** et **31 € pour le JC4827W543C à tactile capacitif**. Le lien d'achat ouvre la même annonce pour les deux versions ; sélectionnez R ou C sur AliExpress. Les frais de livraison et la TVA varient selon la destination.
 
 ## Le Guition JC4827W543 vaut-il son prix ?
