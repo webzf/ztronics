@@ -1,8 +1,8 @@
 ---
-title: "ESP32 Voice AI with WebRTC and Agora: ESP-Mosaico Architecture Guide"
-title_tag: "ESP32 Voice AI with WebRTC and Agora"
-description: "Understand how Espressif's ESP WebRTC Solution connects ESP32 devices, including ESP-Mosaico, to Agora Conversational AI, with architecture, cloud processing, MCP, costs and compatibility notes."
-excerpt: "A technical guide to real-time conversational voice AI on ESP32: WebRTC audio transport, Agora's cloud agent, MCP tools, network requirements and the current ESP-Mosaico demo status."
+title: "ESP32 Voice AI with WebRTC and Agora"
+title_tag: "ESP32 Voice AI with WebRTC and Agora: Architecture Guide"
+description: "Learn how ESP32 voice AI works with WebRTC and Agora, including real-time audio transport, cloud conversational agents, MCP tools, network requirements, privacy and costs."
+excerpt: "A technical guide to real-time conversational voice AI on ESP32, from WebRTC audio transport and Agora cloud agents to MCP tools, privacy, costs and board compatibility."
 hide_post_pagination: true
 layout: single
 permalink: /esp32-voice-ai-webrtc-agora/
@@ -33,8 +33,8 @@ related_posts:
   - /products/esp-mosaico/
   - /esp-mosaico-setup-guide/
 share: true
-seo_title: "ESP32 Voice AI with WebRTC and Agora"
-seo_description: "Learn how ESP32 voice AI works with WebRTC and Agora: device-side audio, cloud conversational agents, MCP tools, costs, privacy and ESP-Mosaico compatibility."
+seo_title: "ESP32 Voice AI with WebRTC and Agora: Technical Guide"
+seo_description: "Explore ESP32 conversational voice AI with WebRTC and Agora: real-time audio, cloud processing, MCP integrations, network latency, security and operating costs."
 ---
 
 # ESP32 Voice AI with WebRTC and Agora: Building Real-Time Conversational Devices
