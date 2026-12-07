@@ -185,7 +185,73 @@ AI-generated embedded code still requires engineering checks. Review GPIO assign
 
 This guide does not claim that an AI-coding workflow was run on physical ESP-Mosaico hardware by Embedded Nerd.
 
-## 11. Troubleshooting checklist
+## 12. Real-time conversational voice AI with Agora and WebRTC
+
+ESP-Mosaico has onboard audio hardware that can make it a physical endpoint for conversational interfaces: a microphone, ES8311 audio codec, NS4150B amplifier, speaker and 2.16-inch display. On November 25, 2026, Espressif announced an integration between its **ESP WebRTC Solution** and **Agora Conversational AI**. The announcement lists ESP-Mosaico and ESP32-S31 alongside ESP32-S3 and ESP32-P4 platforms.
+
+This is a different use of AI from ESP-Claw's AI-assisted coding workflow. Here, the board captures and plays audio while a conversational agent handles the interaction through a real-time cloud service.
+
+### Conceptual architecture
+
+1. **ESP-Mosaico:** microphone capture, speaker playback, on-screen interaction and Wi-Fi connectivity.
+2. **WebRTC / Agora SDRTN:** real-time bidirectional media transport between the device and the conversational service.
+3. **Conversational AI agent:** manages the session and coordinates speech recognition, language-model processing and speech output. The configured service may use a staged ASR → LLM → TTS pipeline or a voice-to-voice model.
+4. **MCP and external tools:** an agent may use MCP integrations to call external tools or services. MCP is not the audio transport; WebRTC carries the real-time media.
+
+This is a conceptual view based on the vendor announcements. It is not a measured architecture trace or a verified ESP-Mosaico firmware build.
+
+### Use cases announced by Espressif
+
+- **Speak to Build:** describe an application through speech and use an AI-assisted workflow to help create the software.
+- **Pocket Interpreter:** translate speech and display captions on the screen.
+- **Voice Home Hub:** control connected services through natural conversation.
+
+These are vendor-presented scenarios. Embedded Nerd has not reproduced them on physical hardware.
+
+### What runs on the board and what runs remotely?
+
+The ESP32-S31 is responsible for device-side tasks such as audio I/O, display interaction, connectivity and the WebRTC client. The speech and language intelligence is supplied by the cloud conversational service configured for the project. This means the experience depends on a working internet connection and the availability and configuration of the provider's services.
+
+Do not describe the ESP-Mosaico as running a full cloud-scale LLM locally. The board is the connected endpoint; the model execution and agent orchestration are remote unless a particular implementation explicitly documents local inference.
+
+### What the current public demo actually documents
+
+The public [Espressif ESP WebRTC Solution repository](https://github.com/espressif/esp-webrtc-solution) contains `solutions/agora_demo`. Its current README documents an Agora Bot Station duplex-audio workflow for the **ESP32-S3-Korvo V2**. It specifies ESP-IDF 5.4.4 or newer, a 2.4 GHz Wi-Fi connection, Agora project credentials and Bot Station pairing.
+
+The README is useful for understanding the service workflow, authentication model, pairing, WebRTC session setup and troubleshooting. However, it is not an ESP-Mosaico quick-start:
+
+- The documented board profile is `esp32_s3_korvo_2_3`.
+- Its hardware prerequisites specify an ESP32-S3-Korvo V2.
+- Its audio initialization and pin configuration are board-specific.
+- It does not currently provide a ready-to-build ESP-Mosaico profile or Mosaico-specific flashing procedure.
+
+**Do not run the Korvo commands or copy its board profile/pinout on ESP-Mosaico.** Wait for an Espressif Mosaico-specific example or adapt the components only after verifying the BSP, audio routing, I²S configuration, codec controls, memory requirements and supported ESP-IDF version for the exact CoreBoard revision.
+
+### Network, latency and reliability
+
+A real-time voice interface is sensitive to network quality. Wi-Fi coverage, packet loss, jitter, cloud region, agent response time and audio buffering all influence the conversation. A device may have working audio drivers and still deliver a poor conversation if the network or remote agent is slow.
+
+When evaluating a build, measure end-to-end response latency, interruption handling, audio dropouts and reconnection behaviour. Do not infer these characteristics from the presence of WebRTC alone.
+
+### Credentials, privacy and security
+
+The Korvo demo README requires an Agora project and Bot Station deployment, with App ID and App Certificate configuration, Wi-Fi credentials and pairing. It explicitly warns against committing `sdkconfig`, Wi-Fi credentials, App Certificates, device tokens or generated JWTs. It also recommends NVS encryption or equivalent secure storage for production device credentials.
+
+For an ESP-Mosaico implementation, follow the current provider instructions and use secure provisioning rather than copying secrets into source files. Consider whether microphone data is sent to a third-party cloud service, what is retained, where it is processed, and how users can disable audio capture. Do not deploy always-on microphones without clear user consent and an appropriate privacy design.
+
+### Agora trial and usage costs
+
+Agora has advertised an initial allowance of **300 minutes** for this conversational AI offering. Treat that as a trial/introductory allowance, not a promise of unlimited free operation. The provider's published pricing should be checked immediately before deployment because rates, eligible services, regions and billing definitions may change. The billable unit may be a task/session minute rather than simply the duration of a user's spoken words.
+
+Budget for network connectivity and any separate model, tool or cloud-service charges not included in the Agora allowance. Check the current [Agora pricing and terms](https://www.agora.io/en/pricing/) rather than relying on a historic promotional figure.
+
+### Current implementation status
+
+Espressif's November 25, 2026 announcement includes ESP-Mosaico in the integration's supported-platform list. The public `agora_demo` README reviewed for this guide, however, still documents Korvo V2 as its concrete hardware target. This guide therefore explains the announced architecture and the implementation path without claiming that the current demo can be flashed directly to ESP-Mosaico.
+
+Embedded Nerd has not physically tested this integration. Re-check the [official Espressif article](https://developer.espressif.com/blog/2026/11/conversational-ai-esp32-agora/), [ESP WebRTC Solution repository](https://github.com/espressif/esp-webrtc-solution) and [Agora integration overview](https://www.agora.io/en/blog/conversational-ai-on-esp32-agora-espressif/) for changes and a Mosaico-specific example.
+
+## 13. Troubleshooting checklist
 
 If the board does not flash or a peripheral does not respond, check the basics before changing pin assignments:
 
