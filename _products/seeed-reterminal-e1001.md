@@ -74,6 +74,8 @@ links:
     description: "Official hardware and software documentation for the E Series."
     url: "https://wiki.seeedstudio.com/reterminal_e10xx_main_page/"
 related:
+  - seeed-reterminal-e1002
+  - seeed-reterminal-e1003
   - seeed-reterminal-e1004
 ---
 The E1001 is the monochrome model for projects that benefit from a large, low-power display and relatively quick partial updates. It is suitable for room information, calendars, status boards and Home Assistant dashboards that change periodically.
