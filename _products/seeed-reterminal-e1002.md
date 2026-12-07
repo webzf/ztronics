@@ -72,6 +72,8 @@ links:
     description: "Official hardware and software documentation for the E Series."
     url: "https://wiki.seeedstudio.com/reterminal_e10xx_main_page/"
 related:
+  - seeed-reterminal-e1001
+  - seeed-reterminal-e1003
   - seeed-reterminal-e1004
 ---
 The E1002 is the compact color option in the reTerminal E Series. Its 7.3-inch Spectra 6 panel can display color images and dashboards while retaining the low-power behavior of ePaper.
