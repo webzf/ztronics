@@ -111,8 +111,9 @@ links:
     url: "https://wiki.seeedstudio.com/reterminal_e10xx_with_arduino/"
 
 related:
-  - waveshare-esp32-s3-touch-amoled-1-75
-  - waveshare-esp32-s3-touch-lcd-7
+  - seeed-reterminal-e1001
+  - seeed-reterminal-e1002
+  - seeed-reterminal-e1003
 ---
 The **Seeed Studio reTerminal E1004** is a 13.3-inch full-color ePaper terminal built around the ESP32-S3. Its large E Ink Spectra 6 panel is designed for information that can remain on screen for long periods: digital photo frames, home dashboards, room schedules, notices and visual status boards.
 
