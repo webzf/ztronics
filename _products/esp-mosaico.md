@@ -165,39 +165,15 @@ Espressif also recommends ESP-Claw as an application framework for the kit. Espr
 For actual commands, USB/serial setup and revision-specific caveats, consult the [official V1.2 User Guide](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s31/esp-mosaico/user_guide.html).
 
 
-## Real-time conversational AI with WebRTC and Agora
+## Voice AI and real-time conversations
 
-ESP-Mosaico's onboard microphone, ES8311 audio codec, speaker amplifier and display provide a useful hardware foundation for voice-driven interfaces. In a November 25, 2026 developer announcement, Espressif described an integration between its **ESP WebRTC Solution** and **Agora Conversational AI**. The announced device list includes ESP32-S3, ESP32-S31 and ESP32-P4 platforms, explicitly including ESP-Mosaico.
+Espressif announced an integration between its ESP WebRTC Solution and Agora Conversational AI on November 25, 2026, listing ESP-Mosaico among the supported platforms. This creates a route to voice-driven interfaces using the board's microphone, audio codec, speaker and touchscreen, while the conversational agent runs through cloud services.
 
-The integration makes it possible to connect an embedded device to a cloud conversational agent using WebRTC and Agora's real-time communications infrastructure. It expands the ESP-Mosaico story beyond AI-assisted coding: the board can also be a physical endpoint for conversational applications.
+Espressif highlights scenarios such as a pocket interpreter and a voice-controlled home hub. These are announced use cases, not projects independently tested by Embedded Nerd.
 
-### What can you build?
+The ESP-Mosaico handles device-side audio, display and connectivity; WebRTC carries real-time media; and the remote service provides conversational AI. MCP can connect an agent to external tools, but it is not the audio transport.
 
-Espressif highlights three example scenarios:
-
-- **Speak to Build:** describe an application by voice and use an AI-assisted workflow to turn requirements into software.
-- **Pocket Interpreter:** translate spoken conversation and show captions on the device display.
-- **Voice Home Hub:** use natural-language conversations to control connected home services.
-
-These are scenarios presented by Espressif, not projects independently built or tested by Embedded Nerd.
-
-### What happens locally and what happens in the cloud?
-
-At device level, the ESP-Mosaico handles physical audio input and output, display interaction, network connectivity and the WebRTC media connection. The conversational agent and AI processing are provided by cloud services. Depending on the configured agent, speech recognition, language-model reasoning and speech synthesis may be separate stages or use a voice-to-voice model.
-
-WebRTC/Agora SDRTN is the real-time media transport. **MCP is a separate tool-integration layer**: it can allow an agent to call external tools and services, but it does not carry the audio stream.
-
-This distinction matters for latency, network reliability, operating cost and privacy. Voice data must be transmitted to the configured cloud service for remote processing; check the provider's data handling, retention and regional-processing terms before using microphones in private spaces.
-
-### Compatibility and implementation status
-
-Espressif's announcement lists ESP-Mosaico among the supported platforms for the integration. However, the current `solutions/agora_demo` README in the public ESP WebRTC Solution repository documents a concrete build and pairing workflow for the **ESP32-S3-Korvo V2**, not a ready-to-flash ESP-Mosaico project. Do not copy its board profile, pin configuration or flashing steps to ESP-Mosaico without an updated Mosaico-specific example.
-
-Embedded Nerd has not run this integration on physical ESP-Mosaico hardware. Treat the architecture and use cases here as an explanation of Espressif's announced support, not a hands-on compatibility test.
-
-For the technical walkthrough, architecture, network requirements, credentials, cost considerations and current implementation caveats, see the [ESP32 Voice AI with WebRTC and Agora guide](/esp32-voice-ai-webrtc-agora/).
-
-**Official references:** [Espressif's Conversational AI announcement](https://developer.espressif.com/blog/2026/11/conversational-ai-esp32-agora/), [ESP WebRTC Solution repository](https://github.com/espressif/esp-webrtc-solution), and [Agora's integration overview](https://www.agora.io/en/blog/conversational-ai-on-esp32-agora-espressif/).
+**Implementation caveat:** the public agora_demo currently documents ESP32-S3-Korvo V2 hardware rather than a ready-to-flash ESP-Mosaico project. Do not copy its board profile or pin configuration. See our [ESP32 voice AI with WebRTC and Agora technical guide](/esp32-voice-ai-webrtc-agora/) for the architecture, cloud dependencies, privacy, cost and current compatibility status.
 
 ## Advantages and limitations
 
