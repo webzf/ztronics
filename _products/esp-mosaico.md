@@ -54,6 +54,8 @@ tags:
   - AI Coding
   - ESP-IDF
   - ESP-Claw
+  - Voice AI
+  - WebRTC
 permalink: /products/esp-mosaico/
 specifications:
   - name: SoC
