@@ -114,6 +114,8 @@ related:
 
 El **Guition JC4827W543** es una placa HMI compacta con ESP32-S3 y pantalla IPS de 4,3 pulgadas y 480×272 píxeles. Integra un módulo ESP32-S3-WROOM-1-N4R8, 8 MB de PSRAM OPI, 4 MB de Flash, conectividad inalámbrica y dos opciones táctiles: resistiva o capacitiva. Es una opción interesante para paneles de Home Assistant, interfaces LVGL, pequeños sistemas de control y cuadros de mando embebidos.
 
+Para comparar tamaños de pantalla, tecnologías táctiles e interfaces de visualización ESP32, consulta nuestra [guía de pantallas táctiles ESP32](/esp32-touchscreen-displays-guide/).
+
 Precios orientativos en AliExpress: **28 € para el JC4827W543R con tacto resistivo** y **31 € para el JC4827W543C con tacto capacitivo**. El enlace de compra abre el mismo anuncio; selecciona R o C en AliExpress. El envío y el IVA varían según el destino.
 
 ## ¿Merece la pena comprar el Guition JC4827W543?
