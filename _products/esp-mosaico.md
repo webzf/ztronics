@@ -275,13 +275,9 @@ No. Espressif's camera module guide specifies the left expansion slot (H2). Do n
 
 It has an onboard 3.7 V, 65 mAh Li-ion battery, but that small capacity should not be treated as evidence of long runtime. Measure power consumption for the display brightness, wireless use, audio and attached modules in your intended application.
 
-### Can ESP-Mosaico run a real-time voice AI assistant?
+### What should buyers know about the voice AI announcement?
 
-Espressif announced an integration between its ESP WebRTC Solution and Agora Conversational AI that lists ESP-Mosaico as a supported platform. The board can act as the audio and display endpoint, while conversational AI processing is provided by cloud services. Embedded Nerd has not independently tested this integration.
-
-### Does the public Agora demo provide ESP-Mosaico flashing instructions?
-
-The current `agora_demo` README documents ESP32-S3-Korvo V2 hardware and its board profile. It does not currently provide a ready-to-flash ESP-Mosaico configuration. Do not reuse the Korvo pinout or board profile for ESP-Mosaico without a Mosaico-specific example.
+Espressif lists ESP-Mosaico among the platforms for its Agora Conversational AI integration, but the public demo currently documents Korvo V2 rather than a ready-to-flash Mosaico build. This is a potential capability, not a tested turnkey feature. See the [technical guide](/esp32-voice-ai-webrtc-agora/) for the architecture and compatibility caveats.
 
 ## Official resources
 
