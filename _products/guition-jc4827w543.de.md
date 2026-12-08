@@ -229,8 +229,8 @@ Für die meisten fingerbedienten Dashboards ja. Der Aufpreis ist gering und kapa
 | Board | Display | Hauptunterschied |
 |---|---|---|
 | **Guition JC4827W543** | 4,3 Zoll, 480×272 | Preiswertes ESP32-S3-Panel mit resistivem oder kapazitivem Touch |
-| [Guition JC8048W550](/products/guition-jc8048w550/) | 5 Zoll, 800×480 | Größeres Display mit höherer Auflösung |
-| [Sunton ESP32-8048S043C](/products/sunton-esp32-8048s043c/) | 4,3 Zoll, 800×480 | Gleiche Größe, aber höhere Auflösung |
+| [Guition JC8048W550](/de/products/guition-jc8048w550/) | 5 Zoll, 800×480 | Größeres Display mit höherer Auflösung |
+| [Sunton ESP32-8048S043C](/de/products/sunton-esp32-8048s043c/) | 4,3 Zoll, 800×480 | Gleiche Größe, aber höhere Auflösung |
 | [Waveshare ESP32-S3-Touch-LCD-4.3](/products/waveshare-esp32-s3-touch-lcd-4-3/) | 4,3 Zoll, 800×480 | Alternative ESP32-S3-Plattform |
 
 Mit dem [ESP32 Touchscreen Selector](/tools/esp32-touchscreen-selector/) kannst du Größe, Auflösung, Touch-Technik und Controllerplattform vergleichen.
