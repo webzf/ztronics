@@ -18,6 +18,9 @@ abort "Failed to generate legacy language-root redirects" unless
   system(RbConfig.ruby, generator, site_root, preview_baseurl)
 
 required = %w[
+  de/products/guition-jc4827w543/index.html
+  es/products/guition-jc4827w543/index.html
+  fr/products/guition-jc4827w543/index.html
   de/products/guition-jc8048w550/index.html
   es/products/guition-jc8048w550/index.html
   fr/products/guition-jc8048w550/index.html
@@ -70,6 +73,26 @@ end
 
   duplicate_root = File.join(site_root, language, language)
   errors << "Duplicate language prefix detected: #{duplicate_root}" if File.directory?(duplicate_root)
+end
+
+# Confirm that the localized Guition pages contain their translated titles,
+# not merely that the expected route files exist.
+localized_title_checks = {
+  "de/products/guition-jc4827w543/index.html" => ["Technische Daten, Pinout", "Specs, Pinout, ESPHome &amp; Price"],
+  "es/products/guition-jc4827w543/index.html" => ["especificaciones, pinout", "Specs, Pinout, ESPHome &amp; Price"],
+  "fr/products/guition-jc4827w543/index.html" => ["caractéristiques, brochage", "Specs, Pinout, ESPHome &amp; Price"]
+}
+
+localized_title_checks.each do |relative_path, (expected_title, english_title)|
+  full_path = File.join(site_root, relative_path)
+  next unless File.file?(full_path)
+
+  html = File.read(full_path)
+  if html.include?(expected_title) && !html.include?(english_title)
+    puts "Localized content PASS: /#{relative_path.sub(%r{/index\.html$}, "/")}"
+  else
+    errors << "Localized content mismatch for #{relative_path}: expected '#{expected_title}' and no English title fallback"
+  end
 end
 
 if errors.any?
