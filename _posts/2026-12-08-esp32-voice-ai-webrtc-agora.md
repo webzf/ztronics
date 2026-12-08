@@ -1,7 +1,7 @@
 ---
-title: "ESP32 Voice AI with WebRTC and Agora: Architecture, Cloud & Costs"
-title_tag: "ESP32 Voice AI with WebRTC and Agora: Technical Guide"
-description: "Understand ESP32 voice AI with WebRTC and Agora: device-side audio, cloud agents, MCP tools, Korvo demo requirements, privacy, latency and current pricing."
+title: "ESP32 Voice Assistant: WebRTC, Agora Architecture & Costs"
+title_tag: "ESP32 Voice Assistant: WebRTC, Agora Architecture & Costs"
+description: "ESP32 voice assistant guide: understand WebRTC and Agora architecture, device vs cloud processing, Korvo demo limits, security, latency and costs."
 excerpt: "A practical architecture guide to ESP32 conversational voice AI, explaining what runs on the device and in the cloud, how the Agora demo works, and what it costs."
 hide_post_pagination: true
 layout: single
@@ -31,17 +31,16 @@ toc_sticky: true
 related: true
 related_posts:
   - /products/esp-mosaico/
-  - /esp-mosaico-setup-guide/
 share: true
 header:
   teaser: /assets/images/esp-mosaico-vision-combo.webp
   og_image: /assets/images/esp-mosaico-vision-combo.webp
   og_image_alt: "ESP-Mosaico Vision Combo Kit with the ESP32-S31 touchscreen board and expansion modules"
-seo_title: "ESP32 Voice AI with WebRTC and Agora: Technical Guide"
-seo_description: "Explore ESP32 conversational voice AI with WebRTC and Agora: real-time audio, cloud processing, MCP integrations, network latency, security and operating costs."
+seo_title: "ESP32 Voice Assistant: WebRTC, Agora Architecture & Costs"
+seo_description: "ESP32 voice assistant guide: understand WebRTC and Agora architecture, device vs cloud processing, Korvo demo limits, security, latency and costs."
 ---
 
-# ESP32 Voice AI with WebRTC and Agora: Building Real-Time Conversational Devices
+# ESP32 Voice Assistant: WebRTC, Agora Architecture & Costs
 
 An ESP32 device with a microphone, speaker and network connection can do more than play recorded prompts. Espressif's integration between its **ESP WebRTC Solution** and **Agora Conversational AI** opens a route to real-time voice interfaces, where an embedded device streams audio to a remote conversational agent and receives spoken responses.
 
@@ -68,13 +67,24 @@ Agent creation and session management are handled separately from the device's m
 
 *Conceptual architecture based on Espressif and Agora documentation. It does not represent a firmware build or an implementation tested on ESP-Mosaico.*
 
-## What runs on the ESP32 and what runs in the cloud?
+## How an ESP32 voice assistant works: device vs cloud
 
 The ESP32 is responsible for the embedded endpoint: acquiring microphone samples, preparing and sending audio, receiving the remote audio stream, driving the speaker and presenting local UI state. It also manages Wi-Fi, session state and device-side controls.
 
 The language-model and conversational-agent workload is remote in this architecture. Speech recognition (ASR), language-model inference (LLM) and speech synthesis (TTS) may be separate services, or the provider may offer a voice-to-voice model. Do not assume that a full conversational LLM is running locally on the microcontroller.
 
-This division makes sophisticated voice interaction possible on a small device, but introduces dependencies on internet access, cloud availability, service credentials and usage-based costs.
+| Function | ESP32 device | Cloud services |
+|---|---|---|
+| Audio input | Captures microphone audio and prepares the stream | Receives the remote audio stream |
+| Audio output | Plays the returned voice through the codec and speaker | Generates or streams the assistant response |
+| Connectivity | Manages Wi-Fi and the WebRTC media session | Agora SDRTN carries real-time media |
+| Conversation | Handles local controls, display and session state | Conversational AI Engine manages dialogue and model orchestration |
+| AI models | Does not run the full cloud conversational pipeline in this architecture | ASR, LLM and TTS, or a voice-to-voice model |
+| External actions | Provides the device interface and local safeguards | Optional MCP-connected services and APIs, subject to authorization |
+
+This split is the key design point: the ESP32 is the audio/UI endpoint, while the conversational intelligence is hosted remotely. It keeps the embedded workload practical, but makes the experience dependent on connectivity, cloud availability, credentials and usage-based billing.
+
+
 
 ## Why WebRTC?
 
@@ -98,7 +108,7 @@ Tool access should be limited to explicit permissions. Actions that affect physi
 
 ## ESP-Mosaico as a voice interface
 
-ESP-Mosaico includes an ESP32-S31, onboard microphone, ES8311 audio codec, NS4150B mono amplifier, speaker and a 2.16-inch AMOLED touchscreen. This combination makes it an interesting physical interface for voice AI: audio can be captured and played on the board while the display provides captions, status or touch controls.
+ESP-Mosaico includes an ESP32-S31, onboard microphone, ES8311 audio codec, NS4150B mono amplifier, speaker and a 2.16-inch AMOLED touchscreen. This combination makes it an interesting physical interface for voice AI: audio can be captured and played on the board while the display provides captions, status or touch controls. If you are comparing display hardware for another project, see the [ESP32 Board & Display Selector](/tools/esp32-touchscreen-selector/) and the [ESP32 touchscreen displays guide](/esp32-touchscreen-displays-guide/).
 
 Espressif's announcement lists ESP-Mosaico and ESP32-S31 among the integration's supported platforms. It also presents three example scenarios:
 
@@ -138,13 +148,13 @@ A useful test plan should measure the time between the end of a user utterance a
 
 A cloud conversational assistant generally sends microphone audio to a remote provider for processing. Before deployment, identify which provider receives audio, where the service processes it, what is retained, and whether audio or transcripts can be used for service improvement.
 
-The Korvo demo README warns not to commit `sdkconfig`, Wi-Fi credentials, App Certificates, device tokens or generated JWTs. It notes that a production design should use NVS encryption or equivalent secure storage for persistent credentials.
+Never commit `sdkconfig`, Wi-Fi credentials, App Certificates, device tokens or generated JWTs. A production design should use secure provisioning and NVS encryption or equivalent protection for persistent credentials.
 
 For a real product, use secure provisioning, short-lived tokens where supported, encrypted transport, least-privilege tool access and a clear way to mute or disable the microphone. Do not place long-lived signing secrets in public firmware or source control. For smart-home actions, require authorization appropriate to the risk.
 
 ## Agora trial and operating costs
 
-Agora's current published pricing for the Conversational AI Engine lists **US$0.10 per audio-task minute**, with the **first 300 minutes free**. The published price includes selected ASR, LLM and TTS models when using Agora-managed model keys; the pricing documentation says the same audio-task fee applies when bringing your own model-provider key (BYOK). Contracted pricing or other model arrangements may differ.
+**Pricing checked: December 8, 2026.** Agora's published pricing for the Conversational AI Engine lists **US$0.10 per audio-task minute**, with the **first 300 minutes free**. The published price includes selected ASR, LLM and TTS models when using Agora-managed model keys; the pricing documentation says the same audio-task fee applies when bringing your own model-provider key (BYOK). Contracted pricing or other model arrangements may differ.
 
 Do not assume that the AI audio-task fee is the only cost. Agora's pricing documentation illustrates a separate RTC audio charge: a 10-minute example totals **US$1.0099**, comprising US$1.00 for the Conversational AI Engine audio task and US$0.0099 for the user's RTC audio. That is an example under the documented pricing configuration, not a universal quote for every deployment.
 
@@ -169,7 +179,25 @@ Before committing to a voice-enabled ESP32 product, confirm:
 
 The Espressif and Agora integration gives ESP32 developers a practical route toward conversational devices that use a cloud agent while retaining local audio, display and control hardware. ESP-Mosaico is particularly interesting because it combines the ESP32-S31 with an onboard microphone, speaker and AMOLED interface.
 
-The key qualification is implementation maturity: Espressif's announcement lists ESP-Mosaico, but the currently inspected public `agora_demo` README documents ESP32-S3-Korvo V2. A Mosaico-specific example and hardware configuration are still needed before the Korvo workflow can be treated as a reproducible ESP-Mosaico tutorial.
+For ESP-Mosaico, treat this as an announced integration direction rather than a ready-to-flash, verified setup until board-specific audio support is documented.
+
+## ESP32 voice assistant FAQ
+
+### Can an ESP32 run a voice assistant?
+
+Yes. An ESP32 can act as the audio and user-interface endpoint for a cloud-based voice assistant. In this WebRTC and Agora architecture, the device captures and plays audio while the cloud runs the conversational agent and AI models.
+
+### Does the ESP32 run the LLM locally?
+
+Not in the architecture covered here. ASR, LLM and TTS are handled by cloud services, or by a cloud voice-to-voice model. The ESP32 manages audio I/O, connectivity and local controls.
+
+### Can I flash the public Agora demo to an ESP-Mosaico?
+
+Not as-is. The currently documented public demo targets the ESP32-S3-Korvo V2. ESP-Mosaico needs a verified board-specific audio and BSP configuration before that example can be treated as a reproducible build.
+
+### Does an ESP32 voice assistant need an internet connection?
+
+This cloud-based design does. Audio is streamed to remote services, so network quality, service availability, latency, privacy terms and recurring costs all affect the user experience.
 
 ## Official sources
 
@@ -180,4 +208,3 @@ The key qualification is implementation maturity: Espressif's announcement lists
 - [Agora preview pricing documentation](https://docs.agora.io/en/ai/platform/reference/pricing/)
 - [ESP-WebRTC Solution technical documentation](https://docs.espressif.com/projects/esp-adf/en/latest/solution-center/esp-webrtc-solution.html)
 - [ESP-Mosaico product page on Embedded Nerd](/products/esp-mosaico/)
-- [ESP-Mosaico setup guide](/esp-mosaico-setup-guide/)
