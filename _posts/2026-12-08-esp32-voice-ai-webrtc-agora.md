@@ -5,6 +5,7 @@ description: "ESP32 voice assistant guide: understand WebRTC and Agora architect
 excerpt: "A practical architecture guide to ESP32 conversational voice AI, explaining what runs on the device and in the cloud, how the Agora demo works, and what it costs."
 hide_post_pagination: true
 layout: single
+lang: en
 permalink: /esp32-voice-ai-webrtc-agora/
 id: "https://embeddednerd.com/esp32-voice-ai-webrtc-agora/"
 sidebar:
@@ -12,6 +13,7 @@ sidebar:
   related: true
   share: true
 show_date: false
+last_modified_at: 2026-12-08
 author: "Embedded Nerd"
 read_time: false
 categories:
@@ -40,7 +42,6 @@ seo_title: "ESP32 Voice Assistant: WebRTC, Agora Architecture & Costs"
 seo_description: "ESP32 voice assistant guide: understand WebRTC and Agora architecture, device vs cloud processing, Korvo demo limits, security, latency and costs."
 ---
 
-# ESP32 Voice Assistant: WebRTC, Agora Architecture & Costs
 
 An ESP32 device with a microphone, speaker and network connection can do more than play recorded prompts. Espressif's integration between its **ESP WebRTC Solution** and **Agora Conversational AI** opens a route to real-time voice interfaces, where an embedded device streams audio to a remote conversational agent and receives spoken responses.
 
