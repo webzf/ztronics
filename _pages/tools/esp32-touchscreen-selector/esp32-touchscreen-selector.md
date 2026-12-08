@@ -53,7 +53,7 @@ These real products from the Embedded Nerd catalog show the range of hardware co
   </a>
 
   <a href="/products/waveshare-esp32-s3-touch-amoled-1-75/" style="text-decoration:none;">
-    <img src="https://www.waveshare.com/img/devkit/ESP32-S3-Touch-AMOLED-1.75/ESP32-S3-Touch-AMOLED-1.75-details-1.jpg" alt="Waveshare ESP32-S3-Touch-AMOLED-1.75 touchscreen board" style="width:100%;height:180px;object-fit:contain;">
+    <img src="https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-1.75/main/assets/ESP32-S3-Touch-AMOLED-1.75-details-1.jpg" alt="Waveshare ESP32-S3-Touch-AMOLED-1.75 touchscreen board" style="width:100%;height:180px;object-fit:contain;">
     <strong>ESP32-S3 · AMOLED · Touch</strong>
   </a>
 
