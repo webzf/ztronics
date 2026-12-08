@@ -29,7 +29,7 @@ Looking for a compact **ESP32 AMOLED touchscreen with battery support**? These b
 The Embedded Nerd selector lets you filter AMOLED, touchscreen, battery and ESP32 requirements together, making it easier to compare boards before buying.
 
 
-![Waveshare ESP32-S3-Touch-AMOLED-1.75 touchscreen board](https://www.waveshare.com/img/devkit/ESP32-S3-Touch-AMOLED-1.75/ESP32-S3-Touch-AMOLED-1.75-details-1.jpg)
+![Waveshare ESP32-S3-Touch-AMOLED-1.75 touchscreen board](https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-1.75/main/assets/ESP32-S3-Touch-AMOLED-1.75-details-1.jpg)
 <a class="btn btn--primary" href="/tools/esp32-touchscreen-selector/?display_present=yes&display_present_req=1&display_technology=AMOLED&display_technology_req=1&touch=yes&touch_req=1&touch_type=capacitive&touch_type_req=1&touch_interface=I2C&touch_interface_req=1&display_interface=QSPI&display_interface_req=1&battery=yes&battery_req=1&battery_charging=yes&battery_charging_req=1">Open the AMOLED + Touch + Battery selector</a>
 
 ## Why AMOLED ESP32 boards need careful selection
@@ -120,7 +120,7 @@ The catalog includes different AMOLED ESP32 form factors, so the selector can be
     <strong>ESP32-C6 · 1.8″ · AMOLED</strong>
   </a>
   <a href="/products/waveshare-esp32-s3-touch-amoled-2-41/" style="text-decoration:none;">
-    <img src="https://www.waveshare.com/img/devkit/ESP32-S3-Touch-AMOLED-2.41/ESP32-S3-Touch-AMOLED-2.41-details-1.jpg" alt="Waveshare ESP32-S3-Touch-AMOLED-2.41 AMOLED touchscreen board" style="width:100%;height:180px;object-fit:contain;" loading="lazy">
+    <img src="https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-2.41/main/docs/images/esp32-s3-touch-amoled-2.41-v2.jpg" alt="Waveshare ESP32-S3-Touch-AMOLED-2.41 AMOLED touchscreen board" style="width:100%;height:180px;object-fit:contain;" loading="lazy">
     <strong>ESP32-S3 · 2.41″ · AMOLED</strong>
   </a>
 </div>
