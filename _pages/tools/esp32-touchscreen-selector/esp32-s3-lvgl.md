@@ -100,7 +100,7 @@ Different ESP32-S3 display boards can target very different interface sizes, so 
 
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem;margin:1rem 0 2rem;">
   <a href="/products/waveshare-esp32-s3-touch-lcd-1-85b/" style="text-decoration:none;">
-    <img src="https://www.waveshare.com/img/devkit/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-details-1.jpg" alt="Waveshare ESP32-S3-Touch-LCD-1.85B compact touchscreen board" style="width:100%;height:180px;object-fit:contain;" loading="lazy">
+    <img src="https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-1.85B/main/docs/images/esp32-s3-touch-lcd-1.85b.jpg" alt="Waveshare ESP32-S3-Touch-LCD-1.85B compact touchscreen board" style="width:100%;height:180px;object-fit:contain;" loading="lazy">
     <strong>ESP32-S3 · 1.85″ · QSPI</strong>
   </a>
   <a href="/products/waveshare-esp32-s3-touch-lcd-7/" style="text-decoration:none;">
