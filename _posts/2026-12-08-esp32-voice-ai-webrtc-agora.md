@@ -33,6 +33,11 @@ related_posts:
   - /products/esp-mosaico/
   - /esp-mosaico-setup-guide/
 share: true
+header:
+  teaser: /assets/images/esp-mosaico-vision-combo.webp
+  image: /assets/images/esp-mosaico-vision-combo.webp
+  og_image: /assets/images/esp-mosaico-vision-combo.webp
+  og_image_alt: "ESP-Mosaico Vision Combo Kit with the ESP32-S31 touchscreen board and expansion modules"
 seo_title: "ESP32 Voice AI with WebRTC and Agora: Technical Guide"
 seo_description: "Explore ESP32 conversational voice AI with WebRTC and Agora: real-time audio, cloud processing, MCP integrations, network latency, security and operating costs."
 ---
@@ -45,6 +50,10 @@ Espressif's November 25, 2026 announcement describes an integration of its ESP W
 
 This guide explains the system architecture and practical engineering considerations. It is based on vendor documentation and the current public repository README checked on December 8, 2026, not a hands-on test by Embedded Nerd.
 
+![ESP-Mosaico Vision Combo Kit with the ESP32-S31 core unit, camera module and interaction module](/assets/images/esp-mosaico-vision-combo.webp)
+
+*The ESP-Mosaico hardware platform. See the [product page](/products/esp-mosaico/) for specifications, bundle details and purchase options.*
+
 ## The architecture at a glance
 
 A typical interaction has four logical parts:
@@ -54,30 +63,11 @@ A typical interaction has four logical parts:
 3. **Conversational agent:** a cloud service manages the conversation and coordinates speech and language processing.
 4. **External tools:** MCP can expose services and actions to the agent, such as APIs, home automation or other integrations.
 
-Agent creation and session management are handled separately from the device's media connection: the developer backend uses Agora's Agent SDK or REST APIs. The Conversational AI Engine coordinates the agent and its selected models. This diagram is conceptual, not a packet-level reference implementation.
+Agent creation and session management are handled separately from the device's media connection: the developer backend uses Agora's Agent SDK or REST APIs. The Conversational AI Engine coordinates the agent and its selected models. The diagram below is conceptual, not a packet-level reference implementation.
 
-```text
- Microphone / speaker / display
-             |
-       ESP32 device
-   audio capture + playback
-             |
-       WebRTC audio
-             |
-       Agora SDRTN
-             |
- Conversational AI Engine
-      |             |
- ASR → LLM → TTS   Voice-to-voice
-      |
-  MCP (optional)
-      |
- APIs / smart home / services
+![Conceptual ESP32 voice AI architecture showing device-side audio capture and playback, WebRTC transport, Agora cloud services, conversational AI models, optional MCP tools and developer backend](/assets/images/esp32-voice-ai-agora-architecture.svg)
 
- Developer backend
- Agent SDK / REST API
- creates agents and manages sessions
-```
+*Conceptual architecture based on Espressif and Agora documentation. It does not represent a firmware build or an implementation tested on ESP-Mosaico.*
 
 ## What runs on the ESP32 and what runs in the cloud?
 
