@@ -89,7 +89,7 @@ localized_title_checks.each do |relative_path, (expected_title, english_title)|
 
   html = File.read(full_path)
   if html.include?(expected_title) && !html.include?(english_title)
-    puts "Localized content PASS: /#{relative_path.sub(%r{/index\\.html$}, "/")}"
+    puts "Localized content PASS: /#{relative_path.sub(%r{/index\.html$}, "/")}"
   else
     errors << "Localized content mismatch for #{relative_path}: expected '#{expected_title}' and no English title fallback"
   end
