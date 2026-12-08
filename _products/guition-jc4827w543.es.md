@@ -75,7 +75,7 @@ specifications:
     value: "Entrada de 5 V"
   - name: Dimensiones de la placa
     value: "120.0 × 70.2 mm"
-permalink: /es/products/guition-jc4827w543/
+permalink: /products/guition-jc4827w543/
 links:
   - title: "Offizielle Guition-JC4827W543-Spezifikationen"
     icon: "fas fa-book"

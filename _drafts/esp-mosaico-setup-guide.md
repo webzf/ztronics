@@ -185,7 +185,15 @@ AI-generated embedded code still requires engineering checks. Review GPIO assign
 
 This guide does not claim that an AI-coding workflow was run on physical ESP-Mosaico hardware by Embedded Nerd.
 
-## 11. Troubleshooting checklist
+## 11. Conversational voice AI: Agora and WebRTC
+
+Espressif's November 25, 2026 announcement lists ESP-Mosaico among the platforms supported by its ESP WebRTC Solution and Agora Conversational AI integration. This is a cloud-connected voice application path, distinct from the board's ESP-Claw AI-assisted coding workflow.
+
+For the architecture, device-versus-cloud responsibilities, MCP, network requirements, security, usage costs and the current Korvo V2 demo limitation, see the dedicated [ESP32 voice AI with WebRTC and Agora guide](/esp32-voice-ai-webrtc-agora/).
+
+**Board-specific warning:** the public agora_demo README currently documents ESP32-S3-Korvo V2, not a ready-to-flash ESP-Mosaico configuration. Do not copy its pinout, board profile or flashing commands to ESP-Mosaico. Embedded Nerd has not physically tested this integration.
+
+## 12. Troubleshooting checklist
 
 If the board does not flash or a peripheral does not respond, check the basics before changing pin assignments:
 

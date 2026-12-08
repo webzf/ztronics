@@ -75,7 +75,7 @@ specifications:
     value: "5-V-Eingang"
   - name: Platinengröße
     value: "120.0 × 70.2 mm"
-permalink: /de/products/guition-jc4827w543/
+permalink: /products/guition-jc4827w543/
 links:
   - title: "Offizielle Guition-JC4827W543-Spezifikationen"
     icon: "fas fa-book"
