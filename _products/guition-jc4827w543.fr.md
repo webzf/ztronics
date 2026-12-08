@@ -92,7 +92,7 @@ specifications:
     value: "Entrée 5 V ; prise en charge d'une batterie sur la carte"
   - name: Dimensions de la carte
     value: "120,0 × 70,2 mm"
-permalink: /fr/products/guition-jc4827w543/
+permalink: /products/guition-jc4827w543/
 links:
   - title: "Spécifications officielles Guition JC4827W543"
     icon: "fas fa-book"

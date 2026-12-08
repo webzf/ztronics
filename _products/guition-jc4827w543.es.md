@@ -59,13 +59,13 @@ specifications:
     value: "4.3 pulgadas"
   - name: Tipo de pantalla
     value: "IPS TFT"
-  - name: Auflösung
+  - name: Resolución
     value: "480 × 272"
   - name: Controlador de pantalla
     value: "NV3041A en las configuraciones comunitarias actuales; verifica la revisión"
   - name: Interfaz de pantalla
     value: "QSPI"
-  - name: Touch
+  - name: Tecnología táctil
     value: "JC4827W543R: resistiva (XPT2046); JC4827W543C: capacitiva (GT911)"
   - name: Conectividad
     value: "Wi-Fi de 2,4 GHz y Bluetooth"
@@ -75,19 +75,19 @@ specifications:
     value: "Entrada de 5 V"
   - name: Dimensiones de la placa
     value: "120.0 × 70.2 mm"
-permalink: /es/products/guition-jc4827w543/
+permalink: /products/guition-jc4827w543/
 links:
-  - title: "Offizielle Guition-JC4827W543-Spezifikationen"
+  - title: "Especificaciones oficiales del Guition JC4827W543"
     icon: "fas fa-book"
-    description: "Herstellerdokument für die Boardfamilie JC4827W543N/R/C."
+    description: "Documento del fabricante para la familia de placas JC4827W543N/R/C."
     url: "https://www.guition.com/icms/upload/fb081940d6fc11f09850077a33e1404f/FTPData/UEditor/file/2026121/1768961095791/JC4827W543%20Specifications-EN.pdf"
-  - title: "ESPHome-Gerätekonfiguration"
+  - title: "Configuración del dispositivo ESPHome"
     icon: "fas fa-microchip"
-    description: "Community-Seite mit Hardwaredetails und einer Beispielkonfiguration."
+    description: "Página de la comunidad con detalles del hardware y una configuración de ejemplo."
     url: "https://devices.esphome.io/devices/guition-jc4827543c/"
-  - title: "Community-Pinout und Boardhinweise"
+  - title: "Pinout y notas de la placa de la comunidad"
     icon: "fab fa-github"
-    description: "Pinbelegung für Display, Touch, Audio und microSD."
+    description: "Asignación de pines para la pantalla, el táctil, el audio y microSD."
     url: "https://github.com/profi-max/JC4827W543_4.3inch_ESP32S3_board"
 related:
   - guition-jc8048w550
@@ -229,8 +229,8 @@ Para la mayoría de los paneles que se manejan con los dedos, sí. El sobrepreci
 | Placa | Pantalla | Diferencia principal |
 |---|---|---|
 | **Guition JC4827W543** | 4,3 pulgadas, 480×272 | Panel ESP32-S3 económico con tacto resistivo o capacitivo |
-| [Guition JC8048W550](/products/guition-jc8048w550/) | 5 pulgadas, 800×480 | Pantalla más grande y de mayor resolución |
-| [Sunton ESP32-8048S043C](/products/sunton-esp32-8048s043c/) | 4,3 pulgadas, 800×480 | Mismo tamaño, pero mayor resolución |
+| [Guition JC8048W550](/es/products/guition-jc8048w550/) | 5 pulgadas, 800×480 | Pantalla más grande y de mayor resolución |
+| [Sunton ESP32-8048S043C](/es/products/sunton-esp32-8048s043c/) | 4,3 pulgadas, 800×480 | Mismo tamaño, pero mayor resolución |
 | [Waveshare ESP32-S3-Touch-LCD-4.3](/products/waveshare-esp32-s3-touch-lcd-4-3/) | 4,3 pulgadas, 800×480 | Plataforma ESP32-S3 alternativa |
 
 Utiliza el [ESP32 Touchscreen Selector](/tools/esp32-touchscreen-selector/) para comparar tamaño, resolución, tecnología táctil y plataforma del controlador.
