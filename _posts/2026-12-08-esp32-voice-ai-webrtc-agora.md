@@ -35,7 +35,6 @@ related_posts:
 share: true
 header:
   teaser: /assets/images/esp-mosaico-vision-combo.webp
-  image: /assets/images/esp-mosaico-vision-combo.webp
   og_image: /assets/images/esp-mosaico-vision-combo.webp
   og_image_alt: "ESP-Mosaico Vision Combo Kit with the ESP32-S31 touchscreen board and expansion modules"
 seo_title: "ESP32 Voice AI with WebRTC and Agora: Technical Guide"
