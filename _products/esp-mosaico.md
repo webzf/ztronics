@@ -171,7 +171,7 @@ Espressif highlights scenarios such as a pocket interpreter and a voice-controll
 
 The ESP-Mosaico handles device-side audio, display and connectivity; WebRTC carries real-time media; and the remote service provides conversational AI. MCP can connect an agent to external tools, but it is not the audio transport.
 
-**Implementation caveat:** the public agora_demo currently documents ESP32-S3-Korvo V2 hardware rather than a ready-to-flash ESP-Mosaico project. Do not copy its board profile or pin configuration. See our [ESP32 voice AI with WebRTC and Agora technical guide](/esp32-voice-ai-webrtc-agora/) for the architecture, cloud dependencies, privacy, cost and current compatibility status.
+**Implementation caveat:** the public agora_demo currently documents ESP32-S3-Korvo V2 hardware rather than a ready-to-flash ESP-Mosaico project. Do not copy its board profile or pin configuration. Read our [ESP32 voice AI with WebRTC and Agora guide](/esp32-voice-ai-webrtc-agora/) for the system architecture, cloud dependencies, privacy and security considerations, operating costs and the current Korvo V2 compatibility limitation.
 
 ## Advantages and limitations
 
