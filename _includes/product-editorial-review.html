@@ -15,7 +15,7 @@
       <div class="product-review-columns">
         {% if editorial_review.pros %}
           <div>
-            <h3>{% if site.active_lang == 'de' %}Was uns gefällt{% elsif site.active_lang == 'fr' %}Les points forts{% elsif site.active_lang == 'es' %}Lo que nos gusta{% elsif site.active_lang == 'it' %}Punti di forza{% elsif site.active_lang == 'nl' %}Sterke punten{% elsif site.active_lang == 'pl' %}Zalety{% elsif site.active_lang == 'pt' %}Pontos positivos{% else %}What we like{% endif %}</h3>
+            <h3>{{ editorial_review_pros_label }}</h3>
             <ul>
               {% for item in editorial_review.pros %}
                 <li>{{ item | escape }}</li>
@@ -25,7 +25,7 @@
         {% endif %}
         {% if editorial_review.cons %}
           <div>
-            <h3>{% if site.active_lang == 'de' %}Was zu beachten ist{% elsif site.active_lang == 'fr' %}Points à prendre en compte{% elsif site.active_lang == 'es' %}Qué hay que tener en cuenta{% elsif site.active_lang == 'it' %}Aspetti da considerare{% elsif site.active_lang == 'nl' %}Aandachtspunten{% elsif site.active_lang == 'pl' %}Na co zwrócić uwagę{% elsif site.active_lang == 'pt' %}Aspetos a considerar{% else %}What to consider{% endif %}</h3>
+            <h3>{{ editorial_review_cons_label }}</h3>
             <ul>
               {% for item in editorial_review.cons %}
                 <li>{{ item | escape }}</li>
