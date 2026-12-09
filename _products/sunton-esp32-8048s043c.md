@@ -106,6 +106,8 @@ polish_url: /pl/products/sunton-esp32-8048s043c/
 
 Choose this board when your project benefits from a 4.3-inch 800×480 display, ESP32-S3, capacitive touch and extra memory for a richer interface. It suits dashboards and HMI projects where screen area matters.
 
+Need the pinout, wiring details and setup instructions? Read the [Sunton ESP32-8048S043C pinout & setup guide](/sunton-esp32-8048s043c-guide/).
+
 | Option | Best for | Main trade-off |
 |---|---|---|
 | **Sunton ESP32-8048S043C** | 4.3-inch 800×480 ESP32-S3 board with GT911 capacitive touch, 16MB Flash and 8MB PSRAM | Confirm the exact model suffix and interface before ordering |
