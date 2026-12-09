@@ -38,11 +38,11 @@ seo_description: "Guide du Guition JC4827W543 : écran IPS 480×272, ESP32-S3, t
 product_id: guition-jc4827w543
 category: Displays
 manufacturer: "Guition"
-image: "/assets/images/products/jc4827w543-front.webp"
+image: "/assets/images/products/guition-jc4827w543-main.webp"
 header:
-  og_image: "/assets/images/products/jc4827w543-front.webp"
+  og_image: "/assets/images/products/guition-jc4827w543-main.webp"
   og_image_alt: "Écran tactile Guition JC4827W543 ESP32-S3 de 4,3 pouces"
-  teaser: "/assets/images/products/jc4827w543-front.webp"
+  teaser: "/assets/images/products/guition-jc4827w543-main.webp"
 alt: "Écran tactile Guition JC4827W543 ESP32-S3 de 4,3 pouces"
 excerpt: "Le Guition JC4827W543 est une carte avec écran IPS de 4,3 pouces en 480×272, ESP32-S3, 8 Mo de PSRAM OPI, 4 Mo de Flash, Wi-Fi, Bluetooth, microSD et versions tactiles résistive ou capacitive."
 description: "Le Guition JC4827W543 est une carte avec écran IPS de 4,3 pouces en 480×272, ESP32-S3, 8 Mo de PSRAM OPI, 4 Mo de Flash, Wi-Fi, Bluetooth, microSD et versions tactiles résistive ou capacitive."
@@ -116,7 +116,7 @@ related:
 
 <div class="en-product-gallery">
   <figure>
-    <img src="{{ '/assets/images/products/jc4827w543-front.webp' | relative_url }}" alt="Guition JC4827W543 avec écran de 4,3 pouces allumé" loading="lazy" width="1536" height="1024">
+    <img src="{{ '/assets/images/products/guition-jc4827w543-main.webp' | relative_url }}" alt="Guition JC4827W543 avec écran de 4,3 pouces allumé" loading="lazy" width="1536" height="1024">
     <figcaption>Écran IPS de 4,3 pouces et 480×272 pixels en fonctionnement.</figcaption>
   </figure>
   <figure>
