@@ -130,6 +130,34 @@ XIAO ESP32S3 e XIAO ESP32S3 Sense condividono la stessa disposizione dei pin sul
 - **LED utente / chip select SD: GPIO21**
 - Tutti i GPIO usano logica a 3,3 V e non tollerano 5 V.
 
+
+<figure class="xiao-pinout-figure">
+  <img src="/assets/images/products/xiao-esp32s3-sense-pinout.svg" alt="Diagramma del pinout XIAO ESP32S3 Sense" width="1200" height="900" loading="eager" style="width:100%;height:auto;">
+  <figcaption>Schema originale Embedded Nerd. Il diagramma è schematico e non in scala; verifica la revisione della scheda e la configurazione delle periferiche prima del cablaggio.</figcaption>
+</figure>
+
+## Pinout XIAO ESP32S3 Sense: da D0–D12 a GPIO {#xiao-esp32s3-sense-pinout-d0d12-to-gpio}
+
+| Pin XIAO | GPIO | Funzioni | Nota |
+|---|---:|---|---|
+| D0 | GPIO1 | ADC, touch | I/O generale |
+| D1 | GPIO2 | ADC, touch | I/O generale |
+| D2 | GPIO3 | ADC, touch | Pin di strapping (sorgente JTAG) |
+| D3 | GPIO4 | ADC, touch | I/O generale |
+| D4 / SDA | GPIO5 | Dati I²C, ADC, touch | I²C predefinito. Consulta [Ricerca indirizzi I²C](/tools/i2c-address-lookup/) e [Tutorial I²C Scanner](/i2c-scanner-tutorial/). |
+| D5 / SCL | GPIO6 | Clock I²C, ADC, touch | I²C predefinito |
+| D6 / TX | GPIO43 | UART TX | Uscita seriale |
+| D7 / RX | GPIO44 | UART RX | Ingresso seriale |
+| D8 / SCK | GPIO7 | Clock SPI, ADC, touch | Condiviso con il clock della scheda SD |
+| D9 / MISO | GPIO8 | SPI MISO, ADC, touch | Condiviso con l'ingresso dati della scheda SD |
+| D10 / MOSI | GPIO9 | SPI MOSI, ADC, touch | Condiviso con l'uscita dati della scheda SD |
+| D11 | GPIO42 | Touch | Condiviso con il clock del microfono |
+| D12 | GPIO41 | Touch | Condiviso con i dati del microfono |
+
+Seeed specifica che, anche se D11 e D12 (GPIO42 e GPIO41) sono contrassegnati come pin analogici, ESP32-S3 non supporta l'ADC su questi pin. Per le letture analogiche, usa D0–D5 e D8–D10.
+
+Pin di alimentazione: **5V** è la linea USB a 5 V, **3V3** è l'uscita regolata a 3,3 V e **GND** è la massa. Tutti i GPIO utilizzano logica a 3,3 V e non devono ricevere 5 V. Quando la scheda è alimentata a batteria, sul pin 5V non è presente tensione.
+
 Seeed riserva D11 e D12 al microfono per impostazione predefinita. Per riutilizzarli occorre modificare il collegamento J1/J2 sulla scheda di espansione.
 
 ## Foto del prodotto
@@ -165,28 +193,6 @@ Scegli questa scheda se vuoi una fotocamera, un microfono o la registrazione su 
 | Ideale per | Progetti compatti a basso consumo | Visione, audio e registrazione dati | Più pin e Flash |
 
 I prezzi cambiano in base al venditore, alla destinazione, alla spedizione e alla variante selezionata. Prima del pagamento, controlla l'inserzione aggiornata, gli accessori inclusi e il modello della fotocamera.
-
-## Pinout XIAO ESP32S3 Sense: da D0–D12 a GPIO {#xiao-esp32s3-sense-pinout-d0d12-to-gpio}
-
-| Pin XIAO | GPIO | Funzioni | Nota |
-|---|---:|---|---|
-| D0 | GPIO1 | ADC, touch | I/O generale |
-| D1 | GPIO2 | ADC, touch | I/O generale |
-| D2 | GPIO3 | ADC, touch | Pin di strapping (sorgente JTAG) |
-| D3 | GPIO4 | ADC, touch | I/O generale |
-| D4 / SDA | GPIO5 | Dati I²C, ADC, touch | I²C predefinito. Consulta [Ricerca indirizzi I²C](/tools/i2c-address-lookup/) e [Tutorial I²C Scanner](/i2c-scanner-tutorial/). |
-| D5 / SCL | GPIO6 | Clock I²C, ADC, touch | I²C predefinito |
-| D6 / TX | GPIO43 | UART TX | Uscita seriale |
-| D7 / RX | GPIO44 | UART RX | Ingresso seriale |
-| D8 / SCK | GPIO7 | Clock SPI, ADC, touch | Condiviso con il clock della scheda SD |
-| D9 / MISO | GPIO8 | SPI MISO, ADC, touch | Condiviso con l'ingresso dati della scheda SD |
-| D10 / MOSI | GPIO9 | SPI MOSI, ADC, touch | Condiviso con l'uscita dati della scheda SD |
-| D11 | GPIO42 | Touch | Condiviso con il clock del microfono |
-| D12 | GPIO41 | Touch | Condiviso con i dati del microfono |
-
-Seeed specifica che, anche se D11 e D12 (GPIO42 e GPIO41) sono contrassegnati come pin analogici, ESP32-S3 non supporta l'ADC su questi pin. Per le letture analogiche, usa D0–D5 e D8–D10.
-
-Pin di alimentazione: **5V** è la linea USB a 5 V, **3V3** è l'uscita regolata a 3,3 V e **GND** è la massa. Tutti i GPIO utilizzano logica a 3,3 V e non devono ricevere 5 V. Quando la scheda è alimentata a batteria, sul pin 5V non è presente tensione.
 
 ## Disponibilità dei GPIO: pin utilizzati da fotocamera, microfono e scheda SD
 
@@ -228,6 +234,11 @@ Seeed dichiara che, da giugno 2025, il firmware di fabbrica abilita un access po
 | Temperatura di esercizio | −20 °C a 65 °C |
 
 Le specifiche seguono la Wiki Seeed Studio (verificata il 7 novembre 2026). Seeed indica che la fotocamera sta passando dal modello OV3660 all'OV5640 con autofocus e che, durante la transizione, le schede possono essere fornite con uno dei due modelli.
+
+
+## Dimensioni e ingombro di XIAO ESP32S3 Sense
+
+La scheda principale XIAO ESP32S3 misura **21 × 17,8 mm**. Con la scheda di espansione Sense e il gruppo fotocamera collegati, l'insieme misura circa **21 × 17,8 × 15 mm**. Prevedi spazio aggiuntivo per il modulo fotocamera, il connettore e il passaggio dei cavi quando progetti un contenitore: 21 × 17,8 mm indica l'ingombro della scheda, non l'altezza totale dell'insieme.
 
 ## Consumo energetico e utilizzo della batteria
 
@@ -314,6 +325,14 @@ Sì. Integra la gestione della ricarica della batteria Li-ion e le relative piaz
 ### La scheda include i pin header?
 
 Per impostazione predefinita, Seeed fornisce la scheda senza pin header. Verifica se l'inserzione indica una versione con pin pre-saldati oppure salda i tuoi connettori.
+
+### Quale scheda microSD è compatibile con XIAO ESP32S3 Sense?
+
+Seeed documenta il supporto per schede microSD fino a **32 GB formattate FAT**. La scheda si inserisce nell'espansione Sense e utilizza il bus SPI su D8 (SCK), D9 (MISO) e D10 (MOSI), con GPIO21 come chip select. GPIO21 è collegato anche al LED utente: evita quindi di utilizzarlo in modo indipendente mentre la scheda SD è attiva. I pin SPI sono condivisi con il connettore e non possono essere considerati un secondo bus SPI indipendente senza una gestione attenta del chip select e del bus.
+
+### Quali sono le dimensioni di XIAO ESP32S3 Sense?
+
+La scheda principale misura **21 × 17,8 mm**. Con la scheda di espansione collegata, l'insieme misura circa **21 × 17,8 × 15 mm**. Lascia ulteriore spazio nel contenitore per la fotocamera e il relativo connettore.
 
 ### XIAO ESP32S3 Sense funziona con MicroPython?
 
