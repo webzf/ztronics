@@ -46,11 +46,11 @@ seo_description: "Guition JC4827W543: ekran IPS 480×272, ESP32-S3, dotyk rezyst
 product_id: guition-jc4827w543
 category: Displays
 manufacturer: "Guition"
-image: "/assets/images/products/jc4827w543-front.webp"
+image: "/assets/images/products/guition-jc4827w543-main.webp"
 header:
-  og_image: "/assets/images/products/jc4827w543-front.webp"
+  og_image: "/assets/images/products/guition-jc4827w543-main.webp"
   og_image_alt: "Guition JC4827W543C: ekran dotykowy ESP32-S3 4,3 cala"
-  teaser: "/assets/images/products/jc4827w543-front.webp"
+  teaser: "/assets/images/products/guition-jc4827w543-main.webp"
 alt: "Guition JC4827W543C: ekran dotykowy ESP32-S3 4,3 cala"
 excerpt: "Guition JC4827W543 z ESP32-S3, ekranem IPS 4,3 cala 480×272, 8 MB PSRAM, 4 MB Flash oraz dotykiem rezystancyjnym lub pojemnościowym."
 description: "Guition JC4827W543 to płytka z ekranem IPS 4,3 cala 480×272, ESP32-S3, 8 MB PSRAM OPI, 4 MB Flash, Wi-Fi, Bluetooth, microSD oraz wariantami dotyku rezystancyjnego i pojemnościowego."
@@ -125,7 +125,7 @@ related:
 
 <div class="en-product-gallery">
   <figure>
-    <img src="{{ '/assets/images/products/jc4827w543-front.webp' | relative_url }}" alt="Guition JC4827W543 4.3-inch ESP32-S3 display powered on, showing a colourful image" loading="lazy" width="1536" height="1024">
+    <img src="{{ '/assets/images/products/guition-jc4827w543-main.webp' | relative_url }}" alt="Guition JC4827W543 4.3-inch ESP32-S3 display powered on, showing a colourful image" loading="lazy" width="1536" height="1024">
     <figcaption>Działający ekran IPS 4,3 cala o rozdzielczości 480×272.</figcaption>
   </figure>
   <figure>
