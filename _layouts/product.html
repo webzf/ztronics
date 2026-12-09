@@ -5,7 +5,31 @@ classes: wide
 
 {% assign product_style = page.product_style | default: "premium" %}
 
-{% comment %}Italian review labels are rendered by product-editorial-review.html: Punti di forza; Aspetti da considerare.{% endcomment %}
+{% assign editorial_review_pros_label = "What we like" %}
+{% assign editorial_review_cons_label = "What to consider" %}
+{% if site.active_lang == 'de' %}
+  {% assign editorial_review_pros_label = "Was uns gefällt" %}
+  {% assign editorial_review_cons_label = "Was zu beachten ist" %}
+{% elsif site.active_lang == 'fr' %}
+  {% assign editorial_review_pros_label = "Les points forts" %}
+  {% assign editorial_review_cons_label = "Points à prendre en compte" %}
+{% elsif site.active_lang == 'es' %}
+  {% assign editorial_review_pros_label = "Lo que nos gusta" %}
+  {% assign editorial_review_cons_label = "Qué hay que tener en cuenta" %}
+{% elsif site.active_lang == 'it' %}
+  {% assign editorial_review_pros_label = "Punti di forza" %}
+  {% assign editorial_review_cons_label = "Aspetti da considerare" %}
+{% elsif site.active_lang == 'nl' %}
+  {% assign editorial_review_pros_label = "Sterke punten" %}
+  {% assign editorial_review_cons_label = "Aandachtspunten" %}
+{% elsif site.active_lang == 'pl' %}
+  {% assign editorial_review_pros_label = "Zalety" %}
+  {% assign editorial_review_cons_label = "Na co zwrócić uwagę" %}
+{% elsif site.active_lang == 'pt' %}
+  {% assign editorial_review_pros_label = "Pontos positivos" %}
+  {% assign editorial_review_cons_label = "Aspetos a considerar" %}
+{% endif %}
+
 
 <div class="product-page">
 
