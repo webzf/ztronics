@@ -46,11 +46,11 @@ seo_description: "Guia do Guition JC4827W543: ecrã IPS 480×272, ESP32-S3, toqu
 product_id: guition-jc4827w543
 category: Displays
 manufacturer: "Guition"
-image: "/assets/images/products/jc4827w543-front.webp"
+image: "/assets/images/products/guition-jc4827w543-main.webp"
 header:
-  og_image: "/assets/images/products/jc4827w543-front.webp"
+  og_image: "/assets/images/products/guition-jc4827w543-main.webp"
   og_image_alt: "Guition JC4827W543C com ecrã tátil ESP32-S3 de 4,3 polegadas"
-  teaser: "/assets/images/products/jc4827w543-front.webp"
+  teaser: "/assets/images/products/guition-jc4827w543-main.webp"
 alt: "Guition JC4827W543C com ecrã tátil ESP32-S3 de 4,3 polegadas"
 excerpt: "Guition JC4827W543 com ESP32-S3, ecrã IPS de 4,3 polegadas e 480×272, 8 MB de PSRAM, 4 MB de Flash e opções de toque resistivo ou capacitivo."
 description: "O Guition JC4827W543 é uma placa com ecrã IPS de 4,3 polegadas e 480×272, ESP32-S3, 8 MB de PSRAM OPI, 4 MB de Flash, Wi-Fi, Bluetooth, microSD e variantes de toque resistivo ou capacitivo."
@@ -125,7 +125,7 @@ related:
 
 <div class="en-product-gallery">
   <figure>
-    <img src="{{ '/assets/images/products/jc4827w543-front.webp' | relative_url }}" alt="Guition JC4827W543 4.3-inch ESP32-S3 display powered on, showing a colourful image" loading="lazy" width="1536" height="1024">
+    <img src="{{ '/assets/images/products/guition-jc4827w543-main.webp' | relative_url }}" alt="Guition JC4827W543 4.3-inch ESP32-S3 display powered on, showing a colourful image" loading="lazy" width="1536" height="1024">
     <figcaption>Ecrã IPS de 4,3 polegadas e 480×272 em funcionamento.</figcaption>
   </figure>
   <figure>
