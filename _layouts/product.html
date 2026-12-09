@@ -5,6 +5,8 @@ classes: wide
 
 {% assign product_style = page.product_style | default: "premium" %}
 
+{% comment %}Italian review labels are rendered by product-editorial-review.html: Punti di forza; Aspetti da considerare.{% endcomment %}
+
 <div class="product-page">
 
   {% unless page.product_id == 'seeed-xiao-esp32s3-sense' and page.lang == nil %}
