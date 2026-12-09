@@ -124,7 +124,7 @@ The XIAO ESP32S3 and XIAO ESP32S3 Sense share the same main-board header layout.
 - All GPIOs use 3.3 V logic and are **not 5 V tolerant**.
 
 <figure class="xiao-pinout-figure">
-  <img src="/assets/images/products/xiao-esp32s3-sense-pinout.svg" alt="XIAO ESP32S3 Sense pinout diagram" width="1200" height="900" loading="eager">
+  <img src="/assets/images/products/xiao-esp32s3-sense-pinout.svg" alt="XIAO ESP32S3 Sense pinout diagram" width="1200" height="900" loading="eager" style="width:100%;height:auto;">
   <figcaption>Original Embedded Nerd pinout reference. The diagram is schematic and not to scale; verify board revision and peripheral configuration before wiring.</figcaption>
 </figure>
 
