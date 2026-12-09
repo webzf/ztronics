@@ -113,6 +113,8 @@ Consultez le [sélecteur d’écrans ESP32](/tools/esp32-touchscreen-selector/) 
 
 Le **Sunton ESP32-8048S043C** est une carte de développement tactile de type CYD, dotée d’un écran de 4,3 pouces et basée sur l’ESP32-S3. Elle réunit un écran IPS TFT 800×480, un tactile capacitif, de la PSRAM et un lecteur microSD.
 
+Besoin du brochage, des détails de câblage et des instructions de configuration ? Consultez le [guide de brochage et de configuration du Sunton ESP32-8048S043C](/fr/sunton-esp32-8048s043c-guide/).
+
 ## Écran et tactile
 
 L’écran IPS TFT de 4,3 pouces, d’une résolution de 800×480 utilise une interface RGB parallèle 16 bits et le contrôleur **ST7262**. Le tactile capacitif est géré par un contrôleur **GT911** connecté en I2C.
