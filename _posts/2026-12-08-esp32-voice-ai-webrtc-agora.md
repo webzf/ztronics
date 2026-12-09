@@ -51,7 +51,7 @@ This guide explains the system architecture and practical engineering considerat
 
 ![ESP-Mosaico Vision Combo Kit with the ESP32-S31 core unit, camera module and interaction module](/assets/images/esp-mosaico-vision-combo.webp)
 
-*The ESP-Mosaico hardware platform. See the [product page](/products/esp-mosaico/) for specifications, bundle details and purchase options.*
+*The ESP-Mosaico hardware platform. See the [ESP-Mosaico ESP32-S31 product page](/products/esp-mosaico/) for specifications, bundle details and purchase options.*
 
 ## The architecture at a glance
 
