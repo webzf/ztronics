@@ -99,6 +99,8 @@ polish_url: /pl/products/sunton-esp32-8048s043c/
 
 Scegli questa scheda quando il progetto trae vantaggio da un display da 4,3 pollici 800×480, ESP32-S3, touch capacitivo e memoria aggiuntiva per un'interfaccia più ricca. È adatta a dashboard e progetti HMI in cui lo spazio dello schermo è importante.
 
+Ti servono il pinout, i dettagli dei collegamenti e le istruzioni di configurazione? Consulta la [guida al pinout e alla configurazione di Sunton ESP32-8048S043C](/it/sunton-esp32-8048s043c-guide/).
+
 | Opzione | Ideale per | Principale compromesso |
 |---|---|---|
 | **Sunton ESP32-8048S043C** | Scheda ESP32-S3 da 4,3 pollici 800×480 con touch capacitivo GT911, 16 MB di Flash e 8 MB di PSRAM | Prima dell'acquisto, conferma il suffisso del modello e l'interfaccia esatta |

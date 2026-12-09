@@ -107,6 +107,8 @@ polish_url: /pl/products/sunton-esp32-8048s043c/
 
 Kies dit bord wanneer je project baat heeft bij een 4,3-inch 800×480-scherm, ESP32-S3, capacitieve aanraking en extra geheugen voor een uitgebreidere interface. Het is geschikt voor dashboards en HMI-projecten waarbij schermoppervlak belangrijk is.
 
+Heb je de pinout, aansluitdetails en installatie-instructies nodig? Bekijk de [Sunton ESP32-8048S043C-pinout- en installatiehandleiding](/nl/sunton-esp32-8048s043c-guide/).
+
 | Optie | Geschikt voor | Belangrijkste afweging |
 |---|---|---|
 | **Sunton ESP32-8048S043C** | 4,3-inch 800×480 ESP32-S3-bord met GT911-capacitieve aanraking, 16 MB Flash en 8 MB PSRAM | Controleer vóór aankoop het exacte modelachtervoegsel en de interface |
