@@ -113,6 +113,8 @@ Nutzen Sie den [ESP32-Display-Auswahlassistenten](/tools/esp32-touchscreen-selec
 
 Das **Sunton ESP32-8048S043C** ist ein 4,3-Zoll-Touchscreen-Entwicklungsboard im CYD-Stil mit ESP32-S3. Es kombiniert ein IPS-TFT mit 800×480 Pixeln, kapazitiven Touch, PSRAM und microSD.
 
+Du benötigst Pinbelegung, Anschlussdetails und Einrichtungshinweise? Lies den [Sunton ESP32-8048S043C Pinout- und Setup-Leitfaden](/de/sunton-esp32-8048s043c-guide/).
+
 ## Display und Touch
 
 Das 4,3-Zoll-IPS-TFT verwendet eine parallele 16-Bit-RGB-Schnittstelle und den Displaycontroller **ST7262**. Der kapazitive Touch wird von einem **GT911** über I2C gesteuert.
