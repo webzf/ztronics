@@ -46,11 +46,11 @@ seo_description: "Guition JC4827W543-gids: 4,3-inch 480×272 IPS-scherm, ESP32-S
 product_id: guition-jc4827w543
 category: Displays
 manufacturer: "Guition"
-image: "/assets/images/products/jc4827w543-front.webp"
+image: "/assets/images/products/guition-jc4827w543-main.webp"
 header:
-  og_image: "/assets/images/products/jc4827w543-front.webp"
+  og_image: "/assets/images/products/guition-jc4827w543-main.webp"
   og_image_alt: "Guition JC4827W543C 4,3-inch ESP32-S3-touchscreen"
-  teaser: "/assets/images/products/jc4827w543-front.webp"
+  teaser: "/assets/images/products/guition-jc4827w543-main.webp"
 alt: "Guition JC4827W543C 4,3-inch ESP32-S3-touchscreen"
 excerpt: "Guition JC4827W543 met ESP32-S3, 4,3-inch 480×272 IPS-scherm, 8 MB PSRAM, 4 MB Flash en resistieve of capacitieve touch."
 description: "De Guition JC4827W543 is een 4,3-inch 480×272 IPS-displaybord met ESP32-S3, 8 MB OPI PSRAM, 4 MB Flash, Wi-Fi, Bluetooth, microSD en resistieve of capacitieve touchvarianten."
@@ -125,7 +125,7 @@ related:
 
 <div class="en-product-gallery">
   <figure>
-    <img src="{{ '/assets/images/products/jc4827w543-front.webp' | relative_url }}" alt="Guition JC4827W543 4.3-inch ESP32-S3 display powered on, showing a colourful image" loading="lazy" width="1536" height="1024">
+    <img src="{{ '/assets/images/products/guition-jc4827w543-main.webp' | relative_url }}" alt="Guition JC4827W543 4.3-inch ESP32-S3 display powered on, showing a colourful image" loading="lazy" width="1536" height="1024">
     <figcaption>4,3-inch IPS-scherm met 480×272 pixels in werking.</figcaption>
   </figure>
   <figure>
