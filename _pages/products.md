@@ -66,7 +66,7 @@ description: "Browse the Embedded Nerd hardware directory: development boards, E
       <div>
         <span class="en-section-eyebrow">Worth a closer look</span>
         <h2 id="en-featured-title">Recommended Hardware</h2>
-        <p>A few notable boards from the Embedded Nerd catalogue.</p>
+        <p>A few notable boards from the Embedded Nerd catalogue. For compact camera projects, see the <a href="/products/seeed-xiao-esp32s3-sense/#xiao-esp32s3-sense-pinout-d0d12-to-gpio">XIAO ESP32S3 Sense pinout</a> and check its shared GPIO before wiring peripherals.</p>
       </div>
     </div>
     <div class="en-featured-grid">
