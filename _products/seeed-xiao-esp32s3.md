@@ -80,7 +80,7 @@ portuguese_url: /pt/products/seeed-xiao-esp32s3/
 ---
 The **Seeed Studio XIAO ESP32S3** is a very small development board built around Espressif's ESP32-S3R8. Despite its 21 × 17.8 mm footprint, it includes dual-core processing up to 240 MHz, 8 MB PSRAM, 8 MB Flash, 2.4 GHz Wi-Fi, Bluetooth LE 5.0 and battery charging. It is the standard version: **there is no onboard camera, digital microphone or microSD slot**.
 
-The XIAO ESP32S3 is easy to confuse with the Sense version. If you need a camera, microphone or microSD, see the [XIAO ESP32S3 Sense](/products/seeed-xiao-esp32s3-sense/).
+The XIAO ESP32S3 is easy to confuse with the Sense version. If you need a camera, microphone or microSD, see the [XIAO ESP32S3 Sense](/products/seeed-xiao-esp32s3-sense/) and its detailed [XIAO ESP32S3 Sense pinout](/products/seeed-xiao-esp32s3-sense/#xiao-esp32s3-sense-pinout-d0d12-to-gpio).
 
 <div class="en-product-cta__buttons">
   <a class="en-buy-button preferred" href="/go/hardware/seeed-xiao-esp32s3/" target="_blank" rel="nofollow sponsored noopener"><span class="en-buy-icon"><i class="fas fa-cart-shopping"></i></span><span class="en-buy-text"><strong>Check price — XIAO ESP32S3</strong><small>AliExpress · verify the standard board and included accessories</small></span><span class="en-buy-arrow"><i class="fas fa-chevron-right"></i></span></a>
