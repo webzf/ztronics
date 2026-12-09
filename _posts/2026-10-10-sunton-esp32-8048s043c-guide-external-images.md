@@ -55,6 +55,8 @@ The **Sunton ESP32-8048S043C** is an all-in-one board built around an ESP32-S3, 
 
 > **Affiliate disclosure:** The AliExpress link in this guide is an affiliate link. Embedded Nerd may earn a commission if you purchase through it, at no extra cost to you.
 
+> **Looking to buy this board?** Visit the [Sunton ESP32-8048S043C product page]({{ site.url }}/products/sunton-esp32-8048s043c/) for the full specifications, hardware details and current purchase options.
+
 Before buying one, however, there are a few things worth checking. Sunton sells several similar boards, including capacitive and resistive versions, and the exact hardware revision can affect the pinout and recommended configuration.
 
 This guide covers the specifications, display and touch hardware, important pins, software compatibility, common problems and the main things to consider before choosing the 8048S043C.
