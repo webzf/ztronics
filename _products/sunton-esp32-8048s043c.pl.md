@@ -99,6 +99,8 @@ polish_url: /pl/products/sunton-esp32-8048s043c/
 
 Wybierz tę płytkę, jeśli projekt skorzysta z ekranu 4,3″ 800×480, układu ESP32-S3, dotyku pojemnościowego i dodatkowej pamięci potrzebnej do bardziej rozbudowanego interfejsu. Sprawdzi się w panelach i projektach HMI, w których liczy się duża powierzchnia ekranu.
 
+Potrzebujesz pinoutu, szczegółów połączeń i instrukcji konfiguracji? Przeczytaj [przewodnik po pinoucie i konfiguracji Sunton ESP32-8048S043C](/pl/sunton-esp32-8048s043c-guide/).
+
 | Opcja | Najlepsze zastosowanie | Główny kompromis |
 |---|---|---|
 | **Sunton ESP32-8048S043C** | Płytka ESP32-S3 z ekranem 4,3″ 800×480, dotykiem pojemnościowym GT911, 16 MB Flash i 8 MB PSRAM | Przed zakupem potwierdź dokładne oznaczenie modelu i interfejs |
