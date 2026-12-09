@@ -7,12 +7,14 @@ classes: wide
 
 <div class="product-page">
 
-  {% if page.product_verdict and not (page.product_id == 'seeed-xiao-esp32s3-sense' and page.lang == nil) %}
+  {% unless page.product_id == 'seeed-xiao-esp32s3-sense' and page.lang == nil %}
+  {% if page.product_verdict %}
     <p class="product-verdict">
       <strong>{% if site.active_lang == 'de' %}Fazit{% elsif site.active_lang == 'fr' %}Verdict{% elsif site.active_lang == 'es' %}Veredicto{% elsif site.active_lang == 'it' %}Verdetto{% elsif site.active_lang == 'nl' %}Oordeel{% elsif site.active_lang == 'pl' %}Werdykt{% elsif site.active_lang == 'pt' %}Veredito{% else %}Verdict{% endif %}{% if page.editorial_review and page.editorial_review.rating %} · {{ page.editorial_review.rating }}/{{ page.editorial_review.best_rating | default: 10 }}{% endif %}:</strong>
       {{ page.product_verdict | markdownify | remove: '<p>' | remove: '</p>' }}
     </p>
   {% endif %}
+  {% endunless %}
 
   {% if page.product_id == "esp-mosaico" %}
     <p class="product-price-alternative">Want the same 2.16-inch AMOLED display for around US$30? <a href="#lower-cost-amoled-alternatives">See the Waveshare alternatives</a>.</p>
