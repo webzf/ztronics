@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">XIAO ESP32S3 Sense pinout diagram</title>
+<desc id="desc">Original schematic pinout reference for the Seeed Studio XIAO ESP32S3 Sense, showing D0 to D12, GPIO numbers, I2C, UART, SPI, microphone, microSD and power connections.</desc>
+<defs>
+  <style>
+    .bg{fill:#f4f7fb}.board{fill:#263746;stroke:#142331;stroke-width:5}.pad{fill:#d7e1e8;stroke:#738899;stroke-width:2}
+    .pin{font:700 22px Arial,sans-serif;fill:#152535}.gpio{font:18px Arial,sans-serif;fill:#40566a}
+    .title{font:700 36px Arial,sans-serif;fill:#142331}.sub{font:20px Arial,sans-serif;fill:#40566a}
+    .label{font:700 19px Arial,sans-serif;fill:#142331}.detail{font:17px Arial,sans-serif;fill:#40566a}
+    .accent{fill:#e7f2ff;stroke:#6b9bc8;stroke-width:2}.warn{fill:#fff2df;stroke:#d69b42;stroke-width:2}
+    .boardtext{font:700 23px Arial,sans-serif;fill:#f4f7fb}.small{font:16px Arial,sans-serif;fill:#e0e9f0}
+  </style>
+</defs>
+<rect class="bg" width="1200" height="900" rx="28"/>
+<text class="title" x="600" y="58" text-anchor="middle">XIAO ESP32S3 Sense — pinout reference</text>
+<text class="sub" x="600" y="91" text-anchor="middle">GPIO mapping and shared peripherals · schematic, not to scale</text>
+<!-- left pins -->
+<g>
+<rect class="pad" x="92" y="174" width="230" height="66" rx="10"/><text class="pin" x="116" y="202">D0</text><text class="gpio" x="116" y="226">GPIO1 · ADC</text>
+<rect class="pad" x="92" y="250" width="230" height="66" rx="10"/><text class="pin" x="116" y="278">D1</text><text class="gpio" x="116" y="302">GPIO2 · ADC</text>
+<rect class="pad" x="92" y="326" width="230" height="66" rx="10"/><text class="pin" x="116" y="354">D2</text><text class="gpio" x="116" y="378">GPIO3 · ADC · strap</text>
+<rect class="pad" x="92" y="402" width="230" height="66" rx="10"/><text class="pin" x="116" y="430">D3</text><text class="gpio" x="116" y="454">GPIO4 · ADC</text>
+<rect class="accent" x="92" y="478" width="230" height="66" rx="10"/><text class="pin" x="116" y="506">D4 / SDA</text><text class="gpio" x="116" y="530">GPIO5 · I²C data</text>
+<rect class="accent" x="92" y="554" width="230" height="66" rx="10"/><text class="pin" x="116" y="582">D5 / SCL</text><text class="gpio" x="116" y="606">GPIO6 · I²C clock</text>
+<rect class="pad" x="92" y="630" width="230" height="66" rx="10"/><text class="pin" x="116" y="658">D6 / TX</text><text class="gpio" x="116" y="682">GPIO43 · UART TX</text>
+</g>
+<!-- board center -->
+<rect class="board" x="390" y="170" width="420" height="530" rx="28"/>
+<rect x="480" y="235" width="240" height="180" rx="16" fill="#435a6d" stroke="#90a5b7" stroke-width="3"/>
+<text class="boardtext" x="600" y="300" text-anchor="middle">ESP32-S3</text><text class="small" x="600" y="334" text-anchor="middle">8 MB PSRAM</text><text class="small" x="600" y="362" text-anchor="middle">8 MB Flash</text>
+<rect x="520" y="455" width="160" height="105" rx="12" fill="#354c5e" stroke="#90a5b7" stroke-width="2"/>
+<text class="boardtext" x="600" y="500" text-anchor="middle">Sense</text><text class="small" x="600" y="528" text-anchor="middle">expansion</text>
+<text class="small" x="600" y="620" text-anchor="middle">USB-C / battery</text>
+<!-- right pins -->
+<g>
+<rect class="accent" x="878" y="174" width="230" height="66" rx="10"/><text class="pin" x="902" y="202">D7 / RX</text><text class="gpio" x="902" y="226">GPIO44 · UART RX</text>
+<rect class="accent" x="878" y="250" width="230" height="66" rx="10"/><text class="pin" x="902" y="278">D8 / SCK</text><text class="gpio" x="902" y="302">GPIO7 · SPI clock</text>
+<rect class="accent" x="878" y="326" width="230" height="66" rx="10"/><text class="pin" x="902" y="354">D9 / MISO</text><text class="gpio" x="902" y="378">GPIO8 · SPI MISO</text>
+<rect class="accent" x="878" y="402" width="230" height="66" rx="10"/><text class="pin" x="902" y="430">D10 / MOSI</text><text class="gpio" x="902" y="454">GPIO9 · SPI MOSI</text>
+<rect class="warn" x="878" y="478" width="230" height="66" rx="10"/><text class="pin" x="902" y="506">D11</text><text class="gpio" x="902" y="530">GPIO42 · PDM clock*</text>
+<rect class="warn" x="878" y="554" width="230" height="66" rx="10"/><text class="pin" x="902" y="582">D12</text><text class="gpio" x="902" y="606">GPIO41 · PDM data*</text>
+<rect class="pad" x="878" y="630" width="230" height="66" rx="10"/><text class="pin" x="902" y="658">Power pads</text><text class="gpio" x="902" y="682">5V · 3V3 · GND</text>
+</g>
+<rect class="accent" x="92" y="740" width="490" height="112" rx="14"/>
+<text class="label" x="116" y="774">microSD (expansion board)</text>
+<text class="detail" x="116" y="805">SPI: D8 / D9 / D10 · chip select: GPIO21</text>
+<text class="detail" x="116" y="832">GPIO21 is also connected to the user LED.</text>
+<rect class="warn" x="618" y="740" width="490" height="112" rx="14"/>
+<text class="label" x="642" y="774">Important shared-pin notes</text>
+<text class="detail" x="642" y="805">* D11 / D12 are reserved for the PDM microphone by default.</text>
+<text class="detail" x="642" y="832">GPIO are 3.3 V only — not 5 V tolerant. D11/D12 have no ADC.</text>
+</svg>
