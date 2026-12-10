@@ -80,7 +80,7 @@ An ePaper display is best for information that changes occasionally. It is not i
 
 You need a Seeed reTerminal E1003, Home Assistant with the ESPHome integration, a 2.4 GHz Wi-Fi network and existing Home Assistant entities for temperature, humidity, motion and the light. Use ESPHome **2026.7.0 or later**, as required by Seeed's current E1003 display cookbook. The configuration was compiled with ESPHome 2026.11.2.
 
-The E1003 is based on the ESP32-S3, with 8 MB PSRAM and 32 MB flash. Its monochrome ePaper panel can render 16 grayscale levels; it is not a full-colour display. The capacitive touchscreen uses a GT911 controller. The display's logical dimensions in this configuration are 1872 × 1404 in landscape orientation.
+The E1003 is based on the ESP32-S3, with 8 MB PSRAM and 32 MB flash. The example keeps the onboard SHT4x sensor enabled as additional ESPHome entities, but the dashboard itself displays the temperature and humidity entities imported from Home Assistant. Its monochrome ePaper panel can render 16 grayscale levels; it is not a full-colour display. The capacitive touchscreen uses a GT911 controller. The display's logical dimensions in this configuration are 1872 × 1404 in landscape orientation.
 
 See the [reTerminal E1003 product page](/products/seeed-reterminal-e1003/) for hardware details and purchase information, or the [reTerminal E Series comparison](/seeed-reterminal-e-series-comparison/) to compare all four models. The product page may contain affiliate links; Embedded Nerd may earn a commission from qualifying purchases at no extra cost to you.
 
@@ -116,7 +116,7 @@ fallback_ap_password: "A_STRONG_FALLBACK_PASSWORD"
 reterminal_e1003_api_key: "YOUR_32_BYTE_BASE64_API_KEY"
 ```
 
-Generate a fresh 32-byte random API encryption key and encode it as Base64. The API encryption key is also used to encrypt OTA updates. Never publish your Wi-Fi credentials, fallback access-point password or API key.
+Generate a fresh 32-byte random API encryption key and encode it as Base64. The API encryption key is also used to encrypt OTA updates. The YAML enables this by adding a bare `encryption:` block under the ESPHome OTA platform; ESPHome reuses the API key, so no second key or OTA password is needed. Never publish your Wi-Fi credentials, fallback access-point password or API key.
 
 ## Display, touchscreen and refresh behavior
 
@@ -176,12 +176,13 @@ touchscreen:
             - touch.y
 ```
 
-Flash a temporary build with this logging enabled, open the device logs and tap several known positions on the panel. Record the reported X/Y values and check their orientation before defining any touch region. Once the coordinates make sense, add the virtual touchscreen binary sensor for the button. The example uses X=80–1792 and Y=1080–1300:
+The YAML routes the logger to `UART0`, not the ESP32-S3 USB-Serial/JTAG interface. For this test, open the device logs wirelessly in the ESPHome Dashboard after the device joins Wi-Fi; alternatively, use a suitable external UART adapter. A USB cable alone may not show these logs. Tap several known positions on the panel, record the reported X/Y values and check their orientation before defining any touch region. Once the coordinates make sense, add the virtual touchscreen binary sensor for the button. The example uses X=80–1792 and Y=1080–1300. The virtual button is marked `internal: true`, so it is not exposed as a separate entity in Home Assistant:
 
 ```yaml
 binary_sensor:
   - platform: touchscreen
     id: living_room_light_button
+    internal: true
     touchscreen_id: e1003_touch
     x_min: 80
     x_max: 1792
@@ -195,7 +196,7 @@ binary_sensor:
               entity_id: light.living_room
 ```
 
-The display draws the button in the same area and uses the reported light state to show `LIGHT: ON` or `LIGHT: OFF`. This gives the user visual feedback after Home Assistant reports the new state.
+The display draws the button in the same area and uses the reported light state to show `LIGHT: ON`, `LIGHT: OFF` or `LIGHT: ?` when the state is unknown or unavailable. A dedicated script schedules the light-state redraw after one second; the actual visible response also depends on the ePaper `GC16` refresh time, so it is not instantaneous.
 
 The coordinates, transform and physical touch response still need to be checked on an actual E1003. The configuration has compiled, but the touchscreen behavior has not been verified on hardware.
 
@@ -205,19 +206,21 @@ After the ESPHome device is added to Home Assistant, open its ESPHome integratio
 
 ## Avoid unnecessary ePaper redraws
 
-The configuration combines three measures:
+The configuration combines:
 
 - A 0.5 °C temperature delta filter.
 - A 2-percentage-point humidity delta filter.
-- A shared `refresh_display` script with a five-second delay and `mode: restart`.
+- A shared `refresh_display` script with a five-second delay and `mode: restart` for sensor and occupancy changes.
+- A separate `refresh_light_display` script with a one-second delay for the light text sensor.
+- An hourly fallback redraw to refresh the panel even when Home Assistant values do not change and to provide periodic cleanup against ghosting. `full_update_every: 30` still controls when the driver performs a full refresh.
 
-When several changes arrive close together, restarting the script's delay coalesces them into a later redraw instead of refreshing the panel for every event. The light state is imported as a text sensor. The display lambda distinguishes `on`, `off`, and unavailable/unknown states rather than treating every non-`on` value as `off`. Occupancy displays `--` until its first state arrives, avoiding a false `CLEAR` during startup.
+When several sensor changes arrive close together, restarting the five-second script delay coalesces them into a later redraw instead of refreshing the panel for every event. The light state is imported as a text sensor and handled explicitly as `on`, `off` or unknown/unavailable. Occupancy displays `--` until its first state arrives, avoiding a false `CLEAR` during startup.
 
 ## Download the complete YAML
 
 [Download the complete reTerminal E1003 Home Assistant dashboard YAML](/assets/downloads/reterminal-e1003-home-assistant-dashboard.yaml)
 
-The file contains the board setup, PSRAM, SPI display, GT911 touchscreen, Home Assistant entity imports, touch action, refresh debounce script and complete display layout. Change the example entity IDs and provide your own secrets before compiling. The file is a single complete configuration, not a set of fragments to combine.
+The download is a focused dashboard configuration: ESP32-S3 and PSRAM setup, SPI display, GT911 touchscreen, Home Assistant entity imports, touch action, local SHT4x sensor entities, redraw scripts and the display layout. Unused Seeed peripherals from the broader board example—battery monitoring, physical buttons, SD-card detection, RTC, microphone, buzzer and onboard LED—have been removed. Change the example entity IDs and provide your own secrets before compiling. The file is a single complete configuration, not a set of fragments to combine.
 
 The successful build generated `firmware.ota.bin`. A successful compile checks the configuration and builds the firmware; it does not prove runtime behavior on a specific device.
 
@@ -226,15 +229,13 @@ The successful build generated `firmware.ota.bin`. A successful compile checks t
 The compile completed successfully but reported hardware warnings:
 
 - **GPIO19 and GPIO20:** required here for the GT911 I²C connection, but these pins are also associated with the ESP32-S3 USB-Serial-JTAG interface. This overlap can interfere with USB serial/JTAG logging or debugging while the touchscreen bus is active. After the device joins Wi-Fi, prefer ESPHome's wireless logs for routine debugging; keep in mind that initial USB flashing and recovery may still depend on the board's USB behavior.
-- **GPIO45:** a strapping pin used for the buzzer output in the Seeed-derived configuration. External circuitry on strapping pins can affect boot behavior.
-- **GPIO3:** a strapping pin used by the KEY0 button. Treat it with care when connecting or modifying external circuitry.
-- **OTA encryption:** the example now requires encrypted OTA and reuses the Native API encryption key, so no separate OTA password is needed. ESPHome does not allow `password:` and `encryption:` together. If you are migrating a device that is already running password-protected OTA firmware, follow ESPHome’s [staged migration instructions](https://esphome.io/components/ota/esphome/) before removing the password; do not simply replace it and attempt an OTA upload in one step.
+- **OTA encryption:** the example requires encrypted OTA and reuses the Native API encryption key, so no separate OTA password is needed. ESPHome does not allow `password:` and `encryption:` together. If you are migrating a device already running password-protected OTA firmware, follow ESPHome’s [staged migration instructions](https://esphome.io/components/ota/esphome/) before removing the password; do not simply replace it and attempt an OTA upload in one step.
 
 The build report showed approximately 33.3% of the reported RAM region and 58.6% of the application flash partition used. These are compile-time size figures, not measurements of runtime memory headroom or power consumption.
 
 ## Power expectations: this is not a battery profile
 
-This configuration keeps Wi-Fi and the ESPHome Native API available so Home Assistant can deliver entity updates and receive touch-triggered actions. It is an always-connected dashboard configuration, intended for external power, not a battery-optimized profile.
+This configuration keeps Wi-Fi and the ESPHome Native API available so Home Assistant can deliver entity updates and receive touch-triggered actions. Wi-Fi power saving is disabled with `power_save_mode: none` to favor responsiveness for touchscreen-triggered actions over minimum radio power consumption. It is an always-connected dashboard configuration, intended for external power, not a battery-optimized profile.
 
 Do not apply Seeed's headline battery-life estimate to this setup. Manufacturer runtime estimates depend on a much less active usage pattern and refresh schedule. A battery-powered version would need a separate design for wake intervals, synchronization, touch behavior and update frequency, with corresponding changes to responsiveness.
 
@@ -256,9 +257,9 @@ Do not apply Seeed's headline battery-life estimate to this setup. Manufacturer 
 
 **Temperature or humidity displays `--`**
 
-- Confirm the entity IDs exist and have numeric states.
+- Confirm the Home Assistant entity IDs exist and have numeric states.
 - Check that the device is connected to Home Assistant through the Native API.
-- The E1003 also has an onboard SHT4x sensor, which this YAML reads into local ESPHome entities. This dashboard deliberately displays the separately imported Home Assistant temperature and humidity entities instead; check those entity IDs rather than the local SHT4x IDs.
+- The YAML also exposes the E1003's onboard SHT4x temperature and humidity readings as local ESPHome entities. They are separate from the `living_room_temperature` and `living_room_humidity` imports; the dashboard draws the Home Assistant-imported values, not the local `temp_sensor` and `hum_sensor` readings.
 
 **Occupancy stays at `--`**
 
