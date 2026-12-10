@@ -232,10 +232,10 @@ time:
     - pcf8563.write_time: null
 api:
   encryption:
-    key: !secret 'reterminal_e1003__key'
+    key: !secret 'reterminal_e1003_api_key'
 ota:
 - platform: esphome
-  password: !secret 'ota_password'
+  encryption: null
 wifi:
   ssid: !secret 'wifi_ssid'
   password: !secret 'wifi_password'
@@ -315,11 +315,15 @@ display:
 
     // Touch button: 80 px margins, matching the virtual button coordinates.
     it.filled_rectangle(80, 1080, 1712, 220, Color::BLACK);
-    const char *label = "TOGGLE LIGHT";
+    const char *label = "LIGHT: WAITING";
     if (id(living_room_light_state).has_state()) {
-      label = id(living_room_light_state).state == "on"
-        ? "LIGHT: ON"
-        : "LIGHT: OFF";
+      if (id(living_room_light_state).state == "on") {
+        label = "LIGHT: ON";
+      } else if (id(living_room_light_state).state == "off") {
+        label = "LIGHT: OFF";
+      } else {
+        label = "LIGHT: UNAVAILABLE";
+      }
     }
     it.print(936, 1190, id(font_button), Color::WHITE,
              TextAlign::CENTER, label);
