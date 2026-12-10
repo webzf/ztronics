@@ -1,6 +1,5 @@
 ---
 title: "Build a Home Assistant Touchscreen Dashboard with Seeed reTerminal E1003 (ESPHome)"
-title_tag: "reTerminal E1003 + Home Assistant: ESPHome Touch Dashboard"
 layout: single
 permalink: /reterminal-e1003-home-assistant-esphome-dashboard/
 lang: en
@@ -9,6 +8,7 @@ translation_id: reterminal-e1003-home-assistant-esphome-dashboard
 internal_links: true
 excerpt: "Build a Home Assistant touchscreen dashboard with the Seeed reTerminal E1003, ESPHome, its IT8951 ePaper display and GT911 touch controller."
 show_date: false
+date: 2026-12-10
 read_time: false
 last_modified_at: 2026-12-10
 header:
@@ -24,7 +24,7 @@ related_posts:
   - /products/seeed-reterminal-e1003/
   - /seeed-reterminal-e-series-comparison/
 seo_title: "reTerminal E1003 + Home Assistant: ESPHome Touch Dashboard"
-seo_description: "Build a wall-mounted Home Assistant dashboard on the Seeed reTerminal E1003 with ESPHome: ePaper display, GT911 touch button and live sensor data."
+seo_description: "Build a Home Assistant ePaper wall display with the Seeed reTerminal E1003 and ESPHome, using its touchscreen to control a light and show live sensor data."
 ---
 
 <script type="application/ld+json">
@@ -39,7 +39,7 @@ seo_description: "Build a wall-mounted Home Assistant dashboard on the Seeed reT
       "mainEntityOfPage": {"@type": "WebPage", "@id": {{ page.url | absolute_url | jsonify }}},
       "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
       "dateModified": {{ page.last_modified_at | date_to_xmlschema | jsonify }},
-      "image": ["https://embeddednerd.com/assets/images/reterminal-e1003-ha-dashboard-layout.svg"],
+      "image": ["https://embeddednerd.com/assets/images/reterminal-e1003-ha-dashboard-layout.webp"],
       "author": {"@type": "Organization", "name": "Embedded Nerd", "url": "https://embeddednerd.com/"},
       "publisher": {"@type": "Organization", "name": "Embedded Nerd", "url": "https://embeddednerd.com/"}
     },
@@ -60,8 +60,8 @@ The **Seeed Studio reTerminal E1003** combines a 10.3-inch monochrome ePaper pan
 In this guide, we build a living-room interface showing temperature, humidity and occupancy, plus a touchscreen button that toggles a Home Assistant light. ESPHome renders the interface locally using the IT8951 display component and reads touch input from the GT911 controller.
 
 <figure>
-  <img src="/assets/images/reterminal-e1003-ha-dashboard-layout.svg" alt="Illustrative 4:3 layout mock-up of a reTerminal E1003 Home Assistant dashboard showing temperature, humidity, occupancy and a light control button" loading="lazy" decoding="async" style="width: 100%; max-width: 900px; height: auto;">
-  <figcaption>Illustrative dashboard layout based on the ESPHome drawing lambda in the example YAML. This is an SVG mock-up, not a photograph or a screenshot from a physical E1003.</figcaption>
+  <img src="/assets/images/reterminal-e1003-ha-dashboard-layout.webp" alt="Illustrative 4:3 layout mock-up of a reTerminal E1003 Home Assistant dashboard showing temperature, humidity, occupancy and a light control button" width="1872" height="1404" fetchpriority="high" decoding="async" style="width: 100%; max-width: 900px; height: auto;">
+  <figcaption>Illustrative dashboard layout based on the ESPHome drawing lambda in the example YAML. This is a WebP mock-up, not a photograph or a screenshot from a physical E1003.</figcaption>
 </figure>
 
 > **Validation and testing:** The configuration supplied with this guide passed ESPHome 2026.11.2 validation and compiled successfully for the ESP32-S3 with ESP-IDF 5.5.6. Embedded Nerd has not installed it on a physical reTerminal E1003. Display rendering, touch coordinates, Home Assistant runtime behavior and power consumption have not been verified on hardware. This is a compiled reference configuration, not a physically tested project.
@@ -113,11 +113,10 @@ Create a new ESPHome device for the E1003 and use the [complete YAML configurati
 wifi_ssid: "YOUR_WIFI_NAME"
 wifi_password: "YOUR_WIFI_PASSWORD"
 fallback_ap_password: "A_STRONG_FALLBACK_PASSWORD"
-reterminal_e1003__key: "YOUR_32_BYTE_BASE64_API_KEY"
-ota_password: "YOUR_OTA_PASSWORD"
+reterminal_e1003_api_key: "YOUR_32_BYTE_BASE64_API_KEY"
 ```
 
-Generate a fresh 32-byte random API encryption key and encode it as Base64. The double underscore in `reterminal_e1003__key` is intentional in this configuration: the YAML references this exact secret name. Keep it identical in the device YAML and `secrets.yaml`. Never publish your Wi-Fi credentials, fallback access-point password or API key.
+Generate a fresh 32-byte random API encryption key and encode it as Base64. The API encryption key is also used to encrypt OTA updates. Never publish your Wi-Fi credentials, fallback access-point password or API key.
 
 ## Display, touchscreen and refresh behavior
 
@@ -141,7 +140,20 @@ display:
       mirror_y: false
 ```
 
-Because `update_interval: never` disables periodic redraws, the full configuration explicitly redraws the display during startup. Its `on_boot` sequence waits for the board peripherals to initialize, then calls `it8951.update` with `mode: GC16`. Later redraws are requested by the shared refresh script after Home Assistant state changes. Check that this startup action remains in place if you adapt the YAML.
+Because `update_interval: never` disables periodic redraws, the configuration must explicitly refresh the panel during startup. The `on_boot` sequence runs at priority `-100`, waits two seconds after the board peripherals have initialized, then calls `it8951.update` with `mode: GC16`:
+
+```yaml
+esphome:
+  on_boot:
+    priority: -100
+    then:
+      - delay: 2s
+      - it8951.update:
+          id: epaper_display
+          mode: GC16
+```
+
+Keep this startup update in place when adapting the YAML. Later redraws are requested by the shared refresh script after Home Assistant state changes.
 
 ### Test GT911 touch input before creating the button
 
@@ -199,7 +211,7 @@ The configuration combines three measures:
 - A 2-percentage-point humidity delta filter.
 - A shared `refresh_display` script with a five-second delay and `mode: restart`.
 
-When several changes arrive close together, restarting the script's delay coalesces them into a later redraw instead of refreshing the panel for every event. The light state is imported as a text sensor, allowing the button label to reflect Home Assistant's reported state. Occupancy displays `--` until its first state arrives, avoiding a false `CLEAR` during startup.
+When several changes arrive close together, restarting the script's delay coalesces them into a later redraw instead of refreshing the panel for every event. The light state is imported as a text sensor. The display lambda distinguishes `on`, `off`, and unavailable/unknown states rather than treating every non-`on` value as `off`. Occupancy displays `--` until its first state arrives, avoiding a false `CLEAR` during startup.
 
 ## Download the complete YAML
 
@@ -216,7 +228,7 @@ The compile completed successfully but reported hardware warnings:
 - **GPIO19 and GPIO20:** required here for the GT911 I²C connection, but these pins are also associated with the ESP32-S3 USB-Serial-JTAG interface. This overlap can interfere with USB serial/JTAG logging or debugging while the touchscreen bus is active. After the device joins Wi-Fi, prefer ESPHome's wireless logs for routine debugging; keep in mind that initial USB flashing and recovery may still depend on the board's USB behavior.
 - **GPIO45:** a strapping pin used for the buzzer output in the Seeed-derived configuration. External circuitry on strapping pins can affect boot behavior.
 - **GPIO3:** a strapping pin used by the KEY0 button. Treat it with care when connecting or modifying external circuitry.
-- **OTA password:** this validated YAML still uses a password for compatibility with the current build. For a new installation on ESPHome 2026.9.0 or later, ESPHome recommends encrypted OTA using the same API key: replace `password: !secret ota_password` with `encryption:` under the ESPHome OTA platform, and remove the password secret. Do not configure both options together. See the [ESPHome OTA encryption instructions](https://esphome.io/components/ota/esphome/).
+- **OTA encryption:** the example now requires encrypted OTA and reuses the Native API encryption key, so no separate OTA password is needed. ESPHome does not allow `password:` and `encryption:` together. If you are migrating a device that is already running password-protected OTA firmware, follow ESPHome’s [staged migration instructions](https://esphome.io/components/ota/esphome/) before removing the password; do not simply replace it and attempt an OTA upload in one step.
 
 The build report showed approximately 33.3% of the reported RAM region and 58.6% of the application flash partition used. These are compile-time size figures, not measurements of runtime memory headroom or power consumption.
 
@@ -246,7 +258,7 @@ Do not apply Seeed's headline battery-life estimate to this setup. Manufacturer 
 
 - Confirm the entity IDs exist and have numeric states.
 - Check that the device is connected to Home Assistant through the Native API.
-- These display values come from the imported Home Assistant entities, not the local SHT4x sensor IDs.
+- The E1003 also has an onboard SHT4x sensor, which this YAML reads into local ESPHome entities. This dashboard deliberately displays the separately imported Home Assistant temperature and humidity entities instead; check those entity IDs rather than the local SHT4x IDs.
 
 **Occupancy stays at `--`**
 
@@ -264,4 +276,3 @@ Do not apply Seeed's headline battery-life estimate to this setup. Manufacturer 
 - [ESPHome Home Assistant sensor integration](https://esphome.io/components/sensor/homeassistant/)
 - [ESPHome Native API](https://esphome.io/components/api/)
 
-For model selection, start with the [reTerminal E Series comparison](/seeed-reterminal-e-series-comparison/). For specifications, purchase options and the E1003's strengths and limitations, see the [E1003 product page](/products/seeed-reterminal-e1003/).
