@@ -322,6 +322,8 @@ Official resources:
 - [ESPHome hardware controls, battery and touch cookbook](https://wiki.seeedstudio.com/reterminal_e10xx_with_esphome_advanced/)
 - [Seeed Studio reTerminal E Series overview](https://wiki.seeedstudio.com/reterminal_e10xx_main_page/)
 
+For a practical E1003 project, continue with our [Home Assistant touchscreen dashboard tutorial](/reterminal-e1003-home-assistant-esphome-dashboard/), covering the IT8951 display, GT911 touch controller and ESPHome configuration.
+
 ## ESPHome YAML: a starting point for E1003 and E1004
 
 The E1003 and E1004 use different display drivers. The following display blocks are based on Seeed Studio's ESPHome cookbook; add the appropriate block to a complete ESPHome device configuration with your Wi-Fi, API and OTA settings. **ESPHome 2026.7.0 or later is required for these display drivers.**

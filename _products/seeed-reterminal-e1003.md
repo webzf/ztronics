@@ -149,3 +149,5 @@ Explore the other models: [reTerminal E1001](/products/seeed-reterminal-e1001/) 
 ## Compare the reTerminal E Series
 
 See the [Embedded Nerd comparison of all four reTerminal E Series models](/seeed-reterminal-e-series-comparison/) to compare display size, color, touch support, refresh speed, battery life and software compatibility.
+
+For a complete project walkthrough, see our [reTerminal E1003 Home Assistant touchscreen dashboard guide](/reterminal-e1003-home-assistant-esphome-dashboard/), including the ESPHome configuration, GT911 touch input and Home Assistant light control.
