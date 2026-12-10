@@ -132,6 +132,11 @@ XIAO ESP32S3 i XIAO ESP32S3 Sense mają taki sam układ pinów złącza na głó
 
 Seeed domyślnie rezerwuje D11 i D12 dla mikrofonu. Ich ponowne wykorzystanie wymaga zmiany połączenia J1/J2 na płytce rozszerzeń.
 
+<figure class="xiao-pinout-figure">
+  <img src="/assets/images/products/xiao-esp32s3-sense-pinout.svg" alt="Schemat pinów XIAO ESP32S3 Sense" width="1200" height="900" loading="eager" style="width:100%;height:auto;">
+  <figcaption>Oryginalny schemat pinów Embedded Nerd. Rysunek jest poglądowy i nie zachowuje skali; przed podłączeniem sprawdź wersję płytki i konfigurację urządzeń peryferyjnych.</figcaption>
+</figure>
+
 ## Zdjęcia produktu
 
 <div class="product-image-gallery" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem;margin:1.5rem 0;">
@@ -229,6 +234,10 @@ Seeed informuje, że od czerwca 2025 r. fabryczne oprogramowanie domyślnie uruc
 
 Specyfikacja opiera się na dokumentacji Seeed Studio Wiki (sprawdzonej 7 listopada 2026 r.). Seeed informuje o przejściu z kamery OV3660 na OV5640 z autofokusem; w okresie przejściowym płytki mogą być dostarczane z jednym z tych modeli.
 
+## Wymiary i gabaryty XIAO ESP32S3 Sense
+
+Główna płytka XIAO ESP32S3 ma wymiary **21 × 17,8 mm**. Po zamontowaniu płytki rozszerzeń Sense i kamery cały zestaw ma około **21 × 17,8 × 15 mm**. Zaplanuj dodatkowe miejsce na moduł kamery, złącze i prowadzenie przewodów.
+
 ## Pobór prądu i zasilanie akumulatorowe
 
 Typowe wartości podawane przez Seeed dla wersji Sense **z podłączoną płytką rozszerzeń**:
@@ -312,6 +321,14 @@ Tak. Płytka ma układ zarządzania ładowaniem akumulatora Li-ion i pola do jeg
 ### Czy płytka jest dostarczana z goldpinami?
 
 Seeed standardowo dostarcza płytkę bez goldpinów. Sprawdź, czy oferta informuje o fabrycznie przylutowanych pinach, albo przylutuj je samodzielnie.
+
+### Jaką kartę microSD obsługuje XIAO ESP32S3 Sense?
+
+Seeed dokumentuje obsługę kart microSD o pojemności do **32 GB sformatowanych jako FAT**. Karta znajduje się na płytce rozszerzeń Sense i korzysta z magistrali SPI przez D8 (SCK), D9 (MISO) i D10 (MOSI), a GPIO21 pełni funkcję wyboru układu. GPIO21 jest również połączone z diodą użytkownika, dlatego nie należy sterować diodą niezależnie podczas pracy karty SD.
+
+### Jakie wymiary ma XIAO ESP32S3 Sense?
+
+Główna płytka ma wymiary **21 × 17,8 mm**. Z zamontowaną płytką rozszerzeń cały zestaw ma około **21 × 17,8 × 15 mm**. Pozostaw dodatkowe miejsce na kamerę i jej złącze.
 
 ### Czy XIAO ESP32S3 Sense obsługuje MicroPython?
 
