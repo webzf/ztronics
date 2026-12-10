@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1872" height="1404" viewBox="0 0 1872 1404" role="img" aria-labelledby="title desc">
+<title id="title">Illustrative reTerminal E1003 Home Assistant dashboard layout</title>
+<desc id="desc">Monochrome ePaper dashboard mock-up with temperature, humidity, occupancy and a large toggle light button.</desc>
+<rect width="1872" height="1404" fill="#ffffff"/>
+<g fill="#111111" font-family="Inter, Arial, sans-serif">
+  <text x="936" y="115" font-size="64" font-weight="700" text-anchor="middle">LIVING ROOM</text>
+  <line x1="80" y1="155" x2="1792" y2="155" stroke="#111111" stroke-width="3"/>
+  <text x="160" y="300" font-size="42">TEMPERATURE</text>
+  <text x="160" y="430" font-size="76" font-weight="700">21.5 °C</text>
+  <text x="1050" y="300" font-size="42">HUMIDITY</text>
+  <text x="1050" y="430" font-size="76" font-weight="700">48 %</text>
+  <line x1="80" y1="650" x2="1792" y2="650" stroke="#111111" stroke-width="3"/>
+  <text x="160" y="790" font-size="42">OCCUPANCY</text>
+  <text x="160" y="900" font-size="76" font-weight="700">DETECTED</text>
+</g>
+<rect x="80" y="1080" width="1712" height="220" fill="#111111"/>
+<text x="936" y="1210" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="44" font-weight="700" text-anchor="middle">LIGHT: ON</text>
+<text x="936" y="1370" fill="#777777" font-family="Inter, Arial, sans-serif" font-size="20" text-anchor="middle">ILLUSTRATIVE LAYOUT MOCK-UP — NOT A DEVICE SCREENSHOT</text>
+</svg>
