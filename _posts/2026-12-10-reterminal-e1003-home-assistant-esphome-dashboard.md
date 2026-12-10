@@ -71,7 +71,7 @@ In this guide, we build a living-room interface showing temperature, humidity an
 - Shows living-room temperature and relative humidity from Home Assistant.
 - Displays motion state as `DETECTED` or `CLEAR`.
 - Provides a large touchscreen region to toggle `light.living_room`.
-- Reflects the reported light state with `LIGHT: ON` or `LIGHT: OFF`.
+- Reflects the reported light state with `LIGHT: ON`, `LIGHT: OFF` or `LIGHT: ?` when unavailable.
 - Debounces redraw requests to avoid unnecessary ePaper updates.
 
 An ePaper display is best for information that changes occasionally. It is not intended to behave like a continuously animated LCD dashboard.
@@ -140,7 +140,7 @@ display:
       mirror_y: false
 ```
 
-Because `update_interval: never` disables periodic redraws, the configuration must explicitly refresh the panel during startup. The `on_boot` sequence runs at priority `-100`, waits two seconds after the board peripherals have initialized, then calls `it8951.update` with `mode: GC16`:
+Because `update_interval: never` disables periodic redraws, the configuration must explicitly refresh the panel during startup. The `on_boot` sequence runs at priority `-100`, waits two seconds for the display controller and touch bus to settle, then calls `it8951.update` with `mode: GC16`:
 
 ```yaml
 esphome:
