@@ -179,7 +179,7 @@ display:
       } else if (id(living_room_light_state).state == "off") {
         label = "LIGHT: OFF";
       } else {
-        label = "LIGHT: UNAVAILABLE";
+        label = "LIGHT: ?";
       }
     }
     it.print(936, 1190, id(font_button), Color::WHITE,
