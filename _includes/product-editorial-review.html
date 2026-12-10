@@ -1,0 +1,41 @@
+{% assign editorial_review = page.editorial_review %}
+{% if page.editorial_review %}
+    {% assign editorial_review = page.editorial_review %}
+    <section class="product-editorial-review notice notice--info" aria-labelledby="embedded-nerd-verdict-title">
+      <h2 id="embedded-nerd-verdict-title">{% if site.active_lang == 'de' %}Redaktionelle Bewertung von Embedded Nerd{% elsif site.active_lang == 'fr' %}Avis éditorial d’Embedded Nerd{% elsif site.active_lang == 'es' %}Análisis editorial de Embedded Nerd{% elsif site.active_lang == 'it' %}Recensione editoriale di Embedded Nerd{% elsif site.active_lang == 'nl' %}Redactionele beoordeling door Embedded Nerd{% elsif site.active_lang == 'pl' %}Recenzja redakcyjna Embedded Nerd{% elsif site.active_lang == 'pt' %}Análise editorial do Embedded Nerd{% else %}Embedded Nerd Editorial Review{% endif %}</h2>
+      {% if editorial_review.rating %}
+      <p class="product-editorial-score">
+        <strong>{{ editorial_review.rating }}/{{ editorial_review.best_rating | default: 10 }}</strong>
+        <span> — {% if site.active_lang == 'de' %}Bewertung auf Grundlage von technischen Daten und Dokumentation{% elsif site.active_lang == 'fr' %}Évaluation fondée sur les caractéristiques et la documentation{% elsif site.active_lang == 'es' %}Evaluación basada en las especificaciones y la documentación{% elsif site.active_lang == 'it' %}Valutazione basata sulle specifiche e sulla documentazione{% elsif site.active_lang == 'nl' %}Beoordeling op basis van specificaties en documentatie{% elsif site.active_lang == 'pl' %}Ocena na podstawie specyfikacji i dokumentacji{% elsif site.active_lang == 'pt' %}Avaliação baseada nas especificações e na documentação{% else %}Assessment based on specifications and documentation{% endif %}</span>
+      </p>
+      {% endif %}
+      {% if editorial_review.summary %}
+        <p>{{ editorial_review.summary | escape }}</p>
+      {% endif %}
+      <div class="product-review-columns">
+        {% if editorial_review.pros %}
+          <div>
+            <h3>{{ editorial_review_pros_label }}</h3>
+            <ul>
+              {% for item in editorial_review.pros %}
+                <li>{{ item | escape }}</li>
+              {% endfor %}
+            </ul>
+          </div>
+        {% endif %}
+        {% if editorial_review.cons %}
+          <div>
+            <h3>{{ editorial_review_cons_label }}</h3>
+            <ul>
+              {% for item in editorial_review.cons %}
+                <li>{{ item | escape }}</li>
+              {% endfor %}
+            </ul>
+          </div>
+        {% endif %}
+      </div>
+      {% if editorial_review.methodology %}
+        <p class="product-review-methodology"><strong>{% if site.active_lang == 'de' %}Methodik:{% elsif site.active_lang == 'fr' %}Méthodologie :{% elsif site.active_lang == 'es' %}Metodología:{% elsif site.active_lang == 'it' %}Metodo:{% elsif site.active_lang == 'nl' %}Methode:{% elsif site.active_lang == 'pl' %}Metodologia:{% elsif site.active_lang == 'pt' %}Metodologia:{% else %}Methodology:{% endif %}</strong> {{ editorial_review.methodology | escape }}</p>
+      {% endif %}
+    </section>
+{% endif %}

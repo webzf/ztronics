@@ -24,7 +24,10 @@ Embedded Nerd Product Box v6 Final
       product=product
       commerce=commerce %}
 
-  {% if product.product_id == "seeed-reterminal-e1001" or product.product_id == "seeed-reterminal-e1002" %}
+  {% if product.product_id == "seeed-xiao-esp32s3-sense" and product.lang == nil %}
+    {% include buy-buttons.html product=product.product_id %}
+    {% include affiliate-disclosure.html commerce=commerce %}
+  {% elsif product.product_id == "seeed-reterminal-e1001" or product.product_id == "seeed-reterminal-e1002" %}
     {% include product-specifications.html product=product %}
     {% include affiliate-disclosure.html commerce=commerce %}
   {% elsif product.product_id == "guition-jc4827w543" %}
@@ -50,13 +53,11 @@ Embedded Nerd Product Box v6 Final
     {% include affiliate-disclosure.html commerce=commerce %}
   {% endif %}
 
-  {% include product-links.html
-      product=product %}
-
-  {% include product-tags.html product=product %}
-
-  {% include product-related.html
-      product=product %}
+  {% unless product.product_id == "seeed-xiao-esp32s3-sense" and product.lang == nil %}
+    {% include product-links.html product=product %}
+    {% include product-tags.html product=product %}
+    {% include product-related.html product=product %}
+  {% endunless %}
 
 </div>
 

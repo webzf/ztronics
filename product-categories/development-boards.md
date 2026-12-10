@@ -66,6 +66,8 @@ Common ESP32 boards include:
 * ESP32-C3
 * ESP32-C6
 
+For compact camera projects, compare the [XIAO ESP32S3 Sense pinout and shared GPIO assignments](/products/seeed-xiao-esp32s3-sense/#xiao-esp32s3-sense-pinout-d0d12-to-gpio) before wiring the camera, microphone or microSD expansion.
+
 ---
 
 ## Raspberry Pi Development Boards

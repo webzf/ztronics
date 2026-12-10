@@ -111,18 +111,6 @@ dutch_url: /nl/products/seeed-xiao-esp32s3-sense/
 polish_url: /pl/products/seeed-xiao-esp32s3-sense/
 portuguese_url: /pt/products/seeed-xiao-esp32s3-sense/
 ---
-The Seeed Studio XIAO ESP32S3 Sense is a thumb-sized ESP32-S3 board with a detachable expansion board carrying a camera, a digital microphone and a microSD slot. It is also searched for as **XIAO ESP32-S3 Sense** or **Seeed XIAO ESP32S3 Sense**. Check that the listing is the **Sense** version before ordering, because the plain XIAO ESP32S3 looks almost identical but has no camera, microphone or SD slot.
-
-If you only need the standard board without the camera, microphone or microSD expansion, see our [XIAO ESP32S3 specifications and pinout guide](/products/seeed-xiao-esp32s3/).
-
-The detail to understand before wiring anything is the **shared pins**: the microphone, SD card and user LED reuse GPIOs that are also available on the header. The pin tables below show exactly which ones.
-
-<div class="en-product-cta__buttons">
-  <a class="en-buy-button" href="https://s.click.aliexpress.com/e/_c3UYr2l3" target="_blank" rel="nofollow sponsored noopener"><span class="en-buy-icon"><i class="fas fa-cart-shopping"></i></span><span class="en-buy-text"><strong>Check price — XIAO ESP32S3 Sense — $20.48</strong><small>AliExpress · verify camera version and headers</small></span><span class="en-buy-arrow"><i class="fas fa-chevron-right"></i></span></a>
-  <a class="en-buy-button" href="https://www.amazon.com/Seeed-Studio-XIAO-ESP32-Sense/dp/B0C69FFVHH?tag=embeddednerd2-20" target="_blank" rel="nofollow sponsored noopener"><span class="en-buy-icon"><i class="fab fa-amazon"></i></span><span class="en-buy-text"><strong>Check price — Amazon — $27.99</strong><small>Verify the Sense version and included accessories</small></span><span class="en-buy-arrow"><i class="fas fa-chevron-right"></i></span></a>
-  <a class="en-buy-button" href="https://www.seeedstudio.com/Seeed-Studio-XIAO-ESP32S3-Sense-Pre-Soldered-p-6335.html?sensecap_affiliate=3jSyuVk&referring_service=link" target="_blank" rel="nofollow sponsored noopener"><span class="en-buy-icon"><i class="fas fa-store"></i></span><span class="en-buy-text"><strong>Buy — Seeed Studio (Pre-Soldered) — $19.90</strong><small>Official store · pre-soldered version</small></span><span class="en-buy-arrow"><i class="fas fa-chevron-right"></i></span></a>
-</div>
-
 ## XIAO ESP32S3 Sense pinout at a glance
 
 The XIAO ESP32S3 and XIAO ESP32S3 Sense share the same main-board header layout. On the Sense expansion board, D11 and D12 are reserved for the digital microphone by default; D8–D10 are shared with the microSD SPI bus.
@@ -135,7 +123,39 @@ The XIAO ESP32S3 and XIAO ESP32S3 Sense share the same main-board header layout.
 - **User LED / SD chip select:** GPIO21
 - All GPIOs use 3.3 V logic and are **not 5 V tolerant**.
 
-Seeed reserves D11 and D12 for the microphone by default. Reusing them for other purposes requires modifying the J1/J2 connection on the expansion board.
+<figure class="xiao-pinout-figure">
+  <img src="/assets/images/products/xiao-esp32s3-sense-pinout.svg" alt="XIAO ESP32S3 Sense pinout diagram" width="1200" height="900" loading="eager" style="width:100%;height:auto;">
+  <figcaption>Original Embedded Nerd pinout reference. The diagram is schematic and not to scale; verify board revision and peripheral configuration before wiring.</figcaption>
+</figure>
+
+## XIAO ESP32S3 and Sense pinout: D0–D12 to GPIO {#xiao-esp32s3-sense-pinout-d0d12-to-gpio}
+
+| XIAO pin | GPIO | Functions | Note |
+|---|---:|---|---|
+| D0 | GPIO1 | ADC, touch | General I/O |
+| D1 | GPIO2 | ADC, touch | General I/O |
+| D2 | GPIO3 | ADC, touch | Strapping pin (JTAG source) |
+| D3 | GPIO4 | ADC, touch | General I/O |
+| D4 / SDA | GPIO5 | I²C data, ADC, touch | Default I²C. See the [I2C Address Lookup](/tools/i2c-address-lookup/) and [I2C Scanner Tutorial](/i2c-scanner-tutorial/). |
+| D5 / SCL | GPIO6 | I²C clock, ADC, touch | Default I²C |
+| D6 / TX | GPIO43 | UART TX | Serial output |
+| D7 / RX | GPIO44 | UART RX | Serial input |
+| D8 / SCK | GPIO7 | SPI clock, ADC, touch | Shared with the SD card clock |
+| D9 / MISO | GPIO8 | SPI MISO, ADC, touch | Shared with the SD card data in |
+| D10 / MOSI | GPIO9 | SPI MOSI, ADC, touch | Shared with the SD card data out |
+| D11 | GPIO42 | Touch | Shared with the microphone clock |
+| D12 | GPIO41 | Touch | Shared with the microphone data |
+
+Seeed notes that, although D11 and D12 (GPIO42 and GPIO41) are labelled as analog pins, the ESP32-S3 does not support ADC on them. Use D0–D5 and D8–D10 for analog reads.
+
+Power pins: **5V** is the USB 5 V rail, **3V3** is the regulated 3.3 V output and **GND** is ground. All GPIOs are 3.3 V logic and must not receive 5 V. When the board runs from a battery, the 5V pin has no voltage.
+The Seeed Studio XIAO ESP32S3 Sense is a thumb-sized ESP32-S3 board with a detachable expansion board carrying a camera, a digital microphone and a microSD slot. It is also searched for as **XIAO ESP32-S3 Sense** or **Seeed XIAO ESP32S3 Sense**. Check that the listing is the **Sense** version before ordering, because the plain XIAO ESP32S3 looks almost identical but has no camera, microphone or SD slot.
+
+If you only need the standard board without the camera, microphone or microSD expansion, see our [XIAO ESP32S3 specifications and pinout guide](/products/seeed-xiao-esp32s3/).
+
+The detail to understand before wiring anything is the **shared pins**: the microphone, SD card and user LED reuse GPIOs that are also available on the header. The pin tables below show exactly which ones.
+
+
 
 ## Product photos
 
@@ -170,28 +190,6 @@ Choose this board if you want a camera, microphone or SD logging on a board the 
 | Best fit | Smallest, lowest-power builds | Vision, audio and logging | More pins and Flash |
 
 Prices change by seller, destination, shipping and selected variant. Check the live listing, the included accessories and the camera model before checkout.
-
-## XIAO ESP32S3 and Sense pinout: D0–D12 to GPIO {#xiao-esp32s3-sense-pinout-d0d12-to-gpio}
-
-| XIAO pin | GPIO | Functions | Note |
-|---|---:|---|---|
-| D0 | GPIO1 | ADC, touch | General I/O |
-| D1 | GPIO2 | ADC, touch | General I/O |
-| D2 | GPIO3 | ADC, touch | Strapping pin (JTAG source) |
-| D3 | GPIO4 | ADC, touch | General I/O |
-| D4 / SDA | GPIO5 | I²C data, ADC, touch | Default I²C. See the [I2C Address Lookup](/tools/i2c-address-lookup/) and [I2C Scanner Tutorial](/i2c-scanner-tutorial/). |
-| D5 / SCL | GPIO6 | I²C clock, ADC, touch | Default I²C |
-| D6 / TX | GPIO43 | UART TX | Serial output |
-| D7 / RX | GPIO44 | UART RX | Serial input |
-| D8 / SCK | GPIO7 | SPI clock, ADC, touch | Shared with the SD card clock |
-| D9 / MISO | GPIO8 | SPI MISO, ADC, touch | Shared with the SD card data in |
-| D10 / MOSI | GPIO9 | SPI MOSI, ADC, touch | Shared with the SD card data out |
-| D11 | GPIO42 | Touch | Shared with the microphone clock |
-| D12 | GPIO41 | Touch | Shared with the microphone data |
-
-Seeed notes that, although D11 and D12 (GPIO42 and GPIO41) are labelled as analog pins, the ESP32-S3 does not support ADC on them. Use D0–D5 and D8–D10 for analog reads.
-
-Power pins: **5V** is the USB 5 V rail, **3V3** is the regulated 3.3 V output and **GND** is ground. All GPIOs are 3.3 V logic and must not receive 5 V. When the board runs from a battery, the 5V pin has no voltage.
 
 ## GPIO availability: pins used by the camera, microphone and SD card
 
@@ -233,6 +231,10 @@ Seeed states that, since June 2025, the factory firmware enables a default Wi-Fi
 | Operating temperature | −20 °C to 65 °C |
 
 Specifications follow the Seeed Studio Wiki (checked 7 November 2026). Seeed states that the camera is moving from the OV3660 to the OV5640 with auto-focus, and that boards may ship with either during the transition.
+
+## XIAO ESP32S3 Sense dimensions and physical size
+
+The main XIAO ESP32S3 board measures **21 × 17.8 mm**. With the Sense expansion board and camera assembly attached, the complete stack is approximately **21 × 17.8 × 15 mm**. Allow extra clearance for the camera module, connector and cable routing when designing an enclosure; the 21 × 17.8 mm figure describes the board footprint, not the full assembled height.
 
 ## Power consumption and battery use
 
@@ -317,6 +319,14 @@ Yes. It has Li-ion battery charge management and battery pads. When running from
 ### Does it come with pin headers?
 
 Seeed ships the board without pin headers by default. Check whether the listing says pre-soldered, or solder your own headers.
+
+### What microSD card does the XIAO ESP32S3 Sense support?
+
+Seeed documents support for microSD cards up to **32 GB formatted as FAT**. The card is fitted to the Sense expansion board and uses the SPI bus on D8 (SCK), D9 (MISO) and D10 (MOSI), with GPIO21 as chip select. GPIO21 is also connected to the user LED, so avoid using the LED independently while the SD card is active. The SPI pins are shared with the header and cannot be treated as an independent second SPI bus without careful chip-select and bus management.
+
+### What are the dimensions of the XIAO ESP32S3 Sense?
+
+The main board measures **21 × 17.8 mm**. With the expansion board attached, the assembled unit is approximately **21 × 17.8 × 15 mm**. Leave additional enclosure clearance for the camera and its connector.
 
 ### Does the XIAO ESP32S3 Sense work with MicroPython?
 

@@ -17,6 +17,7 @@ These are the boards, displays and sensors used throughout Embedded Nerd tutoria
 
 * ESP32 DevKit
 * ESP32-S3
+* [XIAO ESP32S3 Sense pinout](/products/seeed-xiao-esp32s3-sense/#xiao-esp32s3-sense-pinout-d0d12-to-gpio) — camera, microphone and microSD GPIO mapping
 
 ## Sensors
 
