@@ -60,7 +60,7 @@ The **Seeed Studio reTerminal E1003** combines a 10.3-inch monochrome ePaper pan
 In this guide, we build a living-room interface showing temperature, humidity and occupancy, plus a touchscreen button that toggles a Home Assistant light. ESPHome renders the interface locally using the IT8951 display component and reads touch input from the GT911 controller.
 
 <figure>
-  <img src="/assets/images/reterminal-e1003-ha-dashboard-layout.webp" alt="Illustrative 4:3 layout mock-up of a reTerminal E1003 Home Assistant dashboard showing temperature, humidity, occupancy and a light control button" width="1872" height="1404" fetchpriority="high" decoding="async" style="width: 100%; max-width: 900px; height: auto;">
+  <img src="/assets/images/reterminal-e1003-ha-dashboard-layout.webp" alt="Illustrative 4:3 layout mock-up of a reTerminal E1003 Home Assistant dashboard showing temperature, humidity, occupancy and a light control button" width="900" height="675" fetchpriority="high" decoding="async" style="width: 100%; max-width: 900px; height: auto;">
   <figcaption>Illustrative dashboard layout based on the ESPHome drawing lambda in the example YAML. This is a WebP mock-up, not a photograph or a screenshot from a physical E1003.</figcaption>
 </figure>
 
