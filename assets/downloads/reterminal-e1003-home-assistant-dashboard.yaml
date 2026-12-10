@@ -58,7 +58,7 @@ sensor:
   - delta: 0.5
   on_value:
     then:
-    - script.execute: refresh_light_display
+    - script.execute: refresh_display
 - platform: homeassistant
   id: living_room_humidity
   entity_id: sensor.living_room_humidity
@@ -206,4 +206,4 @@ text_sensor:
   internal: true
   on_value:
     then:
-    - script.execute: refresh_display
+    - script.execute: refresh_light_display
