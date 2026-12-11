@@ -9,10 +9,10 @@ product_id: waveshare-esp32-s3-touch-lcd-1-85b
 category: Displays
 manufacturer: "Waveshare"
 alt: "Waveshare ESP32-S3-Touch-LCD-1.85B 1.85 inch ESP32-S3 touchscreen board"
-image: "https://www.waveshare.com/img/devkit/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-details-1.jpg"
+image: "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-1.85B/main/docs/images/esp32-s3-touch-lcd-1.85b.jpg"
 header:
-  teaser: "https://www.waveshare.com/img/devkit/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-details-1.jpg"
-  og_image: "https://www.waveshare.com/img/devkit/ESP32-S3-Touch-LCD-1.85B/ESP32-S3-Touch-LCD-1.85B-details-1.jpg"
+  teaser: "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-1.85B/main/docs/images/esp32-s3-touch-lcd-1.85b.jpg"
+  og_image: "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-LCD-1.85B/main/docs/images/esp32-s3-touch-lcd-1.85b.jpg"
   og_image_alt: "Waveshare ESP32-S3-Touch-LCD-1.85B 1.85 inch ESP32-S3 touchscreen board"
 excerpt: "Waveshare ESP32-S3-Touch-LCD-1.85B with a 1.85-inch 360×360 capacitive touchscreen, 8MB PSRAM, IMU, RTC, audio, battery support, microSD, and native USB."
 description: "The Waveshare ESP32-S3-Touch-LCD-1.85B is a compact ESP32-S3 touchscreen development board combining a 1.85-inch 360×360 QSPI display with capacitive I2C touch, 8MB PSRAM, 16MB Flash, native USB, IMU, RTC, audio, microSD, and 3.7V lithium battery charging/discharging support."

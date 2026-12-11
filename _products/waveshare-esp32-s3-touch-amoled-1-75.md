@@ -25,10 +25,10 @@ product_id: waveshare-esp32-s3-touch-amoled-1-75
 category: Displays
 manufacturer: "Waveshare"
 
-image: "https://www.waveshare.com/img/devkit/ESP32-S3-Touch-AMOLED-1.75/ESP32-S3-Touch-AMOLED-1.75-details-1.jpg"
+image: "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-1.75/main/assets/ESP32-S3-Touch-AMOLED-1.75-details-1.jpg"
 header:
-  teaser: "https://www.waveshare.com/img/devkit/ESP32-S3-Touch-AMOLED-1.75/ESP32-S3-Touch-AMOLED-1.75-details-1.jpg"
-  og_image: "https://www.waveshare.com/img/devkit/ESP32-S3-Touch-AMOLED-1.75/ESP32-S3-Touch-AMOLED-1.75-details-1.jpg"
+  teaser: "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-1.75/main/assets/ESP32-S3-Touch-AMOLED-1.75-details-1.jpg"
+  og_image: "https://raw.githubusercontent.com/waveshareteam/ESP32-S3-Touch-AMOLED-1.75/main/assets/ESP32-S3-Touch-AMOLED-1.75-details-1.jpg"
   og_image_alt: "Waveshare ESP32-S3-Touch-AMOLED-1.75 1.75 inch round AMOLED touchscreen board"
 alt: "Waveshare ESP32-S3-Touch-AMOLED-1.75 1.75 inch round AMOLED touchscreen board"
 
