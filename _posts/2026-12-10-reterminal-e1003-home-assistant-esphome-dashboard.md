@@ -14,6 +14,8 @@ last_modified_at: 2026-12-10
 header:
   overlay_image: /assets/images/header3.webp
   overlay_filter: 0.5
+og_image: /assets/images/reterminal-e1003-home-assistant-social-1200x630.png
+og_image_alt: "Illustrative Seeed reTerminal E1003 Home Assistant touchscreen dashboard showing room temperature, humidity, occupancy and a light control"
 categories: [Home Assistant, ESP32, ESPHome, ePaper, Projects]
 tags: [Seeed Studio, reTerminal E1003, ESP32-S3, IT8951, GT911, Home Assistant dashboard, ESPHome]
 sidebar:
