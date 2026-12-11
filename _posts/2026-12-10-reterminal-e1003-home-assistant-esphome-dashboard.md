@@ -252,7 +252,7 @@ Do not apply Seeed's headline battery-life estimate to this setup. Manufacturer 
 
 **The display stays blank or does not update**
 
-- Check that the installed ESPHome version meets Seeed's 2026.7.0 minimum for the E1003 display driver.
+- Check that the complete YAML is running on ESPHome 2026.9.0 or later for encrypted OTA; the E1003 display driver itself has a lower 2026.7.0 minimum.
 - Recheck the SPI pins and `model: seeed-reterminal-e1003` setting.
 - Check the ESPHome logs for display initialization errors.
 - Remember that `update_interval: never` disables periodic redraws; an update must be triggered at startup or by the refresh script.
