@@ -12,7 +12,7 @@ date: 2026-12-10
 read_time: false
 last_modified_at: 2026-12-10
 header:
-  overlay_image: /assets/images/reterminal-e1003-home-assistant-social-1200x630.png
+  overlay_image: /assets/images/header3.webp
   overlay_filter: 0.5
 og_image: /assets/images/reterminal-e1003-home-assistant-social-1200x630.png
 og_image_alt: "Illustrative Seeed reTerminal E1003 Home Assistant touchscreen dashboard showing room temperature, humidity, occupancy and a light control"
@@ -60,6 +60,11 @@ seo_description: "Build a Home Assistant ePaper wall display with the Seeed reTe
 The **Seeed Studio reTerminal E1003** combines a 10.3-inch monochrome ePaper panel with 16-level grayscale, partial refresh and a capacitive touchscreen. That makes it an interesting platform for a Home Assistant room dashboard: sensor values can remain visible with low visual clutter, while a touch target provides a simple control.
 
 In this guide, we build a living-room interface showing temperature, humidity and occupancy, plus a touchscreen button that toggles a Home Assistant light. ESPHome renders the interface locally using the IT8951 display component and reads touch input from the GT911 controller.
+
+<figure>
+  <img src="/assets/images/reterminal-e1003-home-assistant-social-1200x630.png" alt="Illustrative Seeed reTerminal E1003 Home Assistant touchscreen dashboard showing room temperature, humidity, occupancy and a light control" width="1200" height="630" fetchpriority="high" decoding="async" style="width: 100%; max-width: 900px; height: auto;">
+  <figcaption>Illustrative overview of the Home Assistant touchscreen dashboard built in this guide.</figcaption>
+</figure>
 
 <figure>
   <img src="/assets/images/reterminal-e1003-ha-dashboard-layout.svg" alt="Illustrative 4:3 layout mock-up of a reTerminal E1003 Home Assistant dashboard showing temperature, humidity, occupancy and a light control button" width="1872" height="1404" fetchpriority="high" decoding="async" style="width: 100%; max-width: 900px; height: auto;">
