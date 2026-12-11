@@ -12,7 +12,7 @@ date: 2026-12-10
 read_time: false
 last_modified_at: 2026-12-10
 header:
-  overlay_image: /assets/images/header3.webp
+  overlay_image: /assets/images/reterminal-e1003-home-assistant-social-1200x630.png
   overlay_filter: 0.5
 og_image: /assets/images/reterminal-e1003-home-assistant-social-1200x630.png
 og_image_alt: "Illustrative Seeed reTerminal E1003 Home Assistant touchscreen dashboard showing room temperature, humidity, occupancy and a light control"
