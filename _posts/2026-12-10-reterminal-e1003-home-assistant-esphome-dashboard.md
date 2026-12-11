@@ -71,14 +71,14 @@ In this guide, we build a living-room interface showing temperature, humidity an
 - Shows living-room temperature and relative humidity from Home Assistant.
 - Displays motion state as `DETECTED` or `CLEAR`.
 - Provides a large touchscreen region to toggle `light.living_room`.
-- Reflects the reported light state with `LIGHT: ON`, `LIGHT: OFF` or `LIGHT: ?` when unavailable.
+- Shows `LIGHT: WAITING` until Home Assistant sends the first light state, then reflects `LIGHT: ON`, `LIGHT: OFF` or `LIGHT: ?` when the state is unknown or unavailable.
 - Debounces redraw requests to avoid unnecessary ePaper updates.
 
 An ePaper display is best for information that changes occasionally. It is not intended to behave like a continuously animated LCD dashboard.
 
 ## Hardware and software requirements
 
-You need a Seeed reTerminal E1003, Home Assistant with the ESPHome integration, a 2.4 GHz Wi-Fi network and existing Home Assistant entities for temperature, humidity, motion and the light. Use ESPHome **2026.7.0 or later**, as required by Seeed's current E1003 display cookbook. The configuration was compiled with ESPHome 2026.11.2.
+You need a Seeed reTerminal E1003, Home Assistant with the ESPHome integration, a 2.4 GHz Wi-Fi network and existing Home Assistant entities for temperature, humidity, motion and the light. The E1003 IT8951 display driver itself is supported from ESPHome 2026.7.0, but this complete YAML requires **ESPHome 2026.9.0 or later** because it uses encrypted OTA (`ota: ... encryption:`), introduced in ESPHome 2026.9.0. The configuration was compiled with ESPHome 2026.11.2. If you must stay on ESPHome 2026.7.x or 2026.8.x, use the password-based OTA fallback described in the migration notes below.
 
 The E1003 is based on the ESP32-S3, with 8 MB PSRAM and 32 MB flash. The example keeps the onboard SHT4x sensor enabled as additional ESPHome entities, updated every 60 seconds, but the dashboard itself displays the separate temperature and humidity entities imported from Home Assistant. Its monochrome ePaper panel can render 16 grayscale levels; it is not a full-colour display. The capacitive touchscreen uses a GT911 controller. The display's logical dimensions in this configuration are 1872 × 1404 in landscape orientation.
 
@@ -101,7 +101,7 @@ The example configuration uses the following entity IDs. Replace them with the I
 | Motion / occupancy | `binary_sensor.living_room_motion` |
 | Light to control | `light.living_room` |
 
-Temperature redraws are filtered to changes of at least 0.5 °C; humidity redraws require a change of at least 2 percentage points. Occupancy uses a two-minute delayed-off filter to prevent a brief gap in motion detection from immediately showing `CLEAR`.
+The imported temperature and humidity sensor values themselves are filtered: the displayed temperature only changes after a delta of at least 0.5 °C, and humidity after a delta of at least 2 percentage points. This reduces redraws, but it also means the displayed readings can lag the latest Home Assistant values by up to those thresholds. Occupancy uses a two-minute delayed-off filter to prevent a brief gap in motion detection from immediately showing `CLEAR`.
 
 If you do not have a motion sensor, replace the occupancy entity with another binary sensor or remove the occupancy block from the YAML and display lambda.
 
@@ -224,12 +224,19 @@ The download is a focused dashboard configuration: ESP32-S3 and PSRAM setup, SPI
 
 The successful build generated `firmware.ota.bin`. A successful compile checks the configuration and builds the firmware; it does not prove runtime behavior on a specific device.
 
-## Understand the compile warnings
+## Known limitations and migration notes
 
-The compile completed successfully but reported hardware warnings:
+The compile completed successfully. The remaining points are hardware-specific limitations and OTA migration guidance, not compile failures:
 
 - **GPIO19 and GPIO20:** required here for the GT911 I²C connection, but these pins are also associated with the ESP32-S3 USB-Serial-JTAG interface. This overlap can interfere with USB serial/JTAG logging or debugging while the touchscreen bus is active. After the device joins Wi-Fi, prefer ESPHome's wireless logs for routine debugging; keep in mind that initial USB flashing and recovery may still depend on the board's USB behavior.
-- **OTA encryption:** the example requires encrypted OTA and reuses the Native API encryption key, so no separate OTA password is needed. ESPHome does not allow `password:` and `encryption:` together. If you are migrating a device already running password-protected OTA firmware, follow ESPHome’s [staged migration instructions](https://esphome.io/components/ota/esphome/) before removing the password; do not simply replace it and attempt an OTA upload in one step.
+
+### OTA encryption and older ESPHome versions
+
+This YAML uses the `encryption:` option under the ESPHome OTA platform, which was introduced in ESPHome 2026.9.0. Use **ESPHome 2026.9.0 or later** for the complete configuration. The E1003 display driver has a lower 2026.7.0 minimum; that earlier driver requirement does not cover the encrypted OTA option used here.
+
+If you intentionally need to run ESPHome 2026.7.x or 2026.8.x, replace the OTA `encryption:` line with `password: !secret reterminal_e1003_ota_password` and add a strong, unique `reterminal_e1003_ota_password` entry to `secrets.yaml`. Password-based OTA authenticates the uploader but does **not** encrypt the firmware image in transit. Prefer upgrading to 2026.9.0 or later and using the encrypted configuration in this guide.
+
+For an existing device already running password-protected OTA firmware, do not simply replace the password with `encryption:` and attempt an OTA upload in one step. Follow ESPHome's [staged migration instructions](https://esphome.io/components/ota/esphome/) so the device first runs firmware that offers encryption before encryption is made mandatory.
 
 The build report showed approximately 33.3% of the reported RAM region and 58.6% of the application flash partition used. These are compile-time size figures, not measurements of runtime memory headroom or power consumption.
 
@@ -272,6 +279,7 @@ Do not apply Seeed's headline battery-life estimate to this setup. Manufacturer 
 - [Seeed reTerminal E Series comparison](/seeed-reterminal-e-series-comparison/)
 - [Seeed Studio E Series ESPHome display cookbook](https://wiki.seeedstudio.com/reterminal_e10xx_with_esphome/)
 - [Seeed Studio advanced ESPHome cookbook: touch and peripherals](https://wiki.seeedstudio.com/reterminal_e10xx_with_esphome_advanced/)
+- [ESP32 touchscreen displays guide](/esp32-touchscreen-displays-guide/)
 - [ESPHome IT8951 display component](https://next.esphome.io/components/display/it8951/)
 - [ESPHome GT911 touchscreen component](https://esphome.io/components/touchscreen/gt911/)
 - [ESPHome Home Assistant sensor integration](https://esphome.io/components/sensor/homeassistant/)
