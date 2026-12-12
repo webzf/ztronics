@@ -18,6 +18,13 @@
   {% endcomment %}
 
   {% assign has_valid_offer = false %}
+  {% if page.schema_offers and page.schema_offers.size > 0 %}
+    {% for schema_offer in page.schema_offers %}
+      {% if schema_offer.price and schema_offer.currency and schema_offer.url %}
+        {% assign has_valid_offer = true %}
+      {% endif %}
+    {% endfor %}
+  {% endif %}
   {% if page.schema_offer
         and page.schema_offer.price
         and page.schema_offer.currency
@@ -69,7 +76,32 @@
   {% if product.product_id %}
   ,"sku": {{ product.product_id | jsonify }}
   {% endif %}
-  {% if page.schema_offer
+  {% if page.schema_offers and page.schema_offers.size > 0 %}
+  ,"offers": [
+    {% assign emitted_schema_offer_count = 0 %}
+    {% for schema_offer in page.schema_offers %}
+      {% if schema_offer.price and schema_offer.currency and schema_offer.url %}
+        {% assign emitted_schema_offer_count = emitted_schema_offer_count | plus: 1 %}
+    {
+      "@type": "Offer",
+      "url": {{ schema_offer.url | jsonify }},
+      "price": {{ schema_offer.price | jsonify }},
+      "priceCurrency": {{ schema_offer.currency | jsonify }},
+      "name": {{ schema_offer.name | default: product.title | jsonify }},
+      "shippingDetails": {
+        "@type": "OfferShippingDetails",
+        "shippingRate": {
+          "@type": "MonetaryAmount",
+          "value": "0",
+          "currency": {{ schema_offer.currency | jsonify }}
+        },
+        "shippingLabel": "Free worldwide shipping"
+      }
+    }{% unless emitted_schema_offer_count == page.schema_offers.size %},{% endunless %}
+      {% endif %}
+    {% endfor %}
+  ]
+  {% elsif page.schema_offer
         and page.schema_offer.price
         and page.schema_offer.currency
         and page.schema_offer.url %}
