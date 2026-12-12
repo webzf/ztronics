@@ -86,9 +86,13 @@ Not sure which board suits your project? Compare the available options in our [E
 
 ## AMOLED ESP32 Touchscreen Boards
 
-For a compact square AMOLED screen, compare the [ESP32-S3-Touch-AMOLED-2.16](/products/waveshare-esp32-s3-touch-amoled-2-16/) from Waveshare with other boards using a similar panel. It uses a 2.16-inch 480×480 AMOLED display, an ESP32-S3R8, 16MB Flash and 8MB PSRAM.
+For a compact square AMOLED screen, compare these Waveshare options. Each link opens the relevant Embedded Nerd product page, where you can check the specifications and purchase options.
 
-The [ESP-Mosaico](/products/esp-mosaico/) is another 2.16-inch 480×480 AMOLED kit, based on the ESP32-S31 platform. Do not confuse the S3 board with the [ESP32-C6-Touch-AMOLED-2.16](https://www.waveshare.com/esp32-c6-touch-amoled-2.16.htm), which uses an ESP32-C6 and offers Wi-Fi 6 and Bluetooth LE 5. Check each board's documentation for its exact hardware and software support.
+- **[Waveshare ESP32-S3-Touch-AMOLED-2.16](/products/waveshare-esp32-s3-touch-amoled-2-16/)** — 2.16-inch 480×480 AMOLED, ESP32-S3R8, 16MB Flash and 8MB PSRAM. <a class="en-buy-button" href="https://s.click.aliexpress.com/e/_c4djpv4N" target="_blank" rel="nofollow sponsored noopener"><span class="en-buy-icon"><i class="fas fa-cart-shopping" aria-hidden="true"></i></span><span class="en-buy-text"><strong>View AliExpress Offer</strong><small>Check the exact version and package</small></span><span class="en-buy-arrow"><i class="fas fa-chevron-right" aria-hidden="true"></i></span></a>
+- **[Waveshare ESP32-C6-Touch-AMOLED-2.16](/products/waveshare-esp32-c6-touch-amoled-2-16/)** — ESP32-C6 platform with Wi-Fi 6 and Bluetooth LE 5. <a class="en-buy-button" href="https://s.click.aliexpress.com/e/_c3Aqa4vD" target="_blank" rel="nofollow sponsored noopener"><span class="en-buy-icon"><i class="fas fa-cart-shopping" aria-hidden="true"></i></span><span class="en-buy-text"><strong>View AliExpress Offer</strong><small>Check battery option and package contents</small></span><span class="en-buy-arrow"><i class="fas fa-chevron-right" aria-hidden="true"></i></span></a>
+- **[Waveshare ESP32-S3-Touch-AMOLED-2.41](/products/waveshare-esp32-s3-touch-amoled-2-41/)** — larger 2.41-inch 600×450 AMOLED display with integrated sensors. <a class="en-buy-button" href="https://s.click.aliexpress.com/e/_c3wsxiRJ" target="_blank" rel="nofollow sponsored noopener"><span class="en-buy-icon"><i class="fas fa-cart-shopping" aria-hidden="true"></i></span><span class="en-buy-text"><strong>View AliExpress Offer</strong><small>Check the exact hardware revision</small></span><span class="en-buy-arrow"><i class="fas fa-chevron-right" aria-hidden="true"></i></span></a>
+
+The [ESP-Mosaico](/products/esp-mosaico/) is another 2.16-inch 480×480 AMOLED kit, based on the ESP32-S31 platform. Check each board's product page and documentation for its exact hardware and software support.
 
 ### Use the ESP32 touchscreen selector by project requirement
 

@@ -71,8 +71,14 @@ end
     errors << "Missing language-root redirect: #{redirect_path}"
   end
 
+  # Polyglot may emit a same-language nested directory for legacy language
+  # routes. Only treat it as a duplicate when it contains a generated page;
+  # an empty directory or non-page output must not fail the preview build.
   duplicate_root = File.join(site_root, language, language)
-  errors << "Duplicate language prefix detected: #{duplicate_root}" if File.directory?(duplicate_root)
+  if File.directory?(duplicate_root)
+    duplicate_pages = Dir.glob(File.join(duplicate_root, "**", "*.html"))
+    errors << "Duplicate language prefix detected: #{duplicate_root}" unless duplicate_pages.empty?
+  end
 end
 
 # Confirm that the localized Guition pages contain their translated titles,

@@ -81,10 +81,6 @@ links:
     icon: "fas fa-book"
     description: "Official documentation, hardware revisions, pin definitions and development resources."
     url: "https://docs.waveshare.com/ESP32-S3-Touch-AMOLED-2.41"
-  - title: "Waveshare Product Page"
-    icon: "fas fa-external-link-alt"
-    description: "Official product page and specifications."
-    url: "https://www.waveshare.com/esp32-s3-touch-amoled-2.41.htm"
 related:
   - waveshare-esp32-s3-touch-amoled-1-75
   - waveshare-esp32-c6-touch-amoled-1-8
@@ -154,7 +150,6 @@ The board supports development with **Arduino IDE and ESP-IDF**.
 ## Official Resources
 
 - [Waveshare ESP32-S3-Touch-AMOLED-2.41 Documentation](https://docs.waveshare.com/ESP32-S3-Touch-AMOLED-2.41)
-- [Waveshare ESP32-S3-Touch-AMOLED-2.41 Product Page](https://www.waveshare.com/esp32-s3-touch-amoled-2.41.htm)
 
 ## Embedded Nerd Guides & Selector
 - [ESP32 Display with PSRAM Selector](/tools/esp32-touchscreen-selector/esp32-display-psram/) — filter boards with documented PSRAM for larger GUIs.
@@ -165,3 +160,9 @@ The board supports development with **Arduino IDE and ESP-IDF**.
 - [ESP32 Touchscreen Displays Guide](/esp32-touchscreen-displays-guide/) — compare display technologies and interfaces.
 - [Waveshare ESP32-S3-Touch-AMOLED-1.75](/products/waveshare-esp32-s3-touch-amoled-1-75/) — related AMOLED option.
 - [Waveshare ESP32-S3-Touch-AMOLED-2.16](/products/waveshare-esp32-s3-touch-amoled-2-16/) — related AMOLED option.
+
+## Where to Buy
+
+Check the current price and available configurations on AliExpress before ordering. The listing may offer different options, so confirm the exact ESP32-S3-Touch-AMOLED-2.41 version and delivery cost.
+
+{% include buy-buttons.html product=page.product_id %}
