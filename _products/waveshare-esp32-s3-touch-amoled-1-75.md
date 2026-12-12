@@ -22,6 +22,20 @@ editorial_review:
 seo_title: "Waveshare ESP32-S3-Touch-AMOLED-1.75: Specs & Where to Buy"
 seo_description: "Waveshare ESP32-S3-Touch-AMOLED-1.75 specs: round 466×466 AMOLED, 8MB PSRAM, 16MB Flash, IMU, RTC, audio. Compare alternatives and see where to buy."
 product_id: waveshare-esp32-s3-touch-amoled-1-75
+
+schema_offers:
+  - name: "Standard"
+    price: "55.88"
+    currency: "EUR"
+    url: "https://s.click.aliexpress.com/e/_c3PNASuz"
+  - name: "With protective case (-B)"
+    price: "67.12"
+    currency: "EUR"
+    url: "https://s.click.aliexpress.com/e/_c3PNASuz"
+  - name: "With GPS (-G)"
+    price: "79.27"
+    currency: "EUR"
+    url: "https://s.click.aliexpress.com/e/_c3PNASuz"
 category: Displays
 manufacturer: "Waveshare"
 
