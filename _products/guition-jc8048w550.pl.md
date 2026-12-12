@@ -97,6 +97,7 @@ related:
   - guition-esp32-s3-4848s040
   - sunton-esp32-8048s043c
   - waveshare-esp32-s3-touch-lcd-4-3
+  - guition-jc4827w543
 ---
 **Guition JC8048W550** to 5-calowy moduł wyświetlacza HMI oparty na ESP32-S3, z panelem IPS o rozdzielczości 800 × 480 pikseli, 8 MB PSRAM i 16 MB pamięci Flash. Szeroki format poziomy sprawdzi się w panelach inteligentnego domu, monitoringu energii i niestandardowych interfejsach sterowania.
 
