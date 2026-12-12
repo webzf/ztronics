@@ -139,6 +139,11 @@ Cette carte convient si vous avez besoin d’une caméra, d’un microphone ou d
 
 Les prix varient selon le vendeur, le pays de livraison, les frais d’expédition et la variante choisie. Vérifiez l’offre actuelle, les accessoires et le modèle de caméra inclus.
 
+<figure class="xiao-pinout-figure">
+  <img src="/assets/images/products/xiao-esp32s3-sense-pinout.svg" alt="Schéma de brochage du XIAO ESP32S3 Sense" width="1200" height="900" loading="eager" style="width:100%;height:auto;">
+  <figcaption>Référence de brochage originale d’Embedded Nerd. Le schéma est indicatif et non à l’échelle ; vérifiez la révision de la carte et la configuration des périphériques avant le câblage.</figcaption>
+</figure>
+
 ## Brochage du XIAO ESP32S3 Sense : D0–D12 vers GPIO {#xiao-esp32s3-sense-pinout-d0d12-to-gpio}
 
 | Broche XIAO | GPIO | Fonctions | Remarque |
@@ -201,6 +206,10 @@ Selon Seeed, le firmware d’usine livré depuis juin 2025 active par défaut un
 | Température de fonctionnement | −20 °C à 65 °C |
 
 Ces caractéristiques reposent sur le wiki Seeed Studio (au 7 novembre 2026). Seeed remplace actuellement la caméra OV3660 par une OV5640 avec autofocus. Pendant cette transition, les cartes livrées peuvent contenir l’une ou l’autre.
+
+## Dimensions et encombrement du XIAO ESP32S3 Sense
+
+La carte principale XIAO ESP32S3 mesure **21 × 17,8 mm**. Avec la carte d’extension Sense et la caméra installées, l’ensemble mesure environ **21 × 17,8 × 15 mm**. Prévoyez un dégagement supplémentaire pour le module caméra, le connecteur et le passage des câbles.
 
 ## Consommation et alimentation par batterie
 
@@ -287,6 +296,14 @@ Oui. La carte intègre un circuit de charge Li-ion et des connexions pour la bat
 ### Les barrettes de broches sont-elles fournies ?
 
 Seeed livre généralement la carte sans barrettes. Vérifiez si l’offre comprend une version déjà équipée ou soudez vos propres connecteurs.
+
+### Quelle carte microSD est compatible avec le XIAO ESP32S3 Sense ?
+
+Seeed indique la prise en charge des cartes microSD jusqu’à **32 Go formatées en FAT**. La carte se place sur l’extension Sense et utilise le bus SPI sur D8 (SCK), D9 (MISO) et D10 (MOSI), avec GPIO21 comme sélection de puce. GPIO21 est également relié à la LED utilisateur : évitez de piloter cette LED indépendamment lorsque la carte SD est active.
+
+### Quelles sont les dimensions du XIAO ESP32S3 Sense ?
+
+La carte principale mesure **21 × 17,8 mm**. Avec la carte d’extension installée, l’ensemble mesure environ **21 × 17,8 × 15 mm**. Prévoyez un espace supplémentaire pour la caméra et son connecteur.
 
 ### Le XIAO ESP32S3 Sense fonctionne-t-il avec MicroPython ?
 
