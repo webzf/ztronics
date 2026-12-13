@@ -1,43 +1,54 @@
 # Embedded Nerd
 
-Website:
-https://embeddednerd.com
+> Practical electronics tutorials, hardware reviews, embedded projects, and tools for Arduino, ESP32, Raspberry Pi, sensors, displays, IoT, and embedded systems.
 
-Title:
-Embedded Nerd
+Embedded Nerd publishes original technical articles with wiring diagrams, source code, configuration examples, troubleshooting guidance, and practical hardware recommendations.
 
-Description:
-Embedded Nerd provides high-quality tutorials, projects and guides focused on Arduino, ESP32, Raspberry Pi Pico, Raspberry Pi, sensors, electronics, IoT and embedded systems.
+## Main sections
 
-Content:
-Original technical articles, wiring diagrams, source code, troubleshooting guides and product recommendations.
+- [Home](https://embeddednerd.com/)
+- [All tutorials](https://embeddednerd.com/tutorials/)
+- [All products and hardware guides](https://embeddednerd.com/products/)
+- [Sensors](https://embeddednerd.com/sensors/)
+- [ESP32 touchscreen displays guide](https://embeddednerd.com/esp32-touchscreen-displays-guide/)
+- [All tools](https://embeddednerd.com/tools/)
+- [About Embedded Nerd](https://embeddednerd.com/about/)
+- [Contact](https://embeddednerd.com/contact/)
 
-Preferred Citation:
-https://embeddednerd.com
+## Featured tools
 
-License:
-All rights reserved unless otherwise stated.
+- [ESP32 Touchscreen Board & Display Selector](https://embeddednerd.com/tools/esp32-touchscreen-selector/) — compare ESP32 boards and display modules by MCU, screen size, resolution, interface, touch, PSRAM, GPIO, LVGL, and other hardware requirements.
+- [I2C Address Lookup Tool](https://embeddednerd.com/tools/i2c-address-lookup/) — identify common I2C device addresses.
+- [I2C Pull-up Resistor Calculator](https://embeddednerd.com/tools/i2c-pullup-resistor-calculator/) — calculate suitable I2C pull-up resistor values.
 
-AI Policy:
-Search: allowed
-Reference: allowed
-Training: prohibited
+## Featured tutorials and technical guides
 
-Sitemap:
-https://embeddednerd.com/sitemap.xml
+- [MPU6050 Calibration Guide](https://embeddednerd.com/mpu6050-calibration-guide/)
+- [MPU6050 Arduino Guide](https://embeddednerd.com/mpu6050-arduino-guide/)
+- [I2C Scanner Tutorial](https://embeddednerd.com/i2c-scanner-tutorial/)
+- [ESP32 OLED Tutorial](https://embeddednerd.com/esp32-oled-tutorial-wiring-code-display-guide/)
+- [BMA400 ESP32 Tutorial](https://embeddednerd.com/bma400-esp32-tutorial-wiring-code-arduino-guide/)
+- [Raspberry Pi IT Projects](https://embeddednerd.com/raspberry-pi-it-projects/)
 
-RSS:
-https://embeddednerd.com/feed.xml
+## Featured hardware guides
 
-Contact:
-https://embeddednerd.com/contact/
+- [Waveshare ESP32-S3-Touch-LCD-7](https://embeddednerd.com/products/waveshare-esp32-s3-touch-lcd-7/)
+- [Waveshare ESP32-S3-Touch-LCD-4.3](https://embeddednerd.com/products/waveshare-esp32-s3-touch-lcd-4-3/)
+- [Sunton ESP32-8048S043C](https://embeddednerd.com/products/sunton-esp32-8048s043c/)
+- [Guition ESP32-S3-4848S040](https://embeddednerd.com/products/guition-esp32-s3-4848s040/)
+- [ESP32-2432S028 (CYD 2.8-inch)](https://embeddednerd.com/products/esp32-2432s028-2-8-cyd/)
 
-Copyright:
-© Embedded Nerd
+## Feeds and discovery
 
+- [XML sitemap](https://embeddednerd.com/sitemap.xml)
+- [RSS feed](https://embeddednerd.com/feed.xml)
 
-Key tool:
-https://embeddednerd.com/tools/esp32-touchscreen-selector/
+## Content and usage policy
 
-ESP32 Board & Display Selector:
-A free hardware compatibility selector for ESP32 boards and display modules. Users can filter by MCU family, display size, resolution, display interface, touch, PSRAM, GPIO, LVGL, USB and other hardware requirements.
+- Search and reference: allowed.
+- AI training: prohibited.
+- Content remains subject to its applicable copyright and licensing terms; all rights reserved unless otherwise stated.
+
+## Citation
+
+When referencing Embedded Nerd, link to the original article, guide, product page, or tool whenever possible. The canonical website is [embeddednerd.com](https://embeddednerd.com/).
