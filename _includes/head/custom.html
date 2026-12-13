@@ -1,3 +1,16 @@
+{% comment %}Prioritize the main above-the-fold image on product and post pages.{% endcomment %}
+{% assign lcp_image = nil %}
+{% if page.layout == 'product' and page.image %}
+  {% assign lcp_image = page.image %}
+{% elsif page.header.overlay_image %}
+  {% assign lcp_image = page.header.overlay_image %}
+{% elsif page.header.image %}
+  {% assign lcp_image = page.header.image %}
+{% endif %}
+{% if lcp_image %}
+<link rel="preload" as="image" href="{{ lcp_image | relative_url }}" fetchpriority="high">
+{% endif %}
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
