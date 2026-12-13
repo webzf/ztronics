@@ -87,16 +87,8 @@
       "url": {{ schema_offer.url | jsonify }},
       "price": {{ schema_offer.price | jsonify }},
       "priceCurrency": {{ schema_offer.currency | jsonify }},
-      "name": {{ schema_offer.name | default: product.title | jsonify }},
-      "shippingDetails": {
-        "@type": "OfferShippingDetails",
-        "shippingRate": {
-          "@type": "MonetaryAmount",
-          "value": "0",
-          "currency": {{ schema_offer.currency | jsonify }}
-        },
-        "shippingLabel": "Free worldwide shipping"
-      }
+      "availability": "https://schema.org/InStock",
+      "name": {{ schema_offer.name | default: product.title | jsonify }}
     }{% unless emitted_schema_offer_count == page.schema_offers.size %},{% endunless %}
       {% endif %}
     {% endfor %}
