@@ -27,7 +27,8 @@
       <img
         src="{{ product_image }}"
         alt="{{ product.alt | default: product.title }}"
-        loading="lazy"
+        loading="eager"
+        fetchpriority="high"
         width="220"
         height="220">
     </a>
