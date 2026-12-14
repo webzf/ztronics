@@ -3,6 +3,14 @@
 
 /*@charset "utf-8";*/
 
+/* Global WCAG AA link palette for the light Aqua skin.
+   These variables are declared before the skin/theme imports so every
+   shared template (homepage, posts, archives and product pages) inherits
+   the same accessible link colors. */
+$link-color: #075985;
+$link-color-hover: #064e3b;
+$link-color-visited: #164e75;
+
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'dark' }}"; // skin 
 
 
