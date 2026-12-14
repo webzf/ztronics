@@ -73,3 +73,14 @@ items:
     guide_url: "/products/m5stack-cardputer-mesh-kit/"
     guide_label: "Compare the Mesh Kit"
     featured: false
+  - id: seeed-reterminal-e1003
+    name: "Seeed Studio reTerminal E1003"
+    description: "10.3-inch monochrome ESP32-S3 ePaper touchscreen with partial refresh, ideal for Home Assistant dashboards."
+    url: "/products/seeed-reterminal-e1003/"
+    image: "https://files.seeedstudio.com/wiki/reterminal_e10xx/img/e1003/2-reTerminal-E1003-Epaper-Display.jpg"
+    image_alt: "Seeed Studio reTerminal E1003 10.3-inch monochrome touch ePaper display"
+    width: 640
+    height: 480
+    guide_url: "/reterminal-e1003-home-assistant-esphome-dashboard/"
+    guide_label: "Home Assistant & ESPHome guide"
+    featured: false
