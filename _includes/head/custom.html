@@ -91,17 +91,53 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 })(window,document,'script','dataLayer','GTM-WF6MHS2H');</script>
 <!-- End Google Tag Manager -->
 
+<!-- Load secondary analytics after the initial page load, when the browser is idle. -->
+<script>
+(function () {
+  'use strict';
 
-<!-- Default Statcounter code for Embeddednerd
-http://embeddednerd.com -->
-<script type="text/javascript">
-var sc_project=13353530; 
-var sc_invisible=1; 
-var sc_security="2b9dad37"; 
+  var analyticsStarted = false;
+
+  function loadScript(src) {
+    var script = document.createElement('script');
+    script.src = src;
+    script.async = true;
+    document.head.appendChild(script);
+  }
+
+  function loadDeferredAnalytics() {
+    if (analyticsStarted) return;
+    analyticsStarted = true;
+
+    // Statcounter configuration must exist before its asynchronous script runs.
+    window.sc_project = 13353530;
+    window.sc_invisible = 1;
+    window.sc_security = '2b9dad37';
+    loadScript('https://www.statcounter.com/counter/counter.js');
+
+    // Preserve Clarity's queue so calls made before download are retained.
+    window.clarity = window.clarity || function () {
+      (window.clarity.q = window.clarity.q || []).push(arguments);
+    };
+    loadScript('https://www.clarity.ms/tag/yeaksd51pa');
+  }
+
+  function scheduleAnalytics() {
+    if ('requestIdleCallback' in window) {
+      window.requestIdleCallback(loadDeferredAnalytics, { timeout: 5000 });
+    } else {
+      window.setTimeout(loadDeferredAnalytics, 3000);
+    }
+  }
+
+  if (document.readyState === 'complete') {
+    scheduleAnalytics();
+  } else {
+    window.addEventListener('load', scheduleAnalytics, { once: true });
+  }
+})();
 </script>
-<script type="text/javascript"
-src="https://www.statcounter.com/counter/counter.js"
-async></script>
+
 <noscript><div class="statcounter"><a title="Web Analytics"
 href="https://statcounter.com/" target="_blank"><img
 class="statcounter"
@@ -109,14 +145,6 @@ src="https://c.statcounter.com/13353530/0/2b9dad37/1/"
 alt="Web Analytics"
 referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
 <!-- End of Statcounter Code -->
-
-<script type="text/javascript">
-    (function(c,l,a,r,i,t,y){
-        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-    })(window, document, "clarity", "script", "yeaksd51pa");
-</script>
 
 <!-- Keep filtered tool states out of the search index. The clean selector URL remains indexable. -->
 <script>
