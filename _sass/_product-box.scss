@@ -318,6 +318,18 @@
     border:1px solid transparent;
 
 }
+/* Accessible primary purchase CTA: white text on a sufficiently dark blue. */
+.en-buy-button.preferred,
+.en-product-cta__buttons .en-buy-button.preferred {
+  background: #075985;
+  color: #fff;
+}
+.en-buy-button.preferred:hover,
+.en-product-cta__buttons .en-buy-button.preferred:hover {
+  background: #064e3b;
+  color: #fff;
+}
+
 
 .en-buy-button.preferred:hover{
 
