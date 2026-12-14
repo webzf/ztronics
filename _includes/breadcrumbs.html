@@ -23,7 +23,7 @@
     {% for crumb in crumbs %}
       {% unless crumb == '' %}
         {% assign position = position | plus: 1 %}
-        <span class="sep">/</span>
+        <li class="sep" aria-hidden="true">/</li>
         {% if crumb == 'products' %}
           {% assign crumb_label = 'Products' %}
           {% if locale == 'de-DE' %}{% assign crumb_label = 'Produkte' %}{% elsif locale == 'es-ES' %}{% assign crumb_label = 'Productos' %}{% elsif locale == 'it-IT' %}{% assign crumb_label = 'Prodotti' %}{% elsif locale == 'pl-PL' %}{% assign crumb_label = 'Produkty' %}{% elsif locale == 'pt' %}{% assign crumb_label = 'Produtos' %}{% elsif locale == 'fr-FR' or locale == 'fr' %}{% assign crumb_label = 'Produits' %}{% elsif locale == 'nl-NL' or locale == 'nl' %}{% assign crumb_label = 'Producten' %}{% endif %}
