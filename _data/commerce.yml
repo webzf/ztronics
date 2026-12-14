@@ -916,6 +916,36 @@ tca9548a-i2c-multiplexer:
 
 #----------------
 
+#----------------
+
+m5stack-corep4x:
+
+  preferred_store: aliexpress
+
+  notes: "AliExpress affiliate short link supplied by the site owner. Confirm the selected listing is M5Stack CoreP4X (SKU C157), not CoreS3 or another M5Stack controller. The provided Amazon URL identifies CoreS3 and is intentionally disabled."
+
+  disclaimer: "Embedded Nerd may earn a commission from qualifying purchases at no extra cost to you."
+
+  badges:
+    recommended: false
+    editor_choice: false
+    best_value: false
+    fast_shipping: false
+
+  stores:
+    aliexpress:
+      enabled: true
+      affiliate: true
+      affiliate_url: "https://s.click.aliexpress.com/e/_c4OsdXjL"
+      last_verified: "2026-12-14"
+
+    amazon:
+      enabled: false
+      affiliate: true
+      affiliate_url: ""
+
+#----------------
+
 esp-mosaico:
 
   preferred_store: aliexpress
