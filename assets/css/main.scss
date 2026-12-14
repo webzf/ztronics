@@ -623,3 +623,33 @@
     font-size: 0.88rem;
   }
 }
+
+/* ==========================================================================
+   WCAG contrast fixes — shared masthead and display-selector labels
+   Keep the Aqua skin and existing component backgrounds unchanged.
+   ========================================================================== */
+
+/* The Aqua skin uses a light masthead; avoid muted grey labels failing contrast. */
+.masthead .site-subtitle {
+  color: #475569;
+  opacity: 1;
+}
+
+#site-nav .visible-links > li > a,
+#site-nav .hidden-links > li > a {
+  color: #334155;
+}
+
+#site-nav .visible-links > li > a:hover,
+#site-nav .hidden-links > li > a:hover,
+#site-nav .visible-links > li > a:focus-visible,
+#site-nav .hidden-links > li > a:focus-visible {
+  color: #0f766e;
+}
+
+/* Remove opacity-based contrast loss from small banner labels. */
+.sidebar-display-banner__eyebrow,
+.display-tool-banner__eyebrow {
+  color: #334155;
+  opacity: 1;
+}
