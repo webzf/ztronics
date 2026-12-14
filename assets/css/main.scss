@@ -653,3 +653,35 @@
   color: #334155;
   opacity: 1;
 }
+
+
+/* Accessibility: explicit high-contrast masthead text on the light Aqua skin. */
+.masthead .site-title,
+.masthead .site-title:visited,
+#site-nav .visible-links > li > a,
+#site-nav .hidden-links > li > a,
+#site-nav .greedy-nav__toggle,
+#site-nav .search__toggle {
+  color: #164e75;
+  opacity: 1;
+}
+#site-nav .visible-links > li > a:hover,
+#site-nav .hidden-links > li > a:hover,
+#site-nav .visible-links > li > a:focus-visible,
+#site-nav .hidden-links > li > a:focus-visible,
+#site-nav .greedy-nav__toggle:hover,
+#site-nav .search__toggle:hover {
+  color: #075985;
+}
+
+/* Primary purchase buttons: override the Aqua skin's low-contrast cyan. */
+.en-product-box .en-buy-button.preferred,
+.en-product-cta__buttons .en-buy-button.preferred {
+  background: #075985 !important;
+  color: #fff !important;
+}
+.en-product-box .en-buy-button.preferred:hover,
+.en-product-cta__buttons .en-buy-button.preferred:hover {
+  background: #064e3b !important;
+  color: #fff !important;
+}
