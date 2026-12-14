@@ -27,6 +27,7 @@
 
       bar.classList.toggle('is-visible', shouldShow);
       bar.setAttribute('aria-hidden', shouldShow ? 'false' : 'true');
+      bar.inert = !shouldShow;
     }
 
     window.addEventListener('scroll', updateVisibility, { passive: true });
