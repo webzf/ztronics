@@ -1,0 +1,66 @@
+{% assign locale = include.locale | default: site.locale %}
+{% assign lang = locale | slice: 0, 2 | default: "en" %}
+{% case lang %}
+{% when "gr" %}
+  {% assign lang = "gr" %}
+{% else %}
+  {% assign lang = "en" %}
+{% endcase %}
+
+{% comment %}
+Load Lunr only when a visitor focuses or types in the search field.
+Keep the theme's original script order: Lunr, generated store, language index.
+{% endcomment %}
+<script>
+(function () {
+  var input = document.getElementById('search');
+  if (!input) return;
+
+  var loading = null;
+
+  var scripts = [
+    {{ '/assets/js/lunr/lunr.min.js' | relative_url | jsonify }},
+    {{ '/assets/js/lunr/lunr-store.js' | relative_url | jsonify }},
+    {{ '/assets/js/lunr/lunr-' | append: lang | append: '.js' | relative_url | jsonify }}
+  ];
+
+  function loadScript(src) {
+    return new Promise(function (resolve, reject) {
+      var script = document.createElement('script');
+      script.src = src;
+      script.async = false;
+      script.onload = resolve;
+      script.onerror = function () {
+        reject(new Error('Unable to load search resource: ' + src));
+      };
+      document.head.appendChild(script);
+    });
+  }
+
+  function loadSearch() {
+    if (window.lunr && window.store && window.idx) {
+      return Promise.resolve();
+    }
+
+    if (loading) return loading;
+
+    loading = scripts.reduce(function (chain, src) {
+      return chain.then(function () {
+        return loadScript(src);
+      });
+    }, Promise.resolve()).then(function () {
+      // The visitor may have typed while the scripts were loading.
+      // Re-run the theme's original keyup handler with the current query.
+      input.dispatchEvent(new Event('keyup', { bubbles: true }));
+    }).catch(function (error) {
+      console.error('[Embedded Nerd search]', error);
+      loading = null;
+    });
+
+    return loading;
+  }
+
+  input.addEventListener('focus', loadSearch);
+  input.addEventListener('input', loadSearch);
+})();
+</script>
