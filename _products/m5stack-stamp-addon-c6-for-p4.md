@@ -7,7 +7,7 @@ seo_title: "M5Stack Stamp-AddOn C6 For P4 (A172): CoreP4X Wi-Fi"
 seo_description: "M5Stack Stamp-AddOn C6 For P4 A172 adds 2.4 GHz Wi-Fi 6 to CoreP4X through ESP-Hosted SDIO. Specs, compatibility, setup and buying link."
 page_id: product-m5stack-stamp-addon-c6-for-p4
 product_id: m5stack-stamp-addon-c6-for-p4
-category: Wireless Expansion
+category: LoRa & Wireless Devices
 manufacturer: "M5Stack"
 alt: "M5Stack Stamp-AddOn C6 For P4 A172 Wi-Fi expansion module"
 image: "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1220/A172_main-pictures_01.webp"
