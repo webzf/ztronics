@@ -2,14 +2,14 @@
 main:
   - title: "★ Display Selector"
     url: /tools/esp32-touchscreen-selector/
+  - title: "Best Hardware"
+    url: /products/    
   - title: "ESP32 Displays"
     url: /esp32-touchscreen-displays-guide/
   - title: "Sensors"
     url: /sensors/
   - title: "Tutorials"
     url: /tutorials/
-  - title: "Best Hardware"
-    url: /products/
   - title: "About"
     url: /about/
 
