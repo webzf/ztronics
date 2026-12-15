@@ -1,4 +1,19 @@
 ################################################################################
+
+m5stack:
+
+  name: "M5Stack"
+
+  website: "https://m5stack.com"
+
+  logo: "m5stack"
+
+  country: "China"
+
+  enabled: true
+
+
+
 # Embedded Nerd
 # Manufacturers Database
 ################################################################################
