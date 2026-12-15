@@ -81,7 +81,7 @@ On the CoreP4X, the module provides the wireless networking capability that the 
 
 ## Compatibility with M5Stack CoreP4X
 
-The CoreP4X is based on the Stamp-P4X and has a dedicated expansion interface for the Stamp-AddOn C6 For P4. M5Stack's official [CoreP4X Wi-Fi guide](https://docs.m5stack.com/en/arduino/corep4x/wifi) explicitly states that Wi-Fi requires this module and that it is not included with the CoreP4X.
+**Officially documented compatibility.** The CoreP4X is based on the Stamp-P4X and has a dedicated expansion interface for the Stamp-AddOn C6 For P4. M5Stack's official [CoreP4X Wi-Fi guide](https://docs.m5stack.com/en/arduino/corep4x/wifi) explicitly states that Wi-Fi requires this module and that it is not included with the CoreP4X.
 
 The module is also documented for the Stamp-P4 family. For the CoreP4X, use the CoreP4X-specific instructions and board configuration rather than assuming that a generic Stamp-P4 example is identical.
 
