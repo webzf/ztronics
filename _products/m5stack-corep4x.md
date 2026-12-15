@@ -121,6 +121,7 @@ links:
     description: "How to add Wi-Fi using the optional Stamp-AddOn C6 For P4."
     url: "https://docs.m5stack.com/en/arduino/corep4x/wifi"
 related:
+  - m5stack-stamp-addon-c6-for-p4
   - waveshare-esp32-p4-wifi6-touch-lcd-3-4c
   - waveshare-esp32-p4-wifi6-touch-lcd-7b
   - m5stack-cardputer-adv
@@ -153,7 +154,7 @@ Before ordering, decide which configuration your project needs:
 | Bluetooth | Check the capabilities and software support of the optional C6 expansion and intended firmware |
 | Power over Ethernet | A compatible Base PwrCom PoE expansion/base; do not assume PoE is included in the standard package |
 
-The official [CoreP4X Wi-Fi guide](https://docs.m5stack.com/en/arduino/corep4x/wifi) confirms that the C6 module is required and is not included.
+The official [CoreP4X Wi-Fi guide](https://docs.m5stack.com/en/arduino/corep4x/wifi) confirms that the C6 module is required and is not included. See the dedicated [M5Stack Stamp-AddOn C6 For P4 product page](/products/m5stack-stamp-addon-c6-for-p4/) for its specifications, installation notes and buying link.
 
 ## Key features
 
@@ -240,7 +241,7 @@ The CoreP4X has several expansion options:
 | M5-Bus | M5Stack ecosystem and GPIO expansion |
 | microSD | Removable storage and data logging |
 | MIPI-CSI (2-lane) | Camera expansion interface |
-| Stamp-AddOn C6 For P4 interface | Optional Wi-Fi expansion |
+| [Stamp-AddOn C6 For P4](/products/m5stack-stamp-addon-c6-for-p4/) interface | Optional Wi-Fi expansion |
 | Base PwrCom (MX1.25-6P) | PoE power expansion connection |
 
 **PoE clarification:** the CoreP4X includes a Base PwrCom connector intended for a compatible PoE power expansion/base. This should not be confused with a standard RJ45 PoE input built into the controller. Check the compatible base and its contents separately before planning a single-cable Ethernet and power installation.
@@ -346,8 +347,9 @@ M5Stack provides documentation for Arduino IDE and UiFlow2, alongside ESP-IDF re
 
 M5Stack lists one CoreP4X unit. Optional Wi-Fi and PoE expansion hardware, camera modules and other peripherals should be treated as separate purchases unless explicitly included by the seller.
 
-## Related ESP32-P4 boards
+## Related products and Wi-Fi expansion
 
+- [M5Stack Stamp-AddOn C6 For P4](/products/m5stack-stamp-addon-c6-for-p4/) — the optional A172 module required to add 2.4 GHz Wi-Fi 6 to CoreP4X.
 - [Waveshare ESP32-P4 3.4C round touchscreen](/products/waveshare-esp32-p4-wifi6-touch-lcd-3-4c/)
 - [Waveshare ESP32-P4 7B touchscreen](/products/waveshare-esp32-p4-wifi6-touch-lcd-7b/)
 - [M5Stack Cardputer-Adv](/products/m5stack-cardputer-adv/) — a portable ESP32-S3 handheld rather than an ESP32-P4 controller.

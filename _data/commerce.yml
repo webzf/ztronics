@@ -1293,3 +1293,31 @@ seeed-xiao-esp32s3:
       affiliate: true
       product_url: "https://www.seeedstudio.com/XIAO-ESP32S3-p-5627.html"
       affiliate_url: "https://www.seeedstudio.com/XIAO-ESP32S3-p-5627.html?sensecap_affiliate=3jSyuVk&referring_service=link"
+
+
+#----------------
+
+m5stack-stamp-addon-c6-for-p4:
+
+  preferred_store: aliexpress
+
+  notes: "AliExpress affiliate short link supplied by the site owner for M5Stack Stamp-AddOn C6 For P4 (SKU A172). Confirm the selected listing is the A172 Wi-Fi expansion module for CoreP4X before checkout."
+
+  disclaimer: "Embedded Nerd may earn a commission from qualifying purchases at no additional cost to you."
+
+  badges:
+    recommended: false
+    editor_choice: false
+    best_value: false
+    fast_shipping: false
+
+  stores:
+    aliexpress:
+      enabled: true
+      affiliate: true
+      affiliate_url: "https://s.click.aliexpress.com/e/_c3th2nsV"
+
+    amazon:
+      enabled: false
+      affiliate: false
+      affiliate_url: ""
