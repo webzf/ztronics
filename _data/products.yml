@@ -49,6 +49,49 @@ m5stack-corep4x:
     - waveshare-esp32-p4-wifi6-touch-lcd-7b
 
 
+m5stack-stamp-addon-c6-for-p4:
+  name: "M5Stack Stamp-AddOn C6 For P4"
+  short_name: "Stamp-AddOn C6"
+  slug: "m5stack-stamp-addon-c6-for-p4"
+  manufacturer: m5stack
+  categories:
+    - communication
+    - wireless
+    - accessory
+  supports:
+    - wifi
+    - wifi-6
+    - esp32-c6
+    - sdio
+    - esp-hosted
+    - esp32-p4
+  description: >
+    Optional ESP32-C6 Wi-Fi 6 expansion module for M5Stack CoreP4X,
+    connected through the Stamp-P4X SDIO expansion interface.
+  image: "https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1220/A172_main-pictures_01.webp"
+  alt: "M5Stack Stamp-AddOn C6 For P4 A172 Wi-Fi expansion module"
+  official: "https://docs.m5stack.com/en/stamp/Stamp-AddOn_C6_For_P4"
+  software:
+    arduino: true
+    espidf: false
+    micropython: false
+    circuitpython: false
+  platforms:
+    - arduino
+    - esp32
+  operating_voltage: "5V"
+  input_voltage: "5V"
+  logic_level: "3.3V"
+  keywords:
+    - M5Stack Stamp-AddOn C6 For P4
+    - A172
+    - CoreP4X Wi-Fi
+    - ESP32-C6 Wi-Fi 6
+    - ESP-Hosted SDIO
+  related:
+    - m5stack-corep4x
+
+
 # Embedded Nerd
 # Products Database
 #
