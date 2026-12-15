@@ -73,18 +73,6 @@ communication:
 
 
 
-wireless:
-
-  name: "Wireless Modules"
-
-  icon: "communication"
-
-  description: "Wi-Fi, Bluetooth, LoRa, Zigbee and other wireless connectivity modules."
-
-  slug: "wireless-modules"
-
-  enabled: true
-
 
 
 power:
