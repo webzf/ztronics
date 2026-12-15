@@ -73,6 +73,12 @@ For Embedded Nerd readers using the **[M5Stack CoreP4X](/products/m5stack-corep4
 
 ![M5Stack Stamp-AddOn C6 For P4 A172 module with ESP32-C6 and SDIO connector](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1220/A172_main-pictures_01.webp)
 
+### Product views
+
+![M5Stack Stamp-AddOn C6 For P4 module, component side](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1220/A172_main-pictures_04.webp)
+
+![M5Stack Stamp-AddOn C6 For P4 module, connector side](https://m5stack-doc.oss-cn-shenzhen.aliyuncs.com/1220/A172_main-pictures_02.webp)
+
 ## What does the Stamp-AddOn C6 For P4 do?
 
 The module uses an **ESP32-C6FH4** wireless controller with 4 MB of Flash. It communicates with the ESP32-P4 host through the Stamp-P4X SDIO expansion interface using the ESP-Hosted architecture.
