@@ -92,6 +92,15 @@
 
   {% endfor %}
 
+{% if include.product == 'm5stack-corep4x' %}
+    <a class="en-buy-button preferred"
+       href="/go/hardware/m5stack-corep4x/"
+       target="_blank"
+       rel="nofollow sponsored noopener">
+      <span class="en-buy-icon"><i class="fas fa-cart-shopping"></i></span>
+      <span class="en-buy-text">
+        <strong>{% if site.active_lang == 'pt' %}Ver oferta na AliExpress{% elsif site.active_lang == 'fr' %}Voir l’offre sur AliExpress{% elsif site.active_lang == 'de' %}Angebot auf AliExpress ansehen{% elsif site.active_lang == 'es' %}Ver oferta en AliExpress{% elsif site.active_lang == 'it' %}Vedi l’offerta su AliExpress{% elsif site.active_lang == 'nl' %}Bekijk aanbod op AliExpress{% elsif site.active_lang == 'pl' %}Zobacz ofertę w AliExpress{% else %}View Offer on AliExpress{% endif %}
+
   {% if include.product == 'esp-mosaico' %}
     <a class="en-buy-button preferred en-buy-button--official"
        href="https://store.mosaico.ai/products/esp-mosaico"
