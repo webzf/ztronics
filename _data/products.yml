@@ -79,9 +79,7 @@ m5stack-stamp-addon-c6-for-p4:
   platforms:
     - arduino
     - esp32
-  operating_voltage: "5V"
   input_voltage: "5V"
-  logic_level: "3.3V"
   keywords:
     - M5Stack Stamp-AddOn C6 For P4
     - A172
