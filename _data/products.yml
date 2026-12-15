@@ -1,4 +1,54 @@
 ################################################################################
+
+m5stack-corep4x:
+  name: "M5Stack CoreP4X"
+  short_name: "CoreP4X"
+  slug: "m5stack-corep4x"
+  manufacturer: m5stack
+  categories:
+    - development-board
+    - display
+    - communication
+  supports:
+    - esp32-p4
+    - ethernet
+    - usb-host
+    - mipi-dsi
+    - mipi-csi
+    - audio
+    - touch
+    - arduino
+    - espidf
+  description: >
+    Compact ESP32-P4 IoT controller with a 2.64-inch 480x480 touchscreen,
+    Ethernet, dual microphones, speaker, USB Host and modular expansion.
+  image: "/assets/images/products/m5stack-corep4x.webp"
+  alt: "M5Stack CoreP4X compact ESP32-P4 touchscreen IoT controller"
+  official: "https://docs.m5stack.com/en/core/CoreP4X"
+  software:
+    arduino: true
+    espidf: true
+    micropython: false
+    circuitpython: false
+  platforms:
+    - arduino
+    - esp32
+    - platformio
+  operating_voltage: "3.3V"
+  input_voltage: "5V"
+  logic_level: "3.3V"
+  keywords:
+    - M5Stack CoreP4X
+    - CoreP4X
+    - ESP32-P4
+    - Stamp-P4X
+    - touchscreen controller
+    - ESP32-P4 Ethernet
+  related:
+    - waveshare-esp32-p4-wifi6-touch-lcd-3-4c
+    - waveshare-esp32-p4-wifi6-touch-lcd-7b
+
+
 # Embedded Nerd
 # Products Database
 #
