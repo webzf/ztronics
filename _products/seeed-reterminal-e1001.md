@@ -1,6 +1,9 @@
 ---
 layout: product
 internal_links: true
+page_id: product-seeed-reterminal-e1001
+translation_id: seeed-reterminal-e1001
+available_languages: [en, it, nl, pl, pt]
 title: "Seeed Studio reTerminal E1001 7.5-inch Monochrome ePaper Display"
 product_verdict: "A practical 7.5-inch monochrome ePaper terminal for low-power dashboards and information boards. Partial refresh makes it more responsive than the color E1002, but the four-level grayscale panel and lack of touch input limit interactive use."
 editorial_review:
