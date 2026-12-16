@@ -131,7 +131,7 @@ The **M5Stack CoreP4X** is a compact touchscreen IoT controller built around M5S
 
 It is designed for projects that need more than a bare microcontroller: smart-home control panels, voice interaction terminals, remote monitoring devices and industrial human-machine interfaces (HMIs).
 
-*Editorial note: This is a documentation-based assessment. Embedded Nerd has not physically tested the CoreP4X or the linked marketplace listing.*
+*Review basis: This assessment is based on M5Stack's published documentation and specifications. Embedded Nerd has not physically tested the CoreP4X.*
 
 ![M5Stack CoreP4X ESP32-P4 touchscreen IoT controller](/assets/images/products/m5stack-corep4x.webp)
 
@@ -208,6 +208,8 @@ The board also provides M5-Bus and a HY2.0-4P PORT.A connector for compatible M5
 ## Audio and voice interaction
 
 The CoreP4X integrates a complete audio path rather than just a basic buzzer:
+
+![Close-up of the M5Stack CoreP4X microphone area](/assets/images/products/m5stack-corep4x-mics.webp)
 
 - **ES7210 audio ADC** for the dual MEMS microphone inputs.
 - **Acoustic echo cancellation (AEC)** support for voice capture in applications where the speaker is also playing audio.
@@ -294,11 +296,11 @@ Choose CoreP4X when wired Ethernet, compact size, integrated voice audio and USB
 
 ## Where to buy the M5Stack CoreP4X
 
-The AliExpress affiliate link supplied for this page is below. Before checkout, confirm that the selected product is **M5Stack CoreP4X (SKU C157)** and not another M5Stack controller or an accessory.
+Check the selected option before checkout and make sure the listing is for **M5Stack CoreP4X (SKU C157)**, not another M5Stack controller or an accessory.
 
-[Check the M5Stack CoreP4X offer on AliExpress](https://s.click.aliexpress.com/e/_c4OsdXjL)
+[Check the M5Stack CoreP4X offer on AliExpress](/go/hardware/m5stack-corep4x/)
 
-The Amazon URL originally supplied for this product points to an item whose product page identifies it as **M5Stack CoreS3**, not CoreP4X. It is therefore intentionally not used as a CoreP4X purchase link. A matching Amazon listing can be added once its ASIN is confirmed.
+M5Stack's official store lists the CoreP4X at **US$59**. This is an indicative manufacturer-store price; shipping, taxes, currency conversion and the final checkout total may vary. [See the official product listing](https://shop.m5stack.com/products/m5stack-corep4x-dev-kit-with-2-64-inch-display-esp32-p4).
 
 The standard CoreP4X package is documented as including one CoreP4X unit. Do not assume the optional Stamp-AddOn C6 For P4 Wi-Fi module, PoE base, camera or other expansion hardware is included unless the seller's selected bundle explicitly lists it.
 
