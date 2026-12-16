@@ -16,10 +16,11 @@
     var scheduled = false;
     var lastVisible = null;
     var footerVisible = false;
+    var hasIntersectionObserver = !!(footer && 'IntersectionObserver' in window);
 
     // Track footer visibility asynchronously instead of measuring its geometry
     // on every scroll frame. This avoids repeated layout reads on mobile.
-    if (footer && 'IntersectionObserver' in window) {
+    if (hasIntersectionObserver) {
       var footerObserver = new IntersectionObserver(function (entries) {
         footerVisible = entries.some(function (entry) {
           return entry.isIntersecting;
@@ -33,6 +34,12 @@
       scheduled = false;
 
       var scrollPosition = window.scrollY || window.pageYOffset || 0;
+      // Preserve the original behavior on older browsers without IntersectionObserver.
+      if (!hasIntersectionObserver && footer) {
+        var footerRect = footer.getBoundingClientRect();
+        footerVisible = footerRect.top < window.innerHeight && footerRect.bottom > 0;
+      }
+
       var shouldShow = mobileQuery.matches &&
         scrollPosition > scrollThreshold &&
         !footerVisible;
