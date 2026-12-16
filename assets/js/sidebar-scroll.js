@@ -5,31 +5,22 @@
     var sidebar = document.querySelector('#main .sidebar.sticky') ||
                   document.querySelector('#main .sidebar__left.sticky') ||
                   document.querySelector('#main .sidebar');
-    if (!sidebar || window.innerWidth < 1025) return;
+    if (!sidebar || window.innerWidth < 1025 || !('ResizeObserver' in window)) return;
 
+    var sidebarHeight = 0;
     var framePending = false;
-    var lastHeight = -1;
     var lastTop = '';
 
     function updateSidebarOffset() {
       framePending = false;
+      if (!sidebarHeight) return;
 
-      var height = sidebar.getBoundingClientRect().height;
-      var top = Math.min(16, window.innerHeight - height - 16);
+      var top = Math.min(16, window.innerHeight - sidebarHeight - 16);
       var topValue = top + 'px';
 
-      // ResizeObserver can fire after our own style changes. Avoid repeating
-      // writes when the measured geometry has not changed.
-      if (Math.abs(height - lastHeight) < 1 && topValue === lastTop) return;
-
-      lastHeight = height;
+      if (topValue === lastTop) return;
       lastTop = topValue;
-
-      sidebar.style.setProperty('position', 'sticky', 'important');
       sidebar.style.setProperty('top', topValue, 'important');
-      sidebar.style.setProperty('height', 'max-content', 'important');
-      sidebar.style.setProperty('max-height', 'none', 'important');
-      sidebar.style.setProperty('overflow', 'visible', 'important');
     }
 
     function scheduleUpdate() {
@@ -38,12 +29,22 @@
       window.requestAnimationFrame(updateSidebarOffset);
     }
 
-    scheduleUpdate();
-    window.addEventListener('resize', scheduleUpdate, { passive: true });
+    // ResizeObserver supplies the measured size after layout, avoiding a
+    // synchronous getBoundingClientRect() read that can force layout.
+    var observer = new ResizeObserver(function (entries) {
+      var entry = entries[entries.length - 1];
+      var borderBox = entry.borderBoxSize;
+      var size = Array.isArray(borderBox) ? borderBox[0] : borderBox;
 
-    if ('ResizeObserver' in window) {
-      new ResizeObserver(scheduleUpdate).observe(sidebar);
-    }
+      sidebarHeight = size && size.blockSize
+        ? size.blockSize
+        : entry.contentRect.height;
+
+      scheduleUpdate();
+    });
+
+    observer.observe(sidebar);
+    window.addEventListener('resize', scheduleUpdate, { passive: true });
   }
 
   if (document.readyState === 'loading') {
