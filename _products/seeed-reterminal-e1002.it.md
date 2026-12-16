@@ -7,7 +7,7 @@ internal_links: true
 page_id: product-seeed-reterminal-e1002
 translation_id: seeed-reterminal-e1002
 available_languages: [en, it, nl, pl, pt]
-english_url: /products/seeed-reterminal-e1002/
+english_url: /it/products/seeed-reterminal-e1002/
 title: "Seeed Studio reTerminal E1002: display ePaper a colori Spectra 6 da 7,3 pollici"
 product_verdict: "Un terminale ePaper a colori compatto per immagini, avvisi e dashboard aggiornate occasionalmente. Spectra 6 è il suo principale punto di forza, ma il refresh solo a schermo intero e l'assenza del touch lo rendono meno adatto a interfacce interattive o aggiornate spesso."
 editorial_review:
@@ -36,7 +36,7 @@ image: "https://files.seeedstudio.com/wiki/reterminal_e10xx/img/25.jpg"
 alt: "Seeed Studio reTerminal E1002 con display ePaper a colori da 7,3 pollici"
 excerpt: "Terminale ePaper ESP32-S3 da 7,3 pollici con colori Spectra 6 per cornici fotografiche, avvisi visuali e dashboard aggiornate occasionalmente."
 description: "Terminale ePaper ESP32-S3 a colori Spectra 6 da 7,3 pollici, pensato per cornici fotografiche, avvisi e dashboard con aggiornamenti poco frequenti."
-permalink: /products/seeed-reterminal-e1002/
+permalink: /it/products/seeed-reterminal-e1002/
 header:
   og_image: "https://files.seeedstudio.com/wiki/reterminal_e10xx/img/25.jpg"
   og_image_alt: "Seeed Studio reTerminal E1002 con display ePaper a colori da 7,3 pollici"
@@ -115,7 +115,7 @@ Questo ha conseguenze dirette sulla progettazione:
 
 Il comportamento effettivo dipende da contenuto, firmware e implementazione. Il valore pubblicato è utile per pianificare, ma non garantisce il tempo totale di aggiornamento dell'applicazione.
 
-Se sono più importanti gli aggiornamenti rapidi e la leggibilità monocromatica, valuta il [reTerminal E1001](/products/seeed-reterminal-e1001/). Se il progetto richiede una superficie a colori più grande, confronta il [reTerminal E1004](/products/seeed-reterminal-e1004/).
+Se sono più importanti gli aggiornamenti rapidi e la leggibilità monocromatica, valuta il [reTerminal E1001](/it/products/seeed-reterminal-e1001/). Se il progetto richiede una superficie a colori più grande, confronta il [reTerminal E1004](/products/seeed-reterminal-e1004/).
 
 ## Configurazione ESPHome per E1002
 
@@ -172,7 +172,7 @@ Consulta la pagina ufficiale Seeed Studio per verificare prezzo aggiornato, disp
 
 ## Scopri gli altri modelli reTerminal E Series
 
-- [reTerminal E1001](/products/seeed-reterminal-e1001/) — ePaper monocromatico da 7,5 pollici con refresh parziale.
+- [reTerminal E1001](/it/products/seeed-reterminal-e1001/) — ePaper monocromatico da 7,5 pollici con refresh parziale.
 - [reTerminal E1003](/products/seeed-reterminal-e1003/) — ePaper monocromatico da 10,3 pollici con touchscreen capacitivo.
 - [reTerminal E1004](/products/seeed-reterminal-e1004/) — ePaper Spectra 6 a colori da 13,3 pollici.
 
