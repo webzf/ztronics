@@ -1,6 +1,9 @@
 ---
 layout: product
 internal_links: true
+page_id: product-seeed-reterminal-e1002
+translation_id: seeed-reterminal-e1002
+available_languages: [en, it, nl, pl, pt]
 title: "Seeed Studio reTerminal E1002 7.3-inch Full-Color ePaper Display"
 product_verdict: "A compact full-color ePaper terminal for artwork, notices and dashboards that change occasionally. Spectra 6 color is its main attraction, but full-screen-only refresh and the lack of touch input make it less suitable for interactive or frequently updated dashboards."
 editorial_review:
