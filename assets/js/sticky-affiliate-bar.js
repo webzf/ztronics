@@ -15,11 +15,18 @@
     var scrollThreshold = 100;
     var scheduled = false;
     var lastVisible = null;
+    var footerVisible = false;
 
-    function isFooterVisible() {
-      if (!footer) return false;
-      var rect = footer.getBoundingClientRect();
-      return rect.top < window.innerHeight && rect.bottom > 0;
+    // Track footer visibility asynchronously instead of measuring its geometry
+    // on every scroll frame. This avoids repeated layout reads on mobile.
+    if (footer && 'IntersectionObserver' in window) {
+      var footerObserver = new IntersectionObserver(function (entries) {
+        footerVisible = entries.some(function (entry) {
+          return entry.isIntersecting;
+        });
+        scheduleUpdate();
+      });
+      footerObserver.observe(footer);
     }
 
     function updateVisibility() {
@@ -28,7 +35,7 @@
       var scrollPosition = window.scrollY || window.pageYOffset || 0;
       var shouldShow = mobileQuery.matches &&
         scrollPosition > scrollThreshold &&
-        !isFooterVisible();
+        !footerVisible;
 
       if (shouldShow === lastVisible) return;
       lastVisible = shouldShow;
