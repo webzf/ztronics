@@ -7,7 +7,7 @@ internal_links: true
 page_id: product-seeed-reterminal-e1001
 translation_id: seeed-reterminal-e1001
 available_languages: [en, it, nl, pl, pt]
-english_url: /products/seeed-reterminal-e1001/
+english_url: /nl/products/seeed-reterminal-e1001/
 title: "Seeed Studio reTerminal E1001: 7,5-inch monochroom ePaper-scherm"
 product_verdict: "Een praktisch 7,5-inch monochroom ePaper-terminal voor energiezuinige dashboards en informatieborden. De gedeeltelijke verversing is sneller dan bij de E1002 in kleur, maar de vier grijsniveaus en het ontbreken van touch beperken interactief gebruik."
 editorial_review:
@@ -36,7 +36,7 @@ image: "https://files.seeedstudio.com/wiki/reterminal_e10xx/img/24.jpg"
 alt: "Seeed Studio reTerminal E1001 met 7,5-inch monochroom ePaper-scherm"
 excerpt: "Een 7,5-inch monochroom ESP32-S3 ePaper-terminal met vier grijsniveaus en gedeeltelijke verversing voor informatieborden, kalenders en energiezuinige dashboards."
 description: "Een 7,5-inch monochroom ESP32-S3 ePaper-terminal met vier grijsniveaus, gedeeltelijke verversing en laag energieverbruik voor informatiedisplays."
-permalink: /products/seeed-reterminal-e1001/
+permalink: /nl/products/seeed-reterminal-e1001/
 header:
   og_image: "https://files.seeedstudio.com/wiki/reterminal_e10xx/img/24.jpg"
   og_image_alt: "Seeed Studio reTerminal E1001 met 7,5-inch monochroom ePaper-scherm"
@@ -108,7 +108,7 @@ Seeed vermeldt voor de E1001 een indicatieve verversingstijd van ongeveer 2–5 
 
 Dat betekent niet dat elke update precies 2–5 seconden duurt. Het werkelijke gedrag hangt af van de inhoud, firmware, updatemodus en implementatie. Ontwerp de interface voor incidentele statuswijzigingen, niet voor snelle animatie of video.
 
-Kies de E1001 wanneer leesbare monochrome informatie en snellere updates belangrijker zijn dan kleur. Als het project kleurenfoto's of visuele mededelingen nodig heeft en langzamere volledige updates kan verdragen, bekijk dan de [reTerminal E1002](/products/seeed-reterminal-e1002/).
+Kies de E1001 wanneer leesbare monochrome informatie en snellere updates belangrijker zijn dan kleur. Als het project kleurenfoto's of visuele mededelingen nodig heeft en langzamere volledige updates kan verdragen, bekijk dan de [reTerminal E1002](/nl/products/seeed-reterminal-e1002/).
 
 ## ESPHome-configuratie voor de E1001
 
@@ -160,7 +160,7 @@ Controleer de officiële Seeed Studio-vermelding voor de actuele prijs, voorraad
 
 ## Ontdek de andere reTerminal E Series-modellen
 
-- [reTerminal E1002](/products/seeed-reterminal-e1002/) — 7,3-inch Spectra 6-kleurenePaper.
+- [reTerminal E1002](/nl/products/seeed-reterminal-e1002/) — 7,3-inch Spectra 6-kleurenePaper.
 - [reTerminal E1003](/products/seeed-reterminal-e1003/) — 10,3-inch monochroom ePaper met capacitief touchscreen.
 - [reTerminal E1004](/products/seeed-reterminal-e1004/) — 13,3-inch Spectra 6-kleurenePaper.
 
