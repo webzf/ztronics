@@ -6,7 +6,7 @@ toc_label: Inhoud
 internal_links: true
 page_id: product-seeed-reterminal-e1003
 translation_id: seeed-reterminal-e1003
-available_languages: [en, it, nl, pl, pt]
+available_languages: [en, de, es, fr, it, nl, pl, pt]
 english_url: /products/seeed-reterminal-e1003/
 title: "Seeed Studio reTerminal E1003: 10,3-inch ePaper-touchscreen"
 product_verdict: "Het meest interactieve model uit de E-serie: een hoogwaardig 10,3-inch monochroom ePaper-scherm met touchscreen, 16 grijsniveaus en gedeeltelijke verversing. Zeer geschikt voor Home Assistant-bedieningspanelen, mits je rekening houdt met ePaper-verversing en de ESPHome-driververeisten."
