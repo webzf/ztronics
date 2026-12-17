@@ -10,7 +10,7 @@ internal_links: true
 excerpt: "Compare all four Seeed reTerminal E Series ePaper displays: E1001, E1002, E1003 and E1004. Check screen size, color, touch, refresh speed, battery and software compatibility."
 show_date: false
 read_time: false
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-17
 header:
   overlay_image: /assets/images/header3.webp
   overlay_filter: 0.5
@@ -35,7 +35,11 @@ sidebar:
 toc_label: "Contents"
 related: true
 related_posts:
+  - /products/seeed-reterminal-e1001/
+  - /products/seeed-reterminal-e1002/
+  - /products/seeed-reterminal-e1003/
   - /products/seeed-reterminal-e1004/
+  - /reterminal-e1003-home-assistant-esphome-dashboard/
 seo_title: "Seeed reTerminal E1001 vs E1002 vs E1003 vs E1004 (2026)"
 seo_description: "Compare Seeed reTerminal E1001, E1002, E1003 and E1004: ePaper size, color, touch, refresh time, battery life, ESPHome and Home Assistant support."
 ---
@@ -103,7 +107,16 @@ The main decision is not simply which model has the biggest screen. You also nee
 
 This guide compares the **reTerminal E1001, E1002, E1003 and E1004** using Seeed Studio's published specifications and documentation.
 
-<small>**Updated: 2 December 2026.** Seeed Studio's published MSRPs are shown in US dollars (USD).</small>
+## Which reTerminal E Series should you choose?
+
+- **E1001:** choose it for a compact monochrome information board with partial refresh and no touchscreen.
+- **E1002:** choose it for a compact Spectra 6 color display when content changes infrequently.
+- **E1003:** choose it when you need the family's only capacitive touchscreen, high-resolution monochrome output and partial refresh.
+- **E1004:** choose it for the largest full-color ePaper panel, photo frames and visual information boards that can tolerate full-screen updates.
+
+Open the individual [E1001](/products/seeed-reterminal-e1001/), [E1002](/products/seeed-reterminal-e1002/), [E1003](/products/seeed-reterminal-e1003/) or [E1004](/products/seeed-reterminal-e1004/) product page for model-specific details, limitations and purchase information.
+
+<small>**Updated: 17 December 2026.** Seeed Studio's published MSRPs are shown in US dollars (USD).</small>
 
 <div class="seeed-series-quick-buy">
   <a class="btn btn--primary" href="/products/seeed-reterminal-e1001/">View E1001 product</a>
@@ -193,6 +206,8 @@ Unlike the color models, the E1003 supports partial refresh. Seeed lists a refre
 - 3000 mAh battery; manufacturer estimate of up to 6 months
 
 Seeed's comparison notes that capacitive touch support in SenseCraft HMI requires version 1.1.2 or later. Check the current software documentation for the exact feature support in the firmware you intend to use.
+
+**ESPHome version note:** the E1003 display driver requires ESPHome 2026.7.0 or later. Our complete [Home Assistant touchscreen dashboard tutorial](/reterminal-e1003-home-assistant-esphome-dashboard/) uses encrypted OTA and therefore requires ESPHome 2026.9.0 or later.
 
 **Choose the E1003 if:** you want a large, high-resolution monochrome display with direct touch interaction and faster partial updates.
 
