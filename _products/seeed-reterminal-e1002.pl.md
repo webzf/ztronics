@@ -36,7 +36,7 @@ image: "https://files.seeedstudio.com/wiki/reterminal_e10xx/img/25.jpg"
 alt: "Seeed Studio reTerminal E1002 z 7,3-calowym kolorowym wyświetlaczem ePaper"
 excerpt: "7,3-calowy kolorowy terminal ePaper ESP32-S3 z technologią Spectra 6 do ramek cyfrowych, komunikatów wizualnych i pulpitów aktualizowanych okazjonalnie."
 description: "7,3-calowy kolorowy terminal ePaper Spectra 6 z ESP32-S3 do ramek na zdjęcia, komunikatów i pulpitów z rzadkimi aktualizacjami."
-permalink: /pl/products/seeed-reterminal-e1002/
+permalink: /products/seeed-reterminal-e1002/
 header:
   og_image: "https://files.seeedstudio.com/wiki/reterminal_e10xx/img/25.jpg"
   og_image_alt: "Seeed Studio reTerminal E1002 z 7,3-calowym kolorowym wyświetlaczem ePaper"
