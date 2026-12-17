@@ -6,7 +6,7 @@ toc_label: Índice
 internal_links: true
 page_id: product-seeed-reterminal-e1004
 translation_id: seeed-reterminal-e1004
-available_languages: [en, it, nl, pl, pt]
+available_languages: [en, de, es, fr, it, nl, pl, pt]
 english_url: /products/seeed-reterminal-e1004/
 title: "Seeed Studio reTerminal E1004: ePaper Spectra 6 a cores de 13,3 polegadas"
 product_verdict: "Um terminal ePaper a cores ESP32-S3 de 13,3 polegadas para molduras digitais, avisos e dashboards atualizados ocasionalmente. O Spectra 6 e a bateria de 5000 mAh são apelativos, mas a ausência de toque capacitivo e de atualização parcial fazem dele um ecrã especializado, não um painel de controlo reativo."
