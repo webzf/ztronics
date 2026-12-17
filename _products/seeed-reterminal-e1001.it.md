@@ -36,7 +36,7 @@ image: "https://files.seeedstudio.com/wiki/reterminal_e10xx/img/24.jpg"
 alt: "Seeed Studio reTerminal E1001 con display ePaper monocromatico da 7,5 pollici"
 excerpt: "Terminale ePaper monocromatico ESP32-S3 da 7,5 pollici, con quattro livelli di grigio e refresh parziale per pannelli informativi, calendari e dashboard a basso consumo."
 description: "Terminale ePaper monocromatico ESP32-S3 da 7,5 pollici, con quattro livelli di grigio, refresh parziale e funzionamento a basso consumo per display informativi."
-permalink: /it/products/seeed-reterminal-e1001/
+permalink: /products/seeed-reterminal-e1001/
 header:
   og_image: "https://files.seeedstudio.com/wiki/reterminal_e10xx/img/24.jpg"
   og_image_alt: "Seeed Studio reTerminal E1001 con display ePaper monocromatico da 7,5 pollici"
