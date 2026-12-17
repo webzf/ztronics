@@ -28,7 +28,7 @@ editorial_review:
     - "La actualización de ePaper es más lenta que en pantallas táctiles LCD o AMOLED convencionales"
     - "El controlador de pantalla requiere ESPHome 2026.7.0 o posterior"
     - "La autonomía anunciada de hasta seis meses depende de las actualizaciones, el Wi-Fi y el firmware"
-seo_title: "Seeed reTerminal E1003: ePaper táctico de 10,3 pulgadas y ESPHome"
+seo_title: "Seeed reTerminal E1003: ePaper táctil de 10,3 pulgadas y ESPHome"
 seo_description: "Conoce la pantalla táctil ePaper monocromática reTerminal E1003 de 10,3 pulgadas, sus 16 niveles de gris, actualización parcial y requisitos ESPHome."
 product_id: seeed-reterminal-e1003
 category: Displays
