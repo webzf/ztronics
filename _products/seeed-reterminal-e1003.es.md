@@ -92,7 +92,7 @@ A diferencia de los modelos en color E1002 y E1004, el E1003 admite actualizaci�
 
 Esta cifra no equivale al tiempo de respuesta de una pantalla LCD convencional. El tiempo visible depende de la forma de onda seleccionada, el contenido, el firmware y el área que se actualiza. Conviene diseñar la interfaz para cambios deliberados, no para animaciones o información que varía continuamente.
 
-Los 16 niveles de gris ofrecen más detalle tonal que los cuatro niveles del E1001, aunque la pantalla sigue siendo monocromática. Si necesitas color, compara el [reTerminal E1002](/es/products/seeed-reterminal-e1002/) y el [reTerminal E1004](/es/products/seeed-reterminal-e1004/).
+Los 16 niveles de gris ofrecen más detalle tonal que los cuatro niveles del E1001, aunque la pantalla sigue siendo monocromática. Si necesitas color, compara el [reTerminal E1002](/products/seeed-reterminal-e1002/) y el [reTerminal E1004](/es/products/seeed-reterminal-e1004/).
 
 ## Compatibilidad con ESPHome y Home Assistant
 
@@ -114,7 +114,7 @@ Tenemos una guía independiente de configuración que crea un panel para una hab
 
 La guía incluye una configuración YAML completa, versiones necesarias de ESPHome, asignación de entidades, comprobaciones de coordenadas táctiles, programación de actualizaciones y resolución de problemas. La configuración se compiló correctamente, pero no se ha instalado ni verificado en un E1003 físico. Por tanto, las coordenadas táctiles y el comportamiento en funcionamiento deben comprobarse en el dispositivo real.
 
-Continúa con la [guía del panel táctil Home Assistant para reTerminal E1003](/es/reterminal-e1003-home-assistant-esphome-dashboard/).
+Continúa con la [guía del panel táctil Home Assistant para reTerminal E1003](/reterminal-e1003-home-assistant-esphome-dashboard/).
 
 El YAML completo del tutorial requiere una versión mínima superior a la del controlador por sí solo: **ESPHome 2026.9.0 o posterior**, debido a la compatibilidad con OTA cifrado. El controlador requiere como mínimo 2026.7.0.
 
@@ -138,7 +138,7 @@ Elige otro modelo si tus prioridades son diferentes:
 - **E1002:** pantalla compacta Spectra 6 en color para contenido que cambia poco.
 - **E1004:** pantalla ePaper en color mucho mayor, sin tacto capacitivo.
 
-Consulta la [comparativa Embedded Nerd de reTerminal E Series](/es/seeed-reterminal-e-series-comparison/) para comparar tamaño, color, tacto, actualización, batería y compatibilidad de software.
+Consulta la [comparativa Embedded Nerd de reTerminal E Series](/seeed-reterminal-e-series-comparison/) para comparar tamaño, color, tacto, actualización, batería y compatibilidad de software.
 
 ## Dónde comprar
 
@@ -150,8 +150,8 @@ Este es un enlace de afiliado. Embedded Nerd puede recibir una comisión por com
 
 ## Otros modelos reTerminal E Series
 
-- [reTerminal E1001](/es/products/seeed-reterminal-e1001/) — ePaper monocromático de 7,5 pulgadas con actualización parcial.
-- [reTerminal E1002](/es/products/seeed-reterminal-e1002/) — ePaper Spectra 6 en color de 7,3 pulgadas.
+- [reTerminal E1001](/products/seeed-reterminal-e1001/) — ePaper monocromático de 7,5 pulgadas con actualización parcial.
+- [reTerminal E1002](/products/seeed-reterminal-e1002/) — ePaper Spectra 6 en color de 7,3 pulgadas.
 - [reTerminal E1004](/es/products/seeed-reterminal-e1004/) — ePaper Spectra 6 en color de 13,3 pulgadas.
 
-Consulta la [comparativa completa de reTerminal E Series](/es/seeed-reterminal-e-series-comparison/) para elegir el modelo más adecuado.
+Consulta la [comparativa completa de reTerminal E Series](/seeed-reterminal-e-series-comparison/) para elegir el modelo más adecuado.
