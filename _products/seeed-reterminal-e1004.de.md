@@ -102,6 +102,11 @@ Anders als ein LCD- oder AMOLED-Display benötigt ePaper nur dann Energie, wenn 
   <figcaption>Produktfoto des reTerminal E1004. Bild: <a href="https://wiki.seeedstudio.com/getting_started_with_reterminal_e1004/" rel="nofollow">Seeed-Studio-Dokumentation</a>.</figcaption>
 </figure>
 
+<figure>
+  <img src="https://files.seeedstudio.com/wiki/reterminal_e10xx/img/e1004/mainpic2.jpeg" alt="Seeed Studio reTerminal E1004 mit 13,3-Zoll-Farb-ePaper als digitaler Bilderrahmen" loading="lazy" decoding="async" style="width: 100%; max-width: 800px; height: auto;">
+  <figcaption>Foto del producto reTerminal E1004. Imagen: <a href="https://wiki.seeedstudio.com/getting_started_with_reterminal_e1004/" rel="nofollow">Seeed Studio</a>.</figcaption>
+</figure>
+
 ## Lohnt sich das reTerminal E1004?
 
 Der E1004 ist interessant, wenn Displaygröße und vollfarbiges ePaper wichtiger sind als schnelle Interaktion. Das 13,3-Zoll-Panel mit 1200 × 1600 Pixeln und der 5000-mAh-Akku machen ihn zum größten Farbmodell der reTerminal E Series.
@@ -139,6 +144,11 @@ Das große Hochformat eignet sich besonders für Kunstwerke, Menüs, Kalender, R
 Die Aktualisierung sollte das Projektdesign bestimmen. Verwende den E1004 für Informationen, die sich alle paar Minuten oder Stunden ändern, nicht für Animationen, laufende Diagramme oder Bedienelemente mit sofortigem visuellem Feedback.
 
 ## ESP32-S3-Hardware und Konnektivität
+
+<figure>
+  <img src="https://files.seeedstudio.com/wiki/reterminal_e10xx/img/209.png" alt="Beschriftete Hardwareübersicht des Seeed reTerminal E1004 mit Display, Tasten, USB-C, Status-LEDs, Erweiterungsanschluss und Befestigungspunkten" loading="lazy" decoding="async" style="width: 100%; max-width: 900px; height: auto;">
+  <figcaption>Disposición del hardware y controles físicos. Image: <a href="https://wiki.seeedstudio.com/getting_started_with_reterminal_e1004/" rel="nofollow">Seeed Studio documentation</a>.</figcaption>
+</figure>
 
 <figure>
   <img src="https://files.seeedstudio.com/wiki/reterminal_e10xx/img/209.png" alt="Beschriftete Hardwareübersicht des Seeed reTerminal E1004 mit Display, Tasten, USB-C, Status-LEDs, Erweiterungsanschluss und Befestigungspunkten" loading="lazy" decoding="async" style="width: 100%; max-width: 900px; height: auto;">
@@ -223,6 +233,6 @@ Nicht für Dashboards mit häufigen visuellen Änderungen. Die vollständige Akt
 
 Der E1004 ist eines von vier Geräten der reTerminal E Series. E1001 und E1003 verwenden monochrome Panels mit Teilaktualisierung; E1002 und E1004 verwenden Spectra-6-Farbpanels mit langsameren vollständigen Aktualisierungen.
 
-Siehe die [offizielle Dokumentation zur reTerminal E Series](https://wiki.seeedstudio.com/reterminal_e10xx_main_page/) für die aktuelle Modellübersicht. Der [Embedded-Nerd-Vergleich aller vier Modelle](/de/seeed-reterminal-e-series-comparison/) stellt Displaygröße, Farbe, Touch, Aktualisierung, Akkulaufzeit und Softwarekompatibilität gegenüber.
+Siehe die [offizielle Dokumentation zur reTerminal E Series](https://wiki.seeedstudio.com/reterminal_e10xx_main_page/) für die aktuelle Modellübersicht. Der [Embedded-Nerd-Vergleich aller vier Modelle](/seeed-reterminal-e-series-comparison/) stellt Displaygröße, Farbe, Touch, Aktualisierung, Akkulaufzeit und Softwarekompatibilität gegenüber.
 
-Weitere Modelle: [reTerminal E1001](/de/products/seeed-reterminal-e1001/) · [reTerminal E1002](/de/products/seeed-reterminal-e1002/) · [reTerminal E1003](/de/products/seeed-reterminal-e1003/).
+Weitere Modelle: [reTerminal E1001](/products/seeed-reterminal-e1001/) · [reTerminal E1002](/products/seeed-reterminal-e1002/) · [reTerminal E1003](/de/products/seeed-reterminal-e1003/).
