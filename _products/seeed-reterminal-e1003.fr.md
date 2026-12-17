@@ -92,7 +92,7 @@ Contrairement aux E1002 et E1004 couleur, le E1003 prend en charge le rafraîchi
 
 Ce chiffre ne correspond pas au temps de réponse d’un écran LCD classique. Le temps d’affichage réel dépend de la forme d’onde, du contenu, du firmware et de la surface rafraîchie. Il vaut donc mieux concevoir l’interface pour des mises à jour ponctuelles plutôt que pour des animations ou des changements continus.
 
-Les 16 niveaux de gris apportent davantage de nuances que les quatre niveaux du E1001, mais l’écran reste monochrome. Si la couleur est essentielle, comparez le [reTerminal E1002](/fr/products/seeed-reterminal-e1002/) et le [reTerminal E1004](/fr/products/seeed-reterminal-e1004/).
+Les 16 niveaux de gris apportent davantage de nuances que les quatre niveaux du E1001, mais l’écran reste monochrome. Si la couleur est essentielle, comparez le [reTerminal E1002](/products/seeed-reterminal-e1002/) et le [reTerminal E1004](/fr/products/seeed-reterminal-e1004/).
 
 ## Compatibilité ESPHome et Home Assistant
 
@@ -114,7 +114,7 @@ Nous proposons un guide de configuration distinct pour créer un tableau de bord
 
 Le guide comprend une configuration YAML complète, les versions ESPHome requises, l’association des entités, la vérification des coordonnées tactiles, la planification des rafraîchissements et le dépannage. La configuration a été compilée avec succès, mais elle n’a pas été installée ni vérifiée sur un E1003 physique. Les coordonnées tactiles et le comportement en fonctionnement doivent donc être contrôlés sur l’appareil réel.
 
-Consultez le [guide du tableau de bord tactile Home Assistant pour reTerminal E1003](/fr/reterminal-e1003-home-assistant-esphome-dashboard/).
+Consultez le [guide du tableau de bord tactile Home Assistant pour reTerminal E1003](/reterminal-e1003-home-assistant-esphome-dashboard/).
 
 Le YAML complet du tutoriel nécessite une version minimale supérieure à celle du seul pilote d’affichage : **ESPHome 2026.9.0 ou ultérieur**, en raison de la prise en charge de l’OTA chiffré. Le pilote seul nécessite au minimum la version 2026.7.0.
 
@@ -138,7 +138,7 @@ Choisissez un autre modèle si vos priorités sont différentes :
 - **E1002 :** écran couleur Spectra 6 compact pour les contenus qui changent peu souvent.
 - **E1004 :** écran ePaper couleur beaucoup plus grand, sans tactile capacitif.
 
-Consultez le [comparatif Embedded Nerd de la reTerminal E Series](/fr/seeed-reterminal-e-series-comparison/) pour comparer la taille, la couleur, le tactile, le rafraîchissement, la batterie et la compatibilité logicielle.
+Consultez le [comparatif Embedded Nerd de la reTerminal E Series](/seeed-reterminal-e-series-comparison/) pour comparer la taille, la couleur, le tactile, le rafraîchissement, la batterie et la compatibilité logicielle.
 
 ## Où acheter
 
@@ -150,8 +150,8 @@ Ce lien est affilié. Embedded Nerd peut percevoir une commission sur les achats
 
 ## Découvrir les autres modèles reTerminal E Series
 
-- [reTerminal E1001](/fr/products/seeed-reterminal-e1001/) — ePaper monochrome de 7,5 pouces avec rafraîchissement partiel.
-- [reTerminal E1002](/fr/products/seeed-reterminal-e1002/) — ePaper couleur Spectra 6 de 7,3 pouces.
+- [reTerminal E1001](/products/seeed-reterminal-e1001/) — ePaper monochrome de 7,5 pouces avec rafraîchissement partiel.
+- [reTerminal E1002](/products/seeed-reterminal-e1002/) — ePaper couleur Spectra 6 de 7,3 pouces.
 - [reTerminal E1004](/fr/products/seeed-reterminal-e1004/) — ePaper couleur Spectra 6 de 13,3 pouces.
 
-Consultez le [comparatif complet reTerminal E Series](/fr/seeed-reterminal-e-series-comparison/) pour choisir le modèle adapté à votre projet.
+Consultez le [comparatif complet reTerminal E Series](/seeed-reterminal-e-series-comparison/) pour choisir le modèle adapté à votre projet.
