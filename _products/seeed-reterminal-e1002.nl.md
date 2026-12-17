@@ -36,7 +36,7 @@ image: "https://files.seeedstudio.com/wiki/reterminal_e10xx/img/25.jpg"
 alt: "Seeed Studio reTerminal E1002 met 7,3-inch kleurenePaper-scherm"
 excerpt: "Een 7,3-inch ESP32-S3 ePaper-terminal met Spectra 6-kleur voor digitale fotolijsten, visuele mededelingen en dashboards die af en toe worden bijgewerkt."
 description: "Een 7,3-inch Spectra 6-kleurenePaper-terminal met ESP32-S3 voor fotolijsten, mededelingen en dashboards met weinig updates."
-permalink: /nl/products/seeed-reterminal-e1002/
+permalink: /products/seeed-reterminal-e1002/
 header:
   og_image: "https://files.seeedstudio.com/wiki/reterminal_e10xx/img/25.jpg"
   og_image_alt: "Seeed Studio reTerminal E1002 met 7,3-inch kleurenePaper-scherm"

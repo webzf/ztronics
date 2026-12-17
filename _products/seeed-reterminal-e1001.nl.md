@@ -36,7 +36,7 @@ image: "https://files.seeedstudio.com/wiki/reterminal_e10xx/img/24.jpg"
 alt: "Seeed Studio reTerminal E1001 met 7,5-inch monochroom ePaper-scherm"
 excerpt: "Een 7,5-inch monochroom ESP32-S3 ePaper-terminal met vier grijsniveaus en gedeeltelijke verversing voor informatieborden, kalenders en energiezuinige dashboards."
 description: "Een 7,5-inch monochroom ESP32-S3 ePaper-terminal met vier grijsniveaus, gedeeltelijke verversing en laag energieverbruik voor informatiedisplays."
-permalink: /nl/products/seeed-reterminal-e1001/
+permalink: /products/seeed-reterminal-e1001/
 header:
   og_image: "https://files.seeedstudio.com/wiki/reterminal_e10xx/img/24.jpg"
   og_image_alt: "Seeed Studio reTerminal E1001 met 7,5-inch monochroom ePaper-scherm"

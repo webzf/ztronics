@@ -36,7 +36,7 @@ image: "https://files.seeedstudio.com/wiki/reterminal_e10xx/img/25.jpg"
 alt: "Seeed Studio reTerminal E1002 con display ePaper a colori da 7,3 pollici"
 excerpt: "Terminale ePaper ESP32-S3 da 7,3 pollici con colori Spectra 6 per cornici fotografiche, avvisi visuali e dashboard aggiornate occasionalmente."
 description: "Terminale ePaper ESP32-S3 a colori Spectra 6 da 7,3 pollici, pensato per cornici fotografiche, avvisi e dashboard con aggiornamenti poco frequenti."
-permalink: /it/products/seeed-reterminal-e1002/
+permalink: /products/seeed-reterminal-e1002/
 header:
   og_image: "https://files.seeedstudio.com/wiki/reterminal_e10xx/img/25.jpg"
   og_image_alt: "Seeed Studio reTerminal E1002 con display ePaper a colori da 7,3 pollici"
