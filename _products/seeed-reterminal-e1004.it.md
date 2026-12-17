@@ -108,74 +108,105 @@ related:
 ---
 Il **Seeed Studio reTerminal E1004** è un terminale ePaper a colori da 13,3 pollici basato su ESP32-S3. Il grande pannello E Ink Spectra 6 è pensato per informazioni che possono restare sullo schermo a lungo: cornici fotografiche digitali, dashboard domestiche, programmi, avvisi e pannelli di stato visuali.
 
-A differenza di un LCD o AMOLED, l'ePaper consuma energia soprattutto quando cambia il contenuto visualizzato. Questo rende l'E1004 interessante per display informativi sempre visibili, soprattutto con la batteria integrata. Il compromesso è la velocità: le indicazioni pubblicate variano da circa 20 a 40 secondi per un refresh completo. Non è quindi un touchscreen in tempo reale.
+A differenza di un pannello LCD o AMOLED, l'ePaper consuma energia soprattutto quando cambia il contenuto visualizzato. Questo rende l'E1004 interessante per display informativi sempre visibili, soprattutto quando funziona con la batteria integrata. Il compromesso è la velocità di refresh: le indicazioni pubblicate variano in base alla fonte. La panoramica Seeed della serie indica circa 20 secondi, mentre il cookbook Arduino riporta un intervallo di 25–40 secondi per i pannelli a sei colori. L'E1004 non supporta il refresh parziale e non è un touchscreen tradizionale in tempo reale.
 
-## Il reTerminal E1004 vale la pena?
+<figure>
+  <img src="https://files.seeedstudio.com/wiki/reterminal_e10xx/img/e1004/mainpic2.jpeg" alt="Seeed Studio reTerminal E1004 con display ePaper a colori da 13,3 pollici, mostrato come cornice digitale completa" loading="lazy" decoding="async" style="width: 100%; max-width: 800px; height: auto;">
+  <figcaption>Fotografia del prodotto reTerminal E1004. Immagine: <a href="https://wiki.seeedstudio.com/getting_started_with_reterminal_e1004/" rel="nofollow">documentazione Seeed Studio</a>.</figcaption>
+</figure>
 
-L'E1004 è interessante quando le dimensioni dello schermo e l'ePaper a colori contano più della velocità di interazione. Il pannello da 13,3 pollici, la risoluzione 1200 × 1600 e la batteria da 5000 mAh lo rendono il modello a colori più grande della serie reTerminal E.
+## Il reTerminal E1004 merita di essere preso in considerazione?
 
-I limiti sono altrettanto importanti delle specifiche principali: non dispone di touchscreen capacitivo, non supporta il refresh parziale e richiede un aggiornamento dell'intero schermo. Le indicazioni pubblicate variano da circa 20 a 40 secondi, a seconda della documentazione e della modalità. È più adatto a cornici fotografiche, calendari, avvisi e dashboard aggiornate occasionalmente che a interfacce che cambiano continuamente.
+L'E1004 è interessante quando le dimensioni dello schermo e l'ePaper a colori contano più della velocità di interazione. Il pannello da 13,3 pollici, la risoluzione 1200 × 1600 e la batteria da 5000 mAh lo rendono il modello a colori più grande e completo della serie Seeed reTerminal E.
+
+I limiti principali sono importanti quanto le specifiche: l'E1004 non dispone di touchscreen capacitivo, non supporta il refresh parziale e richiede l'aggiornamento dell'intero schermo. Le indicazioni pubblicate parlano di circa 20–40 secondi, a seconda della fonte e della modalità di refresh. È quindi più adatto a cornici fotografiche, calendari, avvisi e dashboard aggiornate occasionalmente che a interfacce che cambiano continuamente.
+
+## Specifiche principali
+
+| Specifica | reTerminal E1004 |
+|---|---|
+| Processore | ESP32-S3 con 8 MB PSRAM |
+| Display | ePaper E Ink Spectra 6 a colori da 13,3 pollici |
+| Risoluzione | 1200 × 1600 |
+| Tempo di refresh | Circa 20–40 secondi (i valori pubblicati variano) |
+| Refresh parziale | Non supportato |
+| Touchscreen | No |
+| Controlli | Pulsanti touch fisici |
+| Flash | 32 MB |
+| microSD | Fino a 32 GB; scheda da 16 GB inclusa |
+| Wireless | Wi-Fi 2,4 GHz e Bluetooth 5.0 |
+| Sensori | Temperatura e umidità |
+| Batteria | 5000 mAh |
+| Autonomia | Fino a 6 mesi, secondo Seeed |
+| Alimentazione | USB-C, 5 V / 1 A |
+| Dimensioni | 376 × 311 × 40 mm |
+
+Le specifiche e i dati sull'autonomia si basano sulla documentazione pubblicata da Seeed Studio. La durata della batteria dipende dalla frequenza di refresh, dall'attività wireless, dal firmware e dalle condizioni operative; il valore di sei mesi va considerato una stima del produttore, non una misurazione indipendente.
 
 ## Display E Ink Spectra 6 a colori da 13,3 pollici
 
-Il pannello E Ink Spectra 6 da 13,3 pollici offre una risoluzione di 1200 × 1600 pixel. Può mostrare immagini a colori e dashboard mantenendo l'aspetto simile alla carta e il basso consumo tipici dell'ePaper.
+L'E1004 utilizza un pannello E Ink Spectra 6 da 13,3 pollici con risoluzione di 1200 × 1600 pixel. Può mostrare immagini a colori e dashboard mantenendo l'aspetto simile alla carta e il basso consumo tipici dell'ePaper.
 
-Il grande formato verticale è utile per opere grafiche, menu, calendari, informazioni sulle stanze e dashboard visuali. Non è progettato per sostituire un'interfaccia LCD veloce. Il refresh completo richiede indicativamente 20–40 secondi: usa l'E1004 per contenuti che cambiano ogni pochi minuti o ore, non per widget animati, grafici a scorrimento o controlli che richiedono feedback immediato.
+Il grande pannello verticale è particolarmente utile per opere grafiche, menu, calendari, informazioni sulle stanze e dashboard visuali. Non è progettato per sostituire un'interfaccia LCD veloce: il confronto Seeed della serie E indica un refresh completo di circa 20 secondi e l'assenza del refresh parziale. Il cookbook Arduino riporta un intervallo più ampio, 25–40 secondi, per i refresh completi dei pannelli a sei colori. Considera questi valori come indicazioni operative approssimative, non come tempi di aggiornamento garantiti.
 
-## Hardware ESP32-S3, connettività ed espansione
+Questo comportamento deve influenzare la progettazione del progetto. Usa l'E1004 per informazioni che cambiano ogni pochi minuti o ore, non per widget animati rapidamente, grafici a scorrimento o controlli che richiedono un feedback visivo immediato.
 
-Il terminale è basato su ESP32-S3 con 8 MB PSRAM e 32 MB Flash. Integra Wi-Fi a 2,4 GHz, Bluetooth 5.0, sensori di temperatura e umidità, buzzer e slot microSD.
+## Hardware ESP32-S3 e connettività
 
-Seeed indica il supporto per schede microSD fino a 32 GB e include una scheda da 16 GB. L'alimentazione avviene tramite USB-C a 5 V / 1 A; la batteria integrata da 5000 mAh è destinata all'uso a basso consumo.
+<figure>
+  <img src="https://files.seeedstudio.com/wiki/reterminal_e10xx/img/209.png" alt="Panoramica annotata dell'hardware Seeed reTerminal E1004 con display, pulsanti, porta USB-C, LED di stato, connettore di espansione e punti di fissaggio" loading="lazy" decoding="async" style="width: 100%; max-width: 900px; height: auto;">
+  <figcaption>Disposizione hardware e controlli fisici. Immagine: <a href="https://wiki.seeedstudio.com/getting_started_with_reterminal_e1004/" rel="nofollow">documentazione Seeed Studio</a>.</figcaption>
+</figure>
+
+Il terminale è basato su ESP32-S3 con 8 MB di PSRAM e 32 MB di Flash. Integra Wi-Fi a 2,4 GHz, Bluetooth 5.0, sensori di temperatura e umidità, un buzzer e uno slot per schede microSD.
+
+Seeed indica il supporto per schede microSD fino a 32 GB e include una scheda da 16 GB con l'E1004. Il dispositivo può essere alimentato tramite USB-C a 5 V / 1 A, mentre la batteria integrata da 5000 mAh è destinata all'uso a basso consumo.
 
 L'involucro misura 376 × 311 × 40 mm. Si tratta di un terminale completo, non di un semplice pannello ePaper: è più adatto a display da parete, cornici fotografiche e bacheche informative che a installazioni embedded compatte.
 
-## Compatibilità Home Assistant ed ESPHome
+## Compatibilità con Home Assistant ed ESPHome
 
 L'E1004 può essere integrato con Home Assistant tramite ESPHome. Seeed mette a disposizione un cookbook ESPHome per la serie reTerminal E, con esempi per il display e le periferiche integrate.
 
-**Requisito di versione:** il driver display E1004 richiede ESPHome **2026.7.0 o successivo**. Prima del flashing, controlla il cookbook e la configurazione generata: il supporto dei componenti e le opzioni YAML possono cambiare tra le versioni.
+**Requisito di versione importante:** il driver display E1004 richiede ESPHome **2026.7.0 o successivo**. Prima del flashing, controlla il cookbook aggiornato e la configurazione generata, perché il supporto dei componenti e le opzioni YAML possono cambiare tra le versioni di ESPHome.
 
-La documentazione ufficiale include anche esempi Arduino e risorse SenseCraft HMI. SenseCraft HMI è l'opzione no-code per creare e caricare contenuti; Arduino ed ESPHome sono più adatti per sviluppare interfacce personalizzate o integrare il terminale in un sistema esistente.
+La documentazione ufficiale include anche esempi Arduino e informazioni sul supporto di SenseCraft HMI. SenseCraft HMI è l'opzione no-code per creare e caricare contenuti dashboard, mentre Arduino ed ESPHome sono più adatti per sviluppare un'interfaccia personalizzata o integrare il terminale in un sistema esistente.
 
 - [Cookbook ESPHome Seeed Studio](https://wiki.seeedstudio.com/reterminal_e10xx_esphome/)
 - [Cookbook Arduino ePaper Seeed Studio](https://wiki.seeedstudio.com/reterminal_e10xx_with_arduino/)
 - [Documentazione reTerminal E Series](https://wiki.seeedstudio.com/reterminal_e10xx_main_page/)
-- [Hardware supportato da SenseCraft HMI](https://sensecraft-hmi-docs.seeed.cc/en/supported_hardware/)
 
-## Limiti da conoscere prima dell'acquisto
+## Limiti dell'E1004 da conoscere prima dell'acquisto
 
-L'E1004 è un display specializzato. Prima di sceglierlo, considera questi limiti:
+L'E1004 è un display specializzato e i suoi limiti sono importanti nella scelta dell'hardware:
 
-- **Nessun touchscreen capacitivo:** usa pulsanti touch fisici. Se serve un vero touchscreen, valuta E1003.
+- **Nessun touchscreen capacitivo:** l'E1004 utilizza pulsanti touch fisici. Se è essenziale interagire direttamente con lo schermo, valuta E1003.
 - **Nessun refresh parziale:** il pannello a colori richiede un aggiornamento completo.
 - **Aggiornamenti lenti:** le indicazioni pubblicate per il refresh completo variano da circa 20 a 40 secondi.
-- **Non adatto alle animazioni:** dashboard che cambiano rapidamente e contenuti simili a video non sono adatti a questa tecnologia.
-- **Involucro grande:** considera le dimensioni di 376 × 311 mm per montaggio a parete o cornice.
+- **Non adatto alle animazioni:** dashboard che cambiano rapidamente e contenuti simili a video sono poco adatti a questa tecnologia.
+- **Involucro grande:** le dimensioni di 376 × 311 mm devono essere considerate prima di progettare un montaggio a parete o una cornice.
 - **Autonomia variabile:** i sei mesi dichiarati dipendono dall'utilizzo e dal comportamento di refresh.
 
 ## Chi dovrebbe scegliere il reTerminal E1004?
 
 **È adatto a:**
-- Cornici fotografiche digitali e display artistici di grande formato.
-- Dashboard Home Assistant con aggiornamenti poco frequenti.
-- Calendari familiari, avvisi e bacheche informative.
-- Segnaletica per uffici, aule e sale riunioni.
-- Progetti in cui ePaper a colori e basso consumo contano più del touch.
+
+- Cornici fotografiche digitali e display artistici di grande formato
+- Dashboard Home Assistant con aggiornamenti poco frequenti
+- Calendari familiari, avvisi e bacheche informative
+- Segnaletica per uffici, aule e sale riunioni
+- Progetti in cui ePaper a colori e basso consumo contano più dell'interazione touch
 
 **Valuta un altro modello se:**
+
 - Ti serve un touchscreen: E1003 offre un display monocromatico capacitivo da 10,3 pollici.
-- Ti serve un refresh parziale più rapido: E1001 ed E1003 sono monocromatici e supportano il refresh parziale.
+- Ti serve un refresh parziale più rapido: E1001 ed E1003 sono modelli monocromatici con supporto al refresh parziale.
 - Vuoi il colore in un formato più compatto: confronta E1002 da 7,3 pollici.
-- Vuoi un'interfaccia reattiva: un display LCD o AMOLED per ESP32 è una scelta migliore.
-
-## Autonomia della batteria
-
-La batteria integrata ha una capacità di 5000 mAh. Seeed dichiara un'autonomia fino a sei mesi, ma si tratta di una stima del produttore, non di una garanzia. Frequenza di refresh, attività wireless, firmware e condizioni operative influiscono sul consumo reale. Pianifica in base al numero di aggiornamenti previsto, non solo al valore massimo dichiarato.
+- Vuoi un'interfaccia reattiva: un display LCD o AMOLED tradizionale per ESP32 è una scelta migliore.
 
 ## Dove acquistare il Seeed reTerminal E1004
 
-La pagina ufficiale Seeed Studio è il riferimento per questo prodotto. Verifica prezzo, disponibilità, destinazione di spedizione e contenuto della confezione prima dell'ordine.
+Il negozio ufficiale Seeed Studio è il riferimento per l'acquisto di questo prodotto. Prima dell'ordine, verifica direttamente con Seeed il prezzo aggiornato, la disponibilità, la destinazione di spedizione e il contenuto della confezione.
 
 [Acquista reTerminal E1004 da Seeed Studio](/go/hardware/seeed-reterminal-e1004/)
 
@@ -183,48 +214,38 @@ Questo è un link affiliato. Embedded Nerd può ricevere una commissione sugli a
 
 ## Domande frequenti
 
-**Il reTerminal E1004 ha un touchscreen?**
+### Il reTerminal E1004 ha un touchscreen?
 
-No. Non dispone di touchscreen capacitivo. Usa pulsanti touch fisici per i controlli di base. E1003 è il modello della serie E con touchscreen capacitivo.
+No. L'E1004 non dispone di touchscreen capacitivo. Utilizza pulsanti touch fisici per i controlli di base. Il reTerminal E1003 è il modello della serie E dotato di touchscreen capacitivo.
 
-**Quanto è grande il display?**
+### Quanto è grande il display E1004?
 
-È un pannello E Ink Spectra 6 a colori da 13,3 pollici, con risoluzione 1200 × 1600 pixel.
+È un display ePaper E Ink Spectra 6 a colori da 13,3 pollici, con risoluzione di 1200 × 1600 pixel.
 
-**Quanto tempo richiede il refresh?**
+### Quanto tempo richiede il refresh dell'E1004?
 
-Le indicazioni Seeed variano da circa 20 secondi nella panoramica della serie a 25–40 secondi nel cookbook Arduino per i pannelli a sei colori. E1004 non supporta il refresh parziale.
+Il confronto Seeed indica circa 20 secondi, mentre il cookbook Arduino riporta un intervallo di 25–40 secondi per i pannelli a sei colori. L'E1004 non supporta il refresh parziale.
 
-**Funziona con Home Assistant?**
+### Il reTerminal E1004 funziona con Home Assistant?
 
-Sì, tramite ESPHome. Il driver display E1004 richiede ESPHome 2026.7.0 o successivo.
+Sì. Può essere integrato con Home Assistant tramite ESPHome. Il driver display E1004 richiede ESPHome 2026.7.0 o successivo.
 
-**Supporta Arduino?**
+### Supporta Arduino?
 
 Sì. Seeed fornisce esempi e documentazione Arduino per la serie reTerminal E, incluso E1004.
 
-**Quanto dura la batteria?**
+### Quanto dura la batteria?
 
-Seeed dichiara fino a sei mesi con la batteria da 5000 mAh. L'autonomia effettiva dipende da aggiornamenti, connettività wireless, firmware e condizioni operative.
+Seeed dichiara fino a sei mesi con la batteria integrata da 5000 mAh. L'autonomia effettiva dipende dalla frequenza di refresh, dalla connettività wireless, dal firmware e dalle condizioni operative.
 
-**È adatto a una dashboard in tempo reale?**
+### È adatto a una dashboard in tempo reale?
 
-Non se richiede aggiornamenti visivi frequenti. Il refresh completo richiede circa 20–40 secondi e non è disponibile il refresh parziale. È più adatto a informazioni statiche o che cambiano lentamente.
+Non per dashboard che richiedono aggiornamenti visivi frequenti. Le indicazioni pubblicate parlano di circa 20–40 secondi per il refresh completo e il dispositivo non supporta il refresh parziale. È più adatto a informazioni statiche o che cambiano lentamente.
 
 ## Confronta la serie Seeed reTerminal E
 
-E1004 è uno dei quattro dispositivi della serie. E1001 ed E1003 hanno pannelli monocromatici con refresh parziale; E1002 ed E1004 usano pannelli Spectra 6 a colori con aggiornamento completo più lento.
+L'E1004 è uno dei quattro dispositivi della serie reTerminal E. E1001 ed E1003 utilizzano pannelli monocromatici con refresh parziale, mentre E1002 ed E1004 utilizzano pannelli Spectra 6 a colori con aggiornamenti completi più lenti.
 
-Consulta il [confronto Embedded Nerd di tutti e quattro i modelli reTerminal E Series](/seeed-reterminal-e-series-comparison/) per confrontare dimensioni, colore, touch, refresh, autonomia e compatibilità software.
+Consulta la [documentazione ufficiale reTerminal E Series](https://wiki.seeedstudio.com/reterminal_e10xx_main_page/) per la matrice aggiornata dei modelli. Leggi il [confronto Embedded Nerd di tutti e quattro i modelli reTerminal E Series](/seeed-reterminal-e-series-comparison/) per confrontare dimensioni del display, colori, touch, velocità di refresh, autonomia e compatibilità software.
 
-- [reTerminal E1001](/it/products/seeed-reterminal-e1001/) — ePaper monocromatico da 7,5 pollici con refresh parziale.
-- [reTerminal E1002](/it/products/seeed-reterminal-e1002/) — ePaper Spectra 6 a colori da 7,3 pollici.
-- [reTerminal E1003](/it/products/seeed-reterminal-e1003/) — ePaper monocromatico da 10,3 pollici con touchscreen capacitivo.
-
-## Scopri gli altri modelli reTerminal E Series
-
-- [reTerminal E1001](/it/products/seeed-reterminal-e1001/)
-- [reTerminal E1002](/it/products/seeed-reterminal-e1002/)
-- [reTerminal E1003](/it/products/seeed-reterminal-e1003/)
-
-Consulta il [confronto completo reTerminal E Series](/seeed-reterminal-e-series-comparison/) per scegliere il modello più adatto al tuo progetto.
+Esplora gli altri modelli: [reTerminal E1001](/products/seeed-reterminal-e1001/) · [reTerminal E1002](/products/seeed-reterminal-e1002/) · [reTerminal E1003](/products/seeed-reterminal-e1003/).
