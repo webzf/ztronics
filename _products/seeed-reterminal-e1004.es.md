@@ -104,7 +104,7 @@ A diferencia de una pantalla LCD o AMOLED, ePaper solo necesita energía cuando 
 
 <figure>
   <img src="https://files.seeedstudio.com/wiki/reterminal_e10xx/img/e1004/mainpic2.jpeg" alt="Seeed Studio reTerminal E1004 con pantalla ePaper en color de 13,3 pulgadas como marco digital" loading="lazy" decoding="async" style="width: 100%; max-width: 800px; height: auto;">
-  <figcaption>Foto del producto reTerminal E1004. Imagen: <a href="https://wiki.seeedstudio.com/getting_started_with_reterminal_e1004/" rel="nofollow">Seeed Studio</a>.</figcaption>
+  <figcaption>Fotografía del producto reTerminal E1004. Imagen: <a href="https://wiki.seeedstudio.com/getting_started_with_reterminal_e1004/" rel="nofollow">Seeed Studio</a>.</figcaption>
 </figure>
 
 ## ¿Merece la pena considerar el reTerminal E1004?
