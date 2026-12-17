@@ -104,7 +104,7 @@ Anders als ein LCD- oder AMOLED-Display benötigt ePaper nur dann Energie, wenn 
 
 <figure>
   <img src="https://files.seeedstudio.com/wiki/reterminal_e10xx/img/e1004/mainpic2.jpeg" alt="Seeed Studio reTerminal E1004 mit 13,3-Zoll-Farb-ePaper als digitaler Bilderrahmen" loading="lazy" decoding="async" style="width: 100%; max-width: 800px; height: auto;">
-  <figcaption>Foto del producto reTerminal E1004. Imagen: <a href="https://wiki.seeedstudio.com/getting_started_with_reterminal_e1004/" rel="nofollow">Seeed Studio</a>.</figcaption>
+  <figcaption>Produktfoto des reTerminal E1004. Bild: <a href="https://wiki.seeedstudio.com/getting_started_with_reterminal_e1004/" rel="nofollow">Seeed Studio</a>.</figcaption>
 </figure>
 
 ## Lohnt sich das reTerminal E1004?
@@ -147,7 +147,7 @@ Die Aktualisierung sollte das Projektdesign bestimmen. Verwende den E1004 für I
 
 <figure>
   <img src="https://files.seeedstudio.com/wiki/reterminal_e10xx/img/209.png" alt="Beschriftete Hardwareübersicht des Seeed reTerminal E1004 mit Display, Tasten, USB-C, Status-LEDs, Erweiterungsanschluss und Befestigungspunkten" loading="lazy" decoding="async" style="width: 100%; max-width: 900px; height: auto;">
-  <figcaption>Disposición del hardware y controles físicos. Image: <a href="https://wiki.seeedstudio.com/getting_started_with_reterminal_e1004/" rel="nofollow">Seeed Studio documentation</a>.</figcaption>
+  <figcaption>Hardwarelayout und physische Bedienelemente. Image: <a href="https://wiki.seeedstudio.com/getting_started_with_reterminal_e1004/" rel="nofollow">Seeed Studio documentation</a>.</figcaption>
 </figure>
 
 <figure>
