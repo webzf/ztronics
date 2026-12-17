@@ -1,7 +1,12 @@
 ---
 layout: product
 internal_links: true
-title: "Seeed Studio reTerminal E1004 13.3-inch Full-Color ePaper Display"
+lang: en
+locale: en
+page_id: product-seeed-reterminal-e1004
+translation_id: seeed-reterminal-e1004
+available_languages: [en, it, nl, pl, pt]
+title: "Seeed Studio reTerminal E1004: 13.3-inch Spectra 6 Color ePaper"
 product_verdict: "A large 13.3-inch full-color ESP32-S3 ePaper terminal for photo frames, notices and dashboards that update occasionally. Spectra 6 color and a 5000mAh battery are appealing, but the lack of capacitive touch and partial refresh makes it a specialist display rather than a responsive control panel."
 editorial_review:
   rating: 8.5
@@ -22,8 +27,8 @@ editorial_review:
     - "Not suitable for animation or dashboards that need frequent visual updates"
     - "ESPHome display driver requires ESPHome 2026.7.0 or later"
     - "The up-to-six-month battery figure is a manufacturer estimate and varies with use"
-seo_title: "Seeed reTerminal E1004 Review: 13.3-inch Color ePaper"
-seo_description: "Is the reTerminal E1004 worth it? 13.3-inch Spectra 6 color ePaper specs, ESP32-S3, ESPHome setup, Home Assistant support and buying advice."
+seo_title: "Seeed reTerminal E1004: 13.3-inch Spectra 6 Color ePaper"
+seo_description: "Explore the 13.3-inch Spectra 6 color ePaper display, ESP32-S3 hardware, full-refresh behavior, ESPHome requirements and project ideas for the reTerminal E1004."
 product_id: seeed-reterminal-e1004
 category: Displays
 manufacturer: "Seeed Studio"
@@ -117,7 +122,7 @@ related:
 ---
 The **Seeed Studio reTerminal E1004** is a 13.3-inch full-color ePaper terminal built around the ESP32-S3. Its large E Ink Spectra 6 panel is designed for information that can remain on screen for long periods: digital photo frames, home dashboards, room schedules, notices and visual status boards.
 
-Unlike an LCD or AMOLED panel, ePaper only needs power when the displayed content changes. That makes the E1004 interesting for always-on information displays, especially when it runs from its built-in battery. The trade-off is refresh speed: Seeed lists a full refresh time of around 20 seconds, so this is not a conventional real-time touchscreen.
+Unlike an LCD or AMOLED panel, ePaper only needs power when the displayed content changes. That makes the E1004 interesting for always-on information displays, especially when it runs from its built-in battery. The trade-off is refresh speed: Published guidance varies by source: Seeed's family overview lists around 20 seconds, while its Arduino cookbook gives a 25–40-second range for six-color panels. The E1004 has no partial refresh and is not a conventional real-time touchscreen.
 
 <figure>
   <img src="https://files.seeedstudio.com/wiki/reterminal_e10xx/img/e1004/mainpic2.jpeg" alt="Seeed Studio reTerminal E1004 13.3-inch full-color ePaper display shown as a finished digital frame" loading="lazy" decoding="async" style="width: 100%; max-width: 800px; height: auto;">
@@ -255,7 +260,7 @@ Not for dashboards that need frequent visual updates. Its full-color panel takes
 
 The E1004 is only one of four devices in the reTerminal E Series. The E1001 and E1003 use monochrome panels with partial refresh, while the E1002 and E1004 use full-color Spectra 6 panels with slower full-screen updates.
 
-See the [official reTerminal E Series comparison](https://wiki.seeedstudio.com/reterminal_e10xx_main_page/) for the current model matrix. Read the [Embedded Nerd comparison of all four reTerminal E Series models](/seeed-reterminal-e-series-comparison/) to compare display size, color, touch, refresh speed, battery life and software compatibility.
+See the [official reTerminal E Series documentation](https://wiki.seeedstudio.com/reterminal_e10xx_main_page/) for the current model matrix. Read the [Embedded Nerd comparison of all four reTerminal E Series models](/seeed-reterminal-e-series-comparison/) to compare display size, color, touch, refresh speed, battery life and software compatibility.
 
 
 Explore the other models: [reTerminal E1001](/products/seeed-reterminal-e1001/) · [reTerminal E1002](/products/seeed-reterminal-e1002/) · [reTerminal E1003](/products/seeed-reterminal-e1003/).
