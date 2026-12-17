@@ -9,7 +9,7 @@ redirect_from:
 excerpt: "Compare ESP32 touchscreen displays by size, touch technology, SPI vs RGB, ESP32-S3, PSRAM and LVGL. Use our touchscreen selector to find compatible hardware for your project."
 show_date: false
 read_time: false
-last_modified_at: false
+last_modified_at: 2026-12-17
 toc: true
 toc_label: "Contents"
 header:
@@ -49,6 +49,12 @@ related: true
 related_posts:
   - /esp32-p4-round-touchscreen-display-projects/
   - /sunton-esp32-8048s043c-guide/
+  - /seeed-reterminal-e-series-comparison/
+  - /products/seeed-reterminal-e1001/
+  - /products/seeed-reterminal-e1002/
+  - /products/seeed-reterminal-e1003/
+  - /products/seeed-reterminal-e1004/
+  - /reterminal-e1003-home-assistant-esphome-dashboard/
 share: true
 ---
 
@@ -69,6 +75,7 @@ If you're not sure where to start, this table provides a useful starting point r
 | Modern finger touch | Around 4.3" capacitive |
 | Large touchscreen dashboard | 7" ESP32-S3 + RGB |
 | Complex GUI | ESP32-S3 + PSRAM + LVGL |
+| Always-on, low-power information display | ePaper; choose by refresh behavior and whether touch is required |
 
 The best choice ultimately depends on the requirements of your particular project.
 
@@ -83,6 +90,27 @@ For a smaller all-in-one option, see the [ESP32-2432S028 (CYD) 2.8-inch touchscr
 For a square 4-inch alternative with capacitive touch, see the [Guition ESP32-S3-4848S040](/products/guition-esp32-s3-4848s040/) product overview, including its relay variants and ESPHome support.
 
 Not sure which board suits your project? Compare the available options in our [ESP32 touch screen display boards selector](/tools/esp32-touchscreen-selector/).
+
+## ePaper ESP32 Displays: When Low Power Matters More Than Speed
+
+ePaper is a different display category from the LCD, TFT and AMOLED touchscreens covered in most of this guide. It is designed for information that can remain visible for minutes or hours, with very low display power between updates. The trade-off is slower refresh behavior, so ePaper is not a direct replacement for a responsive touchscreen GUI.
+
+The **Seeed reTerminal E Series** is one example of an ESP32-S3 ePaper family. The four models differ in panel size, color, touch support and refresh behavior:
+
+| Model | Display | Touch | Refresh behavior | Best suited to |
+|---|---|---|---|---|
+| [E1001](/products/seeed-reterminal-e1001/) | 7.5-inch monochrome, 4 grayscale levels | No | Partial refresh, about 2–5 s | Compact status boards and text dashboards |
+| [E1002](/products/seeed-reterminal-e1002/) | 7.3-inch Spectra 6 color | No | Full refresh, about 15–20 s | Color notices, recipes and occasional image updates |
+| [E1003](/products/seeed-reterminal-e1003/) | 10.3-inch monochrome, 16 grayscale levels | Yes, capacitive GT911 | Partial refresh, about 2–3 s | Touch-enabled Home Assistant panels |
+| [E1004](/products/seeed-reterminal-e1004/) | 13.3-inch Spectra 6 color | No capacitive touch; physical touch buttons | Full refresh, about 20–40 s | Large photo frames and information boards |
+
+Only the **E1003** has a capacitive touchscreen. The E1004's physical touch buttons should not be confused with a touch-sensitive display. The E1001 and E1002 are information displays without capacitive touch.
+
+For a detailed model comparison, see the [Seeed reTerminal E Series guide](/seeed-reterminal-e-series-comparison/). If you want to build a touch-enabled Home Assistant interface on the E1003, follow the [E1003 ESPHome touchscreen dashboard tutorial](/reterminal-e1003-home-assistant-esphome-dashboard/).
+
+**ESPHome version note:** the E1003 and E1004 display drivers require ESPHome 2026.7.0 or later according to Seeed's current cookbook. The complete E1003 dashboard YAML in our tutorial requires ESPHome 2026.9.0 or later because it uses encrypted OTA.
+
+Choose ePaper when long-lived information and low display power are more important than fast animation or immediate visual feedback. Choose a conventional LCD, TFT or AMOLED touchscreen when the interface needs frequent redraws, fluid transitions or responsive multi-touch interaction.
 
 ## AMOLED ESP32 Touchscreen Boards
 
@@ -132,6 +160,7 @@ As a practical starting point:
 | Large HMI | 7-inch ESP32-S3 touchscreen |
 | Complex LVGL interface | ESP32-S3 with PSRAM and a suitable display interface |
 | Portable touchscreen device | Compact display with battery support and PSRAM |
+| Always-on information panel | ePaper with a refresh rate matched to how often the data changes |
 
 These are starting points, not universal rules. The exact board and software stack should be checked before purchase.
 
