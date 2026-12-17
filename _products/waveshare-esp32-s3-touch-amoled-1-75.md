@@ -19,8 +19,8 @@ editorial_review:
     - "The round display requires a circular UI and is less suitable for conventional rectangular dashboards"
     - "Peripheral buses and GPIO resources need to be checked before adding external hardware"
     - "Standard, -B and -G versions have different accessories and GPS capabilities; verify the exact listing"
-seo_title: "Waveshare ESP32-S3-Touch-AMOLED-1.75: Specs & Where to Buy"
-seo_description: "Waveshare ESP32-S3-Touch-AMOLED-1.75 specs: round 466×466 AMOLED, 8MB PSRAM, 16MB Flash, IMU, RTC, audio. Compare alternatives and see where to buy."
+seo_title: "Waveshare ESP32-S3-Touch-AMOLED-1.75: Versions & Battery"
+seo_description: "Compare Standard, -B and -G versions, check battery inclusion, and see how the separate 1.75C model differs."
 product_id: waveshare-esp32-s3-touch-amoled-1-75
 
 schema_offers:
@@ -208,6 +208,10 @@ All three versions retain the 1.75-inch 466×466 AMOLED touchscreen. The GPS fun
 
 **What about the battery?** The board has a 3.7V lithium-battery connector and charging circuitry, but Waveshare’s published package lists do not include a battery in the box contents for these versions. Treat battery support and battery inclusion as two different things, and check the seller’s exact listing before ordering.
 
+### Is the ESP32-S3-Touch-AMOLED-1.75C the same board?
+
+No. The **ESP32-S3-Touch-AMOLED-1.75C is a separate model**, not another suffix or bundle option for the 31261 / 31262 / 31264 board. It has a CNC-machined aluminium enclosure, 32MB Flash and a built-in speaker. Waveshare lists two 1.75C SKUs: **33691 with a 3.7V battery included** and **33692 without a battery**. Do not confuse the 1.75C with the **-B** version above: -B is the original 1.75 board supplied with a protective case. See the [official 1.75C product listing](https://www.waveshare.com/esp32-s3-touch-amoled-1.75c.htm) and [Waveshare 1.75C documentation](https://docs.waveshare.com/ESP32-S3-Touch-AMOLED-1.75C) for the exact package and hardware details.
+
 ## Real-World Project: Tilt-a-Tron
 
 **[Tilt-a-Tron](https://github.com/PartiallyFrozen/tilt-a-tron)** is an open-source pocket-watch-style game console made specifically for the Waveshare ESP32-S3-Touch-AMOLED-1.75. It includes 11 games and uses the board’s tilt sensor, touchscreen and buttons. This is a useful example of how the round display and onboard IMU can be combined in a finished project.
@@ -221,8 +225,8 @@ For more ideas about designing circular LVGL interfaces, see our [ESP32-P4 round
 ### Is the display round or square?
 It is round, with a 1.75-inch AMOLED panel and a 466×466-pixel resolution.
 
-### Does it include a battery?
-The board supports a 3.7V lithium battery through its MX1.25 connector and includes charging circuitry. However, a battery is not listed in Waveshare’s published package contents for the standard, -B or -G versions. Check the seller’s exact bundle before buying.
+### Does the ESP32-S3-Touch-AMOLED-1.75 include a battery?
+The Standard (31261), -B (31262) and -G (31264) versions support a 3.7V lithium battery and include charging circuitry, but Waveshare does not list a battery in their standard package contents. The separate 1.75C model has two options: SKU 33691 includes a battery, while SKU 33692 does not. Always verify the exact SKU and seller bundle.
 
 ### What is the difference between the 1.75-inch and 2.16-inch versions?
 The 1.75-inch model has a round 466×466 AMOLED display. The [ESP32-S3-Touch-AMOLED-2.16](/products/waveshare-esp32-s3-touch-amoled-2-16/) has a square 480×480 AMOLED display. The choice is mainly about the physical screen shape and the interface you want to build.
