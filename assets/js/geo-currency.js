@@ -155,9 +155,19 @@
 
   if (!shouldRun()) return;
 
+  // Price and JSON-LD updates are non-critical DOM work. Run them during an
+  // idle period so they are less likely to compete with mobile interactions.
+  function scheduleCurrencyUpdate() {
+    if ("requestIdleCallback" in window) {
+      window.requestIdleCallback(applyVisitorCurrency, { timeout: 2000 });
+    } else {
+      window.setTimeout(applyVisitorCurrency, 0);
+    }
+  }
+
   if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", applyVisitorCurrency, { once: true });
+    document.addEventListener("DOMContentLoaded", scheduleCurrencyUpdate, { once: true });
   } else {
-    applyVisitorCurrency();
+    scheduleCurrencyUpdate();
   }
 })();
