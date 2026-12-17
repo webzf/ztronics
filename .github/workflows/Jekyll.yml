@@ -92,58 +92,90 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          set -euo pipefail
+          set -uo pipefail
 
           mkdir -p _site/preview
 
-          # Rebuild every currently open PR preview on every Pages deployment.
-          # This prevents a normal master deployment from removing existing previews.
-          gh api --paginate \
+          # Preview generation is best-effort: a stale or broken PR must never
+          # prevent the production site from being uploaded and deployed.
+          if ! gh api --paginate \
             -H "Accept: application/vnd.github+json" \
             "/repos/${{ github.repository }}/pulls?state=open&base=master&per_page=100" \
-            --jq '.[] | [.number, .head.sha] | @tsv' > /tmp/open-prs.tsv
+            --jq '.[] | [.number, .head.sha] | @tsv' > /tmp/open-prs.tsv; then
+            echo "::warning title=PR previews unavailable::Could not list open PRs; continuing with the production site."
+            : > /tmp/open-prs.tsv
+          fi
+
+          preview_successes=0
+          preview_failures=0
 
           while read -r pr_number pr_sha; do
             [ -n "$pr_number" ] || continue
 
             echo "Building preview for PR #${pr_number} (${pr_sha})"
+            preview_destination="_site/preview/pr-${pr_number}"
+            rm -rf "$preview_destination"
 
-            # Fetch the PR head explicitly so the SHA is guaranteed to exist locally.
-            git fetch --no-tags origin "pull/${pr_number}/head"
-            git worktree add --detach "pr-site-${pr_number}" FETCH_HEAD
+            # Isolate each preview so one PR's validation/build failure does
+            # not stop previews for later PRs or the production deployment.
+            if (
+              set -euo pipefail
+              worktree="pr-site-${pr_number}"
+              cleanup() {
+                git worktree remove --force "$worktree" >/dev/null 2>&1 || true
+              }
+              trap cleanup EXIT
 
-            sed -i 's#<meta name="robots" content="index,follow,max-image-preview:large">#<meta name="robots" content="noindex,nofollow,noarchive">#' "pr-site-${pr_number}/_includes/head/custom.html"
+              # Fetch the PR head explicitly so the SHA is guaranteed to exist locally.
+              git fetch --no-tags origin "pull/${pr_number}/head"
+              git worktree add --detach "$worktree" FETCH_HEAD
 
-            # A PR may introduce Jekyll plugins that are not present in master.
-            # Install and run against that PR's Gemfile rather than the master bundle.
-            pr_gemfile="$PWD/pr-site-${pr_number}/Gemfile"
-            BUNDLE_GEMFILE="$pr_gemfile" bundle install --jobs 4 --retry 3
+              sed -i 's#<meta name="robots" content="index,follow,max-image-preview:large">#<meta name="robots" content="noindex,nofollow,noarchive">#' "$worktree/_includes/head/custom.html"
 
-            # Validate the exact PR checkout, not only the master deployment.
-            ruby "pr-site-${pr_number}/scripts/validate-commerce.rb"
-            if [ -f "pr-site-${pr_number}/scripts/validate-translations.rb" ]; then
-              ruby "pr-site-${pr_number}/scripts/validate-translations.rb"
+              # Install and run against the PR's Gemfile, not the master bundle.
+              pr_gemfile="$PWD/$worktree/Gemfile"
+              BUNDLE_GEMFILE="$pr_gemfile" bundle install --jobs 4 --retry 3
+
+              # Validate the exact PR checkout.
+              ruby "$worktree/scripts/validate-commerce.rb"
+              if [ -f "$worktree/scripts/validate-translations.rb" ]; then
+                ruby "$worktree/scripts/validate-translations.rb"
+              else
+                echo "Skipping translation validation: script is not present in this older PR branch."
+              fi
+
+              BUNDLE_GEMFILE="$pr_gemfile" bundle exec ruby \
+                -r jekyll \
+                -r "$PWD/$worktree/_plugins/internal_linker.rb" \
+                "$(BUNDLE_GEMFILE="$pr_gemfile" bundle show jekyll)/exe/jekyll" build \
+                --source "$worktree" \
+                --drafts \
+                --baseurl "/preview/pr-${pr_number}" \
+                --destination "$preview_destination"
+
+              # Verify localized routes in the generated output.
+              if [ -f "$worktree/scripts/validate-localized-output.rb" ]; then
+                ruby "$worktree/scripts/validate-localized-output.rb" "$preview_destination"
+              fi
+            ); then
+              preview_successes=$((preview_successes + 1))
+              echo "PR #${pr_number} preview: PASS"
             else
-              echo "Skipping translation validation: script is not present in this older PR branch."
+              preview_status=$?
+              preview_failures=$((preview_failures + 1))
+              rm -rf "$preview_destination"
+              echo "::warning title=PR #${pr_number} preview failed::Preview validation/build failed (exit ${preview_status}); production deployment will continue."
+              echo "PR #${pr_number} preview: FAIL (exit ${preview_status})"
             fi
-
-            BUNDLE_GEMFILE="$pr_gemfile" bundle exec ruby \
-              -r jekyll \
-              -r "$PWD/pr-site-${pr_number}/_plugins/internal_linker.rb" \
-              "$(BUNDLE_GEMFILE="$pr_gemfile" bundle show jekyll)/exe/jekyll" build \
-              --source "pr-site-${pr_number}" \
-              --drafts \
-              --baseurl "/preview/pr-${pr_number}" \
-              --destination "_site/preview/pr-${pr_number}"
-
-
-            # Verify translated routes in the generated output, not just a successful build.
-            if [ -f "pr-site-${pr_number}/scripts/validate-localized-output.rb" ]; then
-              ruby "pr-site-${pr_number}/scripts/validate-localized-output.rb" "_site/preview/pr-${pr_number}"
-            fi
-
-            git worktree remove --force "pr-site-${pr_number}"
           done < /tmp/open-prs.tsv
+
+          echo "PR preview results: ${preview_successes} passed; ${preview_failures} failed."
+          {
+            echo "### Pull request preview builds"
+            echo "- Passed: ${preview_successes}"
+            echo "- Failed: ${preview_failures}"
+            echo "- Production build/deployment is independent of preview failures."
+          } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v4
