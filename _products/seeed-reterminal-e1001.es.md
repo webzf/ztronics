@@ -126,7 +126,7 @@ Elige otro modelo si tus requisitos son diferentes:
 - **E1003:** pantalla monocromática más grande y de mayor resolución con tacto capacitivo.
 - **E1004:** pantalla en color mucho mayor.
 
-Consulta la [comparativa Embedded Nerd de reTerminal E Series](/es/seeed-reterminal-e-series-comparison/) para comparar tamaño, color, tacto, actualización, batería y compatibilidad de software.
+Consulta la [comparativa Embedded Nerd de reTerminal E Series](/seeed-reterminal-e-series-comparison/) para comparar tamaño, color, tacto, actualización, batería y compatibilidad de software.
 
 ## Dónde comprar
 
@@ -140,4 +140,4 @@ Consulta la ficha oficial de Seeed Studio para conocer el precio actual, las exi
 - [reTerminal E1003](/es/products/seeed-reterminal-e1003/) — ePaper monocromático de 10,3 pulgadas con pantalla táctil capacitiva.
 - [reTerminal E1004](/es/products/seeed-reterminal-e1004/) — ePaper Spectra 6 en color de 13,3 pulgadas.
 
-Consulta la [comparativa completa de reTerminal E Series](/es/seeed-reterminal-e-series-comparison/) para elegir el modelo más adecuado.
+Consulta la [comparativa completa de reTerminal E Series](/seeed-reterminal-e-series-comparison/) para elegir el modelo más adecuado.
