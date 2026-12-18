@@ -92,7 +92,7 @@ Contrairement aux E1002 et E1004 couleur, le E1003 prend en charge le rafraîchi
 
 Ce chiffre ne correspond pas au temps de réponse d’un écran LCD classique. Le temps d’affichage réel dépend de la forme d’onde, du contenu, du firmware et de la surface rafraîchie. Il vaut donc mieux concevoir l’interface pour des mises à jour ponctuelles plutôt que pour des animations ou des changements continus.
 
-Les 16 niveaux de gris apportent davantage de nuances que les quatre niveaux du E1001, mais l’écran reste monochrome. Si la couleur est essentielle, comparez le [reTerminal E1002](/products/seeed-reterminal-e1002/) et le [reTerminal E1004](/fr/products/seeed-reterminal-e1004/).
+Les 16 niveaux de gris apportent davantage de nuances que les quatre niveaux du E1001, mais l’écran reste monochrome. Si la couleur est essentielle, comparez le [reTerminal E1002](/fr/products/seeed-reterminal-e1002/) et le [reTerminal E1004](/fr/products/seeed-reterminal-e1004/).
 
 ## Compatibilité ESPHome et Home Assistant
 
@@ -150,8 +150,8 @@ Ce lien est affilié. Embedded Nerd peut percevoir une commission sur les achats
 
 ## Découvrir les autres modèles reTerminal E Series
 
-- [reTerminal E1001](/products/seeed-reterminal-e1001/) — ePaper monochrome de 7,5 pouces avec rafraîchissement partiel.
-- [reTerminal E1002](/products/seeed-reterminal-e1002/) — ePaper couleur Spectra 6 de 7,3 pouces.
+- [reTerminal E1001](/fr/products/seeed-reterminal-e1001/) — ePaper monochrome de 7,5 pouces avec rafraîchissement partiel.
+- [reTerminal E1002](/fr/products/seeed-reterminal-e1002/) — ePaper couleur Spectra 6 de 7,3 pouces.
 - [reTerminal E1004](/fr/products/seeed-reterminal-e1004/) — ePaper couleur Spectra 6 de 13,3 pouces.
 
 Consultez le [comparatif complet reTerminal E Series](/seeed-reterminal-e-series-comparison/) pour choisir le modèle adapté à votre projet.
