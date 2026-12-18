@@ -92,7 +92,7 @@ Im Gegensatz zu E1002 und E1004 unterstützt der E1003 eine Teilaktualisierung. 
 
 Dieser Wert entspricht nicht der Reaktionszeit eines herkömmlichen LCDs. Die sichtbare Aktualisierung hängt von Wellenform, Inhalt, Firmware und aktualisierter Fläche ab. Die Oberfläche sollte daher auf gezielte Aktualisierungen ausgelegt sein, nicht auf Animationen oder kontinuierlich wechselnde Inhalte.
 
-Die 16 Graustufen bieten mehr Abstufungen als die vier Stufen des E1001. Das bleibt dennoch ein monochromes Display. Wenn Farbe wichtig ist, vergleiche den [reTerminal E1002](/products/seeed-reterminal-e1002/) und den [reTerminal E1004](/de/products/seeed-reterminal-e1004/).
+Die 16 Graustufen bieten mehr Abstufungen als die vier Stufen des E1001. Das bleibt dennoch ein monochromes Display. Wenn Farbe wichtig ist, vergleiche den [reTerminal E1002](/de/products/seeed-reterminal-e1002/) und den [reTerminal E1004](/de/products/seeed-reterminal-e1004/).
 
 ## ESPHome- und Home-Assistant-Kompatibilität
 
@@ -150,8 +150,8 @@ Dies ist ein Affiliate-Link. Embedded Nerd kann bei qualifizierten Käufen eine 
 
 ## Weitere Modelle der reTerminal E Series
 
-- [reTerminal E1001](/products/seeed-reterminal-e1001/) – 7,5-Zoll-monochromes ePaper mit Teilaktualisierung.
-- [reTerminal E1002](/products/seeed-reterminal-e1002/) – 7,3-Zoll-Spectra-6-FarbePaper.
+- [reTerminal E1001](/de/products/seeed-reterminal-e1001/) – 7,5-Zoll-monochromes ePaper mit Teilaktualisierung.
+- [reTerminal E1002](/de/products/seeed-reterminal-e1002/) – 7,3-Zoll-Spectra-6-FarbePaper.
 - [reTerminal E1004](/de/products/seeed-reterminal-e1004/) – 13,3-Zoll-Spectra-6-FarbePaper.
 
 Siehe den [vollständigen Vergleich der reTerminal E Series](/seeed-reterminal-e-series-comparison/), um das passende Modell auszuwählen.
