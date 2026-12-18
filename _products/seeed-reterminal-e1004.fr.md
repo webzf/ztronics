@@ -120,6 +120,24 @@ Ses limites sont tout aussi importantes : il ne possède pas d’écran tactile 
 | Processeur | ESP32-S3 avec 8 Mo de PSRAM |
 | Écran | ePaper couleur E Ink Spectra 6 de 13,3 pouces |
 | Résolution | 1200 × 1600 |
+| Temps de rafraîchissement | Environ 20 à 40 secondes (les chiffres publiés varient) |
+| Rafraîchissement partiel | Non pris en charge |
+| Écran tactile | Non |
+| Commandes | Boutons tactiles physiques |
+| Flash | 32 Mo |
+| microSD | Jusqu’à 32 Go ; carte de 16 Go incluse |
+| Sans fil | Wi-Fi 2,4 GHz et Bluetooth 5.0 |
+| Capteurs | Température et humidité |
+| Batterie | 5000 mAh |
+| Autonomie | Jusqu’à 6 mois selon Seeed |
+| Alimentation | USB-C, 5 V / 1 A |
+| Dimensions | 376 × 311 × 40 mm |
+
+| Caractéristique | reTerminal E1004 |
+|---|---|
+| Processeur | ESP32-S3 avec 8 Mo de PSRAM |
+| Écran | ePaper couleur E Ink Spectra 6 de 13,3 pouces |
+| Résolution | 1200 × 1600 |
 | Temps de rafraîchissement | Environ 20 à 40 secondes ; les chiffres publiés varient |
 | Rafraîchissement partiel | Non pris en charge |
 | Écran tactile | Non |
