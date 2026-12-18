@@ -115,6 +115,24 @@ Die Einschränkungen sind ebenso wichtig: kein kapazitiver Touchscreen, keine Te
 
 ## Technische Daten
 
+| Spezifikation | reTerminal E1004 |
+|---|---|
+| Prozessor | ESP32-S3 mit 8 MB PSRAM |
+| Display | 13,3-Zoll-E-Ink-Spectra-6-Farb-ePaper |
+| Auflösung | 1200 × 1600 |
+| Aktualisierungszeit | Ungefähr 20–40 Sekunden (veröffentlichte Angaben variieren) |
+| Teilaktualisierung | Nicht unterstützt |
+| Touchscreen | Nein |
+| Bedienung | Physische Touch-Tasten |
+| Flash | 32 MB |
+| microSD | Bis 32 GB; 16-GB-Karte enthalten |
+| Funk | 2,4-GHz-WLAN und Bluetooth 5.0 |
+| Sensoren | Temperatur und Luftfeuchtigkeit |
+| Akku | 5000 mAh |
+| Akkulaufzeit | Laut Seeed bis zu 6 Monate |
+| Stromversorgung | USB-C, 5 V / 1 A |
+| Abmessungen | 376 × 311 × 40 mm |
+
 | Merkmal | reTerminal E1004 |
 |---|---|
 | Prozessor | ESP32-S3 mit 8 MB PSRAM |
