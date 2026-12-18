@@ -6,7 +6,7 @@ toc_label: Indice
 internal_links: true
 page_id: product-seeed-reterminal-e1001
 translation_id: seeed-reterminal-e1001
-available_languages: [en, it, nl, pl, pt]
+available_languages: [en, de, es, fr, it, nl, pl, pt]
 english_url: /it/products/seeed-reterminal-e1001/
 title: "Seeed Studio reTerminal E1001: display ePaper monocromatico da 7,5 pollici"
 product_verdict: "Un terminale ePaper monocromatico da 7,5 pollici per dashboard a basso consumo e pannelli informativi. Il refresh parziale è più rapido rispetto all'E1002 a colori, ma i quattro livelli di grigio e l'assenza del touch limitano l'interattività."
