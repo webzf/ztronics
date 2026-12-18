@@ -6,7 +6,7 @@ toc_label: Spis treści
 internal_links: true
 page_id: product-seeed-reterminal-e1003
 translation_id: seeed-reterminal-e1003
-available_languages: [en, it, nl, pl, pt]
+available_languages: [en, de, es, fr, it, nl, pl, pt]
 english_url: /products/seeed-reterminal-e1003/
 title: "Seeed Studio reTerminal E1003: 10,3-calowy dotykowy wyświetlacz ePaper"
 product_verdict: "Najbardziej interaktywny model serii E: 10,3-calowy monochromatyczny wyświetlacz ePaper o wysokiej rozdzielczości, z ekranem dotykowym, 16 poziomami szarości i odświeżaniem częściowym. Dobry wybór do paneli Home Assistant, jeśli uwzględnisz sposób odświeżania ePaper i wymagania wersji ESPHome."

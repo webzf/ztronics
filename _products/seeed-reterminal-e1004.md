@@ -5,7 +5,7 @@ lang: en
 locale: en
 page_id: product-seeed-reterminal-e1004
 translation_id: seeed-reterminal-e1004
-available_languages: [en, it, nl, pl, pt]
+available_languages: [en, de, es, fr, it, nl, pl, pt]
 title: "Seeed Studio reTerminal E1004: 13.3-inch Spectra 6 Color ePaper"
 product_verdict: "A large 13.3-inch full-color ESP32-S3 ePaper terminal for photo frames, notices and dashboards that update occasionally. Spectra 6 color and a 5000mAh battery are appealing, but the lack of capacitive touch and partial refresh makes it a specialist display rather than a responsive control panel."
 editorial_review:

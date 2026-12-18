@@ -6,7 +6,7 @@ toc_label: Inhoud
 internal_links: true
 page_id: product-seeed-reterminal-e1004
 translation_id: seeed-reterminal-e1004
-available_languages: [en, it, nl, pl, pt]
+available_languages: [en, de, es, fr, it, nl, pl, pt]
 english_url: /products/seeed-reterminal-e1004/
 title: "Seeed Studio reTerminal E1004: 13,3-inch Spectra 6-kleurenePaper"
 product_verdict: "Een grote 13,3-inch ESP32-S3-kleurenePaper-terminal voor fotolijsten, mededelingen en dashboards die af en toe worden bijgewerkt. Spectra 6-kleur en een batterij van 5000 mAh zijn aantrekkelijk, maar het ontbreken van capacitieve touch en gedeeltelijke verversing maakt dit een gespecialiseerd display in plaats van een responsief bedieningspaneel."
