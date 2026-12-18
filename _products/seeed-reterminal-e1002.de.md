@@ -144,7 +144,7 @@ Weitere Modelle:
 - **E1003:** großes monochromes Display mit kapazitivem Touch und Teilaktualisierung.
 - **E1004:** deutlich größeres Spectra-6-Farbdisplay.
 
-Der [Embedded-Nerd-Vergleich der reTerminal E Series](/de/seeed-reterminal-e-series-comparison/) stellt Displaygröße, Farbe, Touch, Aktualisierung, Akku und Softwarekompatibilität gegenüber.
+Der [Embedded-Nerd-Vergleich der reTerminal E Series](/seeed-reterminal-e-series-comparison/) stellt Displaygröße, Farbe, Touch, Aktualisierung, Akku und Softwarekompatibilität gegenüber.
 
 ## Bezugsquelle
 
@@ -158,4 +158,4 @@ Prüfe im offiziellen Seeed-Studio-Angebot den aktuellen Preis, Lagerbestand, Ve
 - [reTerminal E1003](/de/products/seeed-reterminal-e1003/) – 10,3-Zoll-monochromes ePaper mit kapazitivem Touchscreen.
 - [reTerminal E1004](/de/products/seeed-reterminal-e1004/) – 13,3-Zoll-Spectra-6-Farb-ePaper.
 
-Siehe den [vollständigen Vergleich der reTerminal E Series](/de/seeed-reterminal-e-series-comparison/), um das passende Modell auszuwählen.
+Siehe den [vollständigen Vergleich der reTerminal E Series](/seeed-reterminal-e-series-comparison/), um das passende Modell auszuwählen.
