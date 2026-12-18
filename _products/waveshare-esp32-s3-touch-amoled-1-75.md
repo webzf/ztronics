@@ -19,8 +19,8 @@ editorial_review:
     - "The round display requires a circular UI and is less suitable for conventional rectangular dashboards"
     - "Peripheral buses and GPIO resources need to be checked before adding external hardware"
     - "Standard, -B and -G versions have different accessories and GPS capabilities; verify the exact listing"
-seo_title: "Waveshare ESP32-S3-Touch-AMOLED-1.75: Versions & Battery"
-seo_description: "Compare Standard, -B and -G versions, check battery inclusion, and see how the separate 1.75C model differs."
+seo_title: "Waveshare ESP32-S3 Touch AMOLED 1.75 – Review & Price"
+seo_description: "Round 466×466 AMOLED ESP32-S3 board: specs, pros and cons, hardware versions, battery details and buying options with free shipping to Portugal."
 product_id: waveshare-esp32-s3-touch-amoled-1-75
 
 schema_offers:
@@ -144,6 +144,8 @@ Choose this model if your interface benefits from a **round 466×466 AMOLED scre
 | [**ESP32-S3-Touch-LCD-4.3**](/products/waveshare-esp32-s3-touch-lcd-4-3/) | You need a larger rectangular interface | Larger board and enclosure |
 
 Check the exact version before ordering: the standard board, the protective-case version and the GPS version have different package contents. See the [hardware versions and box contents](#hardware-versions-and-box-contents) below. Compare integrated display formats with the [ESP32 display selector](/tools/esp32-touchscreen-selector/).
+
+**Shipping to Portugal:** The current AliExpress offer is listed with free shipping to Portugal. Before paying, confirm that the selected Standard, -B or -G option still shows €0 shipping at checkout.
 
 ## Overview
 
