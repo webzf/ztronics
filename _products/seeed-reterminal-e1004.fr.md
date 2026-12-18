@@ -235,4 +235,4 @@ Le E1004 est l’un des quatre appareils de la gamme reTerminal E Series. Les E1
 
 Consultez la [documentation officielle reTerminal E Series](https://wiki.seeedstudio.com/reterminal_e10xx_main_page/) pour la matrice actuelle des modèles. Lisez le [comparatif Embedded Nerd des quatre modèles reTerminal E Series](/seeed-reterminal-e-series-comparison/) pour comparer la taille, la couleur, le tactile, la vitesse de rafraîchissement, la batterie et la compatibilité logicielle.
 
-Autres modèles : [reTerminal E1001](/products/seeed-reterminal-e1001/) · [reTerminal E1002](/products/seeed-reterminal-e1002/) · [reTerminal E1003](/fr/products/seeed-reterminal-e1003/).
+Autres modèles : [reTerminal E1001](/fr/products/seeed-reterminal-e1001/) · [reTerminal E1002](/fr/products/seeed-reterminal-e1002/) · [reTerminal E1003](/fr/products/seeed-reterminal-e1003/).
