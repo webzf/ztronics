@@ -20,8 +20,8 @@ editorial_review:
     - "Standalone Cardputer-Adv has no built-in LoRa or GNSS; compatible expansion hardware is required"
     - "8 MB flash can constrain larger firmware and assets"
     - "M5Stack’s current documentation lists a 1500 mAh battery"
-seo_title: "M5Stack Cardputer-Adv Price & Specs | Buying Guide"
-seo_description: "Compare the M5Stack Cardputer-Adv at US$29.90, its 1.14-inch ESP32-S3 display, expansion options and Meshtastic kit."
+seo_title: "M5Stack Cardputer-Adv Price, Specs & AliExpress Offer"
+seo_description: "Cardputer-Adv price (US$29.90), specs, Adv vs v1.1 and where to buy: standalone or Mesh Kit with LoRa."
 page_id: product-m5stack-cardputer-adv
 product_id: m5stack-cardputer-adv
 category: Development Boards
@@ -103,11 +103,7 @@ The **M5Stack Cardputer-Adv** is a card-sized computer built around the ESP32-S3
 
 It is more than a tiny ESP32 development board: the screen, keyboard, speaker, microphone and battery make it useful for building self-contained handheld tools and interfaces without wiring a separate display and input devices.
 
-<div class="notice notice--info">
-<strong>Want Meshtastic? Get the Mesh Kit.</strong> The standalone Cardputer-Adv does not include LoRa. The <a href="/go/hardware/m5stack-cardputer-mesh-kit/" rel="nofollow sponsored">Cardputer Mesh Kit affiliate offer</a> combines the handheld with the LoRa-1262 Cap and antenna.
-</div>
-
-<p><strong>Official price reference: US$29.90</strong> · <a href="/go/hardware/m5stack-cardputer-adv/" rel="nofollow sponsored">Check the Cardputer-Adv AliExpress offer</a> · <em>Price checked 2 December 2026; final seller and delivery price may vary.</em></p>
+<p><strong>Manufacturer price reference: US$29.90.</strong> This is not a live AliExpress price; the final seller price, shipping and VAT may vary by destination.</p>
 
 The standalone Cardputer-Adv does **not** include a LoRa radio. For LoRa or Meshtastic, you need a compatible Cap or the complete [Cardputer Mesh Kit](/products/m5stack-cardputer-mesh-kit/). If you prefer a finished handheld with LoRa and GNSS already integrated rather than an ESP32-S3 development platform with an add-on, compare the [Seeed Wio Tracker L1 Pro](/products/seeed-wio-tracker-l1-pro/); it is sold in separate Meshtastic and MeshCore editions. See the [LoRa & Wireless Devices category](/products/lora-wireless/) for more compatible hardware and mesh-network options.
 
@@ -120,9 +116,9 @@ The standalone Cardputer-Adv does **not** include a LoRa radio. For LoRa or Mesh
 
 ## Where to buy the M5Stack Cardputer-Adv
 
-The official M5Stack store lists the Cardputer-Adv at **US$29.90**. This is the manufacturer’s current reference price; the AliExpress affiliate listing may vary by seller, destination, shipping and VAT. Confirm that the selected option is the **standalone Cardputer-Adv**, not a Cap or Mesh Kit.
+M5Stack’s **US$29.90** price is shown as a manufacturer reference only, not as a live marketplace offer. The AliExpress listing may vary by seller, destination, shipping and VAT. Confirm that the selected option is the **standalone Cardputer-Adv**, not a Cap or Mesh Kit, and compare the final checkout total before buying.
 
-**Price checked on 2 December 2026.** [Check the official M5Stack price and stock](https://shop.m5stack.com/products/m5stack-cardputer-adv-version-esp32-s3). Compare the final checkout total before buying.
+<a class="en-buy-button preferred" href="/go/hardware/m5stack-cardputer-adv/" target="_blank" rel="nofollow sponsored noopener"><span class="en-buy-icon"><i class="fas fa-cart-shopping" aria-hidden="true"></i></span><span class="en-buy-text"><strong>Buy Cardputer-Adv on AliExpress</strong><small>Standalone Cardputer-Adv · check selected option and final delivery price</small></span><span class="en-buy-arrow"><i class="fas fa-chevron-right" aria-hidden="true"></i></span></a>
 
 *Affiliate disclosure: some links on this page may be affiliate links. If you buy through them, Embedded Nerd may earn a commission at no extra cost to you.*
 
