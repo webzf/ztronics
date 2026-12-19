@@ -693,3 +693,24 @@ $link-color-visited: #164e75;
   background: #064e3b !important;
   color: #fff !important;
 }
+
+
+/* Homepage Top Picks: ensure product and guide links meet WCAG AA contrast
+   on the light card surfaces, independently of the Aqua skin link color. */
+.top-picks__content h3 a,
+.top-picks__content h3 a:visited,
+.top-picks__cta,
+.top-picks__cta:visited,
+.top-picks__guide,
+.top-picks__guide:visited {
+  color: #075985;
+}
+
+.top-picks__content h3 a:hover,
+.top-picks__content h3 a:focus-visible,
+.top-picks__cta:hover,
+.top-picks__cta:focus-visible,
+.top-picks__guide:hover,
+.top-picks__guide:focus-visible {
+  color: #064e3b;
+}
