@@ -97,6 +97,7 @@ related:
   - guition-esp32-s3-4848s040
   - sunton-esp32-8048s043c
   - waveshare-esp32-s3-touch-lcd-4-3
+  - guition-jc4827w543
 ---
 Le **Guition JC8048W550** est un module d’affichage IHM de 5 pouces basé sur l’ESP32-S3, avec une dalle IPS de 800 × 480 pixels, 8 Mo de PSRAM et 16 Mo de mémoire Flash. Son grand format paysage convient aux tableaux de bord domotiques, au suivi énergétique et aux interfaces de commande personnalisées.
 

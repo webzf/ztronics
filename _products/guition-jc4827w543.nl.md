@@ -118,6 +118,7 @@ related:
   - guition-jc8048w550
   - sunton-esp32-8048s043c
   - waveshare-esp32-s3-touch-lcd-4-3
+  - guition-esp32-s3-4848s040
 ---
 
 {% include guition-jc4827w543-variant-buttons.html %}
