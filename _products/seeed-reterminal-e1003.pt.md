@@ -6,7 +6,7 @@ toc_label: Índice
 internal_links: true
 page_id: product-seeed-reterminal-e1003
 translation_id: seeed-reterminal-e1003
-available_languages: [en, it, nl, pl, pt]
+available_languages: [en, de, es, fr, it, nl, pl, pt]
 english_url: /products/seeed-reterminal-e1003/
 title: "Seeed Studio reTerminal E1003: ecrã ePaper tátil de 10,3 polegadas"
 product_verdict: "O modelo mais interativo da série E: um ecrã ePaper monocromático de alta resolução, com 10,3 polegadas, ecrã tátil, 16 níveis de cinzento e atualização parcial. É uma boa opção para painéis Home Assistant, desde que tenhas em conta o comportamento de atualização do ePaper e os requisitos de versão do ESPHome."

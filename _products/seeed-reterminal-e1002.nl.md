@@ -6,7 +6,7 @@ toc_label: Inhoud
 internal_links: true
 page_id: product-seeed-reterminal-e1002
 translation_id: seeed-reterminal-e1002
-available_languages: [en, it, nl, pl, pt]
+available_languages: [en, de, es, fr, it, nl, pl, pt]
 english_url: /nl/products/seeed-reterminal-e1002/
 title: "Seeed Studio reTerminal E1002: 7,3-inch Spectra 6-kleurenePaper-scherm"
 product_verdict: "Een compacte ePaper-terminal in kleur voor afbeeldingen, mededelingen en dashboards die af en toe worden bijgewerkt. Spectra 6 is het belangrijkste pluspunt, maar volledige schermverversing en het ontbreken van touch maken hem minder geschikt voor interactieve of vaak bijgewerkte interfaces."

@@ -6,7 +6,7 @@ toc_label: Inhoud
 internal_links: true
 page_id: product-seeed-reterminal-e1001
 translation_id: seeed-reterminal-e1001
-available_languages: [en, it, nl, pl, pt]
+available_languages: [en, de, es, fr, it, nl, pl, pt]
 english_url: /nl/products/seeed-reterminal-e1001/
 title: "Seeed Studio reTerminal E1001: 7,5-inch monochroom ePaper-scherm"
 product_verdict: "Een praktisch 7,5-inch monochroom ePaper-terminal voor energiezuinige dashboards en informatieborden. De gedeeltelijke verversing is sneller dan bij de E1002 in kleur, maar de vier grijsniveaus en het ontbreken van touch beperken interactief gebruik."
