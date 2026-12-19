@@ -140,6 +140,11 @@ De XIAO ESP32S3 en XIAO ESP32S3 Sense hebben dezelfde headerindeling op het hoof
 
 Seeed reserveert D11 en D12 standaard voor de microfoon. Hergebruik vereist een aanpassing van de J1/J2-verbinding op het uitbreidingsboard.
 
+<figure class="xiao-pinout-figure">
+  <img src="/assets/images/products/xiao-esp32s3-sense-pinout.svg" alt="Pinoutdiagram van de XIAO ESP32S3 Sense" width="1200" height="900" loading="eager" style="width:100%;height:auto;">
+  <figcaption>Originele pinoutreferentie van Embedded Nerd. Het diagram is schematisch en niet op schaal; controleer vóór het aansluiten de boardrevisie en perifere configuratie.</figcaption>
+</figure>
+
 ## Productfoto's
 
 <div class="product-image-gallery" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem;margin:1.5rem 0;">
@@ -237,6 +242,10 @@ Seeed vermeldt dat de fabrieksfirmware sinds juni 2025 standaard een Wi-Fi-toega
 
 De specificaties volgen de Seeed Studio Wiki (gecontroleerd op 7 november 2026). Seeed vermeldt dat de camera wordt vervangen door de OV5640 met autofocus in plaats van de OV3660 en dat borden tijdens deze overgang met een van beide camera's kunnen worden geleverd.
 
+## Afmetingen en fysieke omvang van de XIAO ESP32S3 Sense
+
+Het hoofdboard van de XIAO ESP32S3 meet **21 × 17,8 mm**. Met de Sense-uitbreidingskaart en camera gemonteerd is het geheel ongeveer **21 × 17,8 × 15 mm** groot. Houd extra ruimte vrij voor de cameramodule, connector en kabelgeleiding.
+
 ## Stroomverbruik en batterijgebruik
 
 Typische waarden die Seeed publiceert voor de Sense **met aangesloten uitbreidingskaart**:
@@ -320,6 +329,14 @@ Ja. Het bord heeft laadbeheer voor Li-ion-batterijen en batterijpads. Wanneer he
 ### Wordt het bord met pinheaders geleverd?
 
 Seeed levert het bord standaard zonder pinheaders. Controleer of de aanbieding vermeldt dat de headers zijn voorgesoldeerd, of soldeer ze zelf.
+
+### Welke microSD-kaart ondersteunt de XIAO ESP32S3 Sense?
+
+Seeed documenteert ondersteuning voor microSD-kaarten tot **32 GB, geformatteerd als FAT**. De kaart zit op de Sense-uitbreidingskaart en gebruikt SPI via D8 (SCK), D9 (MISO) en D10 (MOSI), met GPIO21 als chipselect. GPIO21 is ook verbonden met de gebruikers-led. Gebruik de led daarom niet onafhankelijk wanneer de SD-kaart actief is.
+
+### Wat zijn de afmetingen van de XIAO ESP32S3 Sense?
+
+Het hoofdboard meet **21 × 17,8 mm**. Met de uitbreidingskaart gemonteerd is het geheel ongeveer **21 × 17,8 × 15 mm** groot. Houd extra ruimte vrij voor de camera en connector.
 
 ### Werkt de XIAO ESP32S3 Sense met MicroPython?
 

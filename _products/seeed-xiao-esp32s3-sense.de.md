@@ -133,6 +133,11 @@ Das XIAO ESP32S3 und das XIAO ESP32S3 Sense haben dasselbe Header-Pinlayout auf 
 
 Seeed reserviert D11 und D12 standardmäßig für das Mikrofon. Eine anderweitige Nutzung erfordert eine Änderung der J1/J2-Verbindung auf der Erweiterungsplatine.
 
+<figure class="xiao-pinout-figure">
+  <img src="/assets/images/products/xiao-esp32s3-sense-pinout.svg" alt="Pinout-Diagramm des XIAO ESP32S3 Sense" width="1200" height="900" loading="eager" style="width:100%;height:auto;">
+  <figcaption>Originale Pinout-Referenz von Embedded Nerd. Das Diagramm ist schematisch und nicht maßstabsgetreu; prüfen Sie vor dem Verdrahten die Board-Revision und die Peripheriekonfiguration.</figcaption>
+</figure>
+
 ## Produktbilder
 
 <div class="product-image-gallery" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem;margin:1.5rem 0;">
@@ -230,6 +235,10 @@ Laut Seeed aktiviert die ab Juni 2025 ausgelieferte Werksfirmware standardmäßi
 
 Die technischen Angaben basieren auf dem Seeed Studio Wiki (Stand: 7. November 2026). Seeed stellt die Kamera derzeit von OV3660 auf OV5640 mit Autofokus um. Während dieser Umstellung können Platinen mit beiden Kameravarianten ausgeliefert werden.
 
+## Abmessungen und Baugröße des XIAO ESP32S3 Sense
+
+Die Hauptplatine des XIAO ESP32S3 misst **21 × 17,8 mm**. Mit montierter Sense-Erweiterungsplatine und Kamera beträgt die Gesamtabmessung ungefähr **21 × 17,8 × 15 mm**. Planen Sie zusätzlichen Freiraum für Kameramodul, Steckverbinder und Kabelführung ein.
+
 ## Stromverbrauch und Akkubetrieb
 
 Typische von Seeed veröffentlichte Werte für das Sense **mit angeschlossener Erweiterungsplatine**:
@@ -315,6 +324,14 @@ Ja. Die Platine verfügt über eine Ladeelektronik für Li-Ionen-Akkus und entsp
 ### Werden Stiftleisten mitgeliefert?
 
 Seeed liefert die Platine standardmäßig ohne Stiftleisten. Prüfen Sie, ob das Angebot eine bereits bestückte Variante enthält, oder löten Sie eigene Header an.
+
+### Welche microSD-Karte unterstützt das XIAO ESP32S3 Sense?
+
+Seeed dokumentiert microSD-Karten mit bis zu **32 GB im FAT-Format**. Die Karte sitzt auf der Sense-Erweiterungsplatine und verwendet SPI über D8 (SCK), D9 (MISO) und D10 (MOSI), mit GPIO21 als Chip-Select. GPIO21 ist außerdem mit der Benutzer-LED verbunden. Verwenden Sie die LED daher nicht unabhängig, während die SD-Karte aktiv ist.
+
+### Welche Abmessungen hat das XIAO ESP32S3 Sense?
+
+Die Hauptplatine misst **21 × 17,8 mm**. Mit montierter Erweiterungsplatine beträgt die Gesamtabmessung ungefähr **21 × 17,8 × 15 mm**. Planen Sie zusätzlichen Platz für Kamera und Steckverbinder ein.
 
 ### Funktioniert das XIAO ESP32S3 Sense mit MicroPython?
 
