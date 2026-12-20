@@ -38,7 +38,7 @@ image: "https://media-cdn.seeedstudio.com/media/catalog/product/cache/48035b5512
 alt: "Seeed Studio reTerminal E1004 avec écran ePaper couleur Spectra 6 de 13,3 pouces"
 excerpt: "Seeed Studio reTerminal E1004 avec écran ePaper couleur Spectra 6 de 13,3 pouces, ESP32-S3, batterie de 5000 mAh, Wi-Fi et Bluetooth."
 description: "Le Seeed Studio reTerminal E1004 est un terminal ePaper couleur de 13,3 pouces basé sur ESP32-S3. Il associe un écran E Ink Spectra 6, une batterie de 5000 mAh, le Wi-Fi, le Bluetooth, le stockage microSD et la prise en charge de SenseCraft HMI, Arduino et ESPHome."
-permalink: /fr/products/seeed-reterminal-e1004/
+permalink: /products/seeed-reterminal-e1004/
 header:
   og_image: "https://media-cdn.seeedstudio.com/media/catalog/product/cache/48035b5512857d0ab907b31a092da78f/2/-/2-reterminal-e1004-epaper-display.jpg"
   og_image_alt: "Seeed Studio reTerminal E1004 avec écran ePaper couleur de 13,3 pouces"
