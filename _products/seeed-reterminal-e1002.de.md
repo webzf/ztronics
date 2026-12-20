@@ -36,7 +36,7 @@ image: "https://files.seeedstudio.com/wiki/reterminal_e10xx/img/25.jpg"
 alt: "Seeed Studio reTerminal E1002 mit 7,3-Zoll-Farb-ePaper-Display"
 excerpt: "Ein 7,3-Zoll-Spectra-6-Farb-ePaper-Terminal mit ESP32-S3 für digitale Bilderrahmen, visuelle Hinweise und gelegentlich aktualisierte Dashboards."
 description: "Ein 7,3-Zoll-ESP32-S3-ePaper-Terminal mit Spectra-6-Farbdarstellung für Bilderrahmen, Hinweise und Dashboards mit seltenen Aktualisierungen."
-permalink: /de/products/seeed-reterminal-e1002/
+permalink: /products/seeed-reterminal-e1002/
 header:
   og_image: "https://files.seeedstudio.com/wiki/reterminal_e10xx/img/25.jpg"
   og_image_alt: "Seeed Studio reTerminal E1002 mit 7,3-Zoll-Farb-ePaper-Display"

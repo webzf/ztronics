@@ -36,7 +36,7 @@ image: "https://files.seeedstudio.com/wiki/reterminal_e10xx/img/25.jpg"
 alt: "Seeed Studio reTerminal E1002 avec écran ePaper couleur Spectra 6 de 7,3 pouces"
 excerpt: "Terminal ePaper ESP32-S3 Spectra 6 couleur de 7,3 pouces pour cadres photo, avis visuels et tableaux de bord mis à jour occasionnellement."
 description: "Terminal ePaper ESP32-S3 Spectra 6 couleur de 7,3 pouces pour cadres photo, avis et tableaux de bord avec des mises à jour peu fréquentes."
-permalink: /fr/products/seeed-reterminal-e1002/
+permalink: /products/seeed-reterminal-e1002/
 header:
   og_image: "https://files.seeedstudio.com/wiki/reterminal_e10xx/img/25.jpg"
   og_image_alt: "Seeed Studio reTerminal E1002 avec écran ePaper couleur Spectra 6 de 7,3 pouces"
