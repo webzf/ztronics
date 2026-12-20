@@ -36,7 +36,7 @@ image: "https://files.seeedstudio.com/wiki/reterminal_e10xx/img/24.jpg"
 alt: "Seeed Studio reTerminal E1001 mit monochromem 7,5-Zoll-ePaper-Display"
 excerpt: "Monochromes 7,5-Zoll-ESP32-S3-ePaper-Terminal mit vier Graustufen und Teilaktualisierung für Informationstafeln, Kalender und energiesparende Dashboards."
 description: "Monochromes 7,5-Zoll-ESP32-S3-ePaper-Terminal mit vier Graustufen, Teilaktualisierung und energiesparendem Betrieb für Informationsanzeigen."
-permalink: /de/products/seeed-reterminal-e1001/
+permalink: /products/seeed-reterminal-e1001/
 header:
   og_image: "https://files.seeedstudio.com/wiki/reterminal_e10xx/img/24.jpg"
   og_image_alt: "Seeed Studio reTerminal E1001 mit monochromem 7,5-Zoll-ePaper-Display"
