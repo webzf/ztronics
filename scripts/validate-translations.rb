@@ -126,6 +126,31 @@ italian_files.each do |it_path|
   puts "Italian translation: #{slug} PASS"
 end
 
+# Validate localized routes for the reTerminal E1001-E1004 German, Spanish and French pages.
+%w[de es fr].each do |language|
+  %w[e1001 e1002 e1003 e1004].each do |model|
+    slug = "seeed-reterminal-#{model}"
+    translated_path = File.join(PRODUCTS_DIR, "#{slug}.#{language}.md")
+    next unless File.file?(translated_path)
+
+    begin
+      translated_data = parse_product(translated_path)
+    rescue StandardError => e
+      errors << "#{translated_path}: #{e.message}"
+      next
+    end
+
+    expected_permalink = "/products/#{slug}/"
+    expected_url = "/#{language}#{expected_permalink}"
+    translation_key = translated_data["translation_id"] || translated_data["product_id"].to_s
+
+    errors << "#{translated_path}: lang must be #{language}" unless translated_data["lang"] == language
+    errors << "#{translated_path}: permalink must be #{expected_permalink} (Polyglot adds the language prefix)" unless translated_data["permalink"] == expected_permalink
+    errors << "#{translated_path}: available_languages must include #{language}" unless Array(translated_data["available_languages"]).include?(language)
+    errors << "#{translated_path}: missing or incorrect #{language} route in _data/language_urls.yml" unless language_urls.dig(translation_key, language) == expected_url
+  end
+end
+
 required_ui = {
   "_includes/language-switcher.html" => ["Scegli la lingua", "Italiano"],
   "_includes/masthead.html" => ["Navigazione principale", "Apri la ricerca", "Apri il menu"],
