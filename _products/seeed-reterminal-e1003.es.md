@@ -37,7 +37,7 @@ image: "https://files.seeedstudio.com/wiki/reterminal_e10xx/img/e1003/2-reTermin
 alt: "Seeed Studio reTerminal E1003 con pantalla táctil ePaper monocromática de 10,3 pulgadas"
 excerpt: "Terminal ePaper monocromático ESP32-S3 de 10,3 pulgadas con tacto capacitivo, 16 niveles de gris, actualización parcial y compatibilidad con Home Assistant."
 description: "Terminal ePaper monocromático ESP32-S3 de 10,3 pulgadas con pantalla táctil capacitiva, actualización parcial y compatibilidad ESPHome para proyectos Home Assistant."
-permalink: /es/products/seeed-reterminal-e1003/
+permalink: /products/seeed-reterminal-e1003/
 header:
   og_image: "https://files.seeedstudio.com/wiki/reterminal_e10xx/img/e1003/2-reTerminal-E1003-Epaper-Display.jpg"
   og_image_alt: "Seeed Studio reTerminal E1003 con pantalla táctil ePaper monocromática de 10,3 pulgadas"
