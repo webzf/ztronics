@@ -37,7 +37,7 @@ image: "https://files.seeedstudio.com/wiki/reterminal_e10xx/img/e1003/2-reTermin
 alt: "Seeed Studio reTerminal E1003 mit monochromem 10,3-Zoll-ePaper-Touchdisplay"
 excerpt: "Ein monochromes 10,3-Zoll-ESP32-S3-ePaper-Terminal mit kapazitivem Touch, 16 Graustufen, Teilaktualisierung und Home-Assistant-Unterstützung."
 description: "Ein monochromes 10,3-Zoll-ESP32-S3-ePaper-Terminal mit kapazitivem Touchscreen, Teilaktualisierung und ESPHome-Unterstützung für Home-Assistant-Projekte."
-permalink: /de/products/seeed-reterminal-e1003/
+permalink: /products/seeed-reterminal-e1003/
 header:
   og_image: "https://files.seeedstudio.com/wiki/reterminal_e10xx/img/e1003/2-reTerminal-E1003-Epaper-Display.jpg"
   og_image_alt: "Seeed Studio reTerminal E1003 mit monochromem 10,3-Zoll-ePaper-Touchdisplay"
