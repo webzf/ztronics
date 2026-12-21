@@ -143,6 +143,50 @@ else
   errors << "Missing selector catalog at #{catalog_path}"
 end
 
+
+# Affiliate links in rendered source must carry all required disclosure/security attributes.
+# Detect both HTML anchors and Markdown links with kramdown attributes.
+affiliate_url_pattern = /(?:[?&]tag=|s\\.click\\.aliexpress\\.com|sensecap_affiliate=|[?&]affiliate(?:_id)?=)/i
+required_affiliate_rel = %w[nofollow sponsored noopener]
+source_files = Dir.glob(File.join(ROOT, "**", "*.{md,html,liquid}")).reject do |file|
+  file.match?(%r{/(?:\\.git|_site|vendor|node_modules)/})
+end
+
+source_files.each do |file|
+  source = File.read(file, encoding: "UTF-8")
+  relative_path = file.delete_prefix("#{ROOT}/")
+
+  # HTML anchors, including multi-line opening tags.
+  source.to_enum(:scan, /<a\\b[^>]*>/im).each do
+    anchor = Regexp.last_match[0]
+    href = anchor[/\\bhref\\s*=\\s*["']([^"']+)["']/i, 1]
+    next unless href && href.match?(affiliate_url_pattern)
+
+    rel = anchor[/\\brel\\s*=\\s*["']([^"']+)["']/i, 1].to_s.split(/\\s+/)
+    missing = required_affiliate_rel - rel
+    next if missing.empty?
+
+    line = source[0...Regexp.last_match.begin(0)].count("\\n") + 1
+    errors << "#{relative_path}:#{line}: affiliate link missing rel tokens: #{missing.join(", ")}"
+  end
+
+  # Markdown links with optional kramdown attribute lists.
+  source.to_enum(:scan, /\\[[^\\]]+\\]\\((https?:\\/\\/[^)\\s]+)\\)(?:\\{([^}]*)\\})?/).each do
+    match = Regexp.last_match
+    url = match[1]
+    next unless url.match?(affiliate_url_pattern)
+
+    attributes = match[2].to_s
+    rel_value = attributes[/\\brel\\s*=\\s*["']([^"']+)["']/i, 1].to_s
+    rel = rel_value.split(/\\s+/)
+    missing = required_affiliate_rel - rel
+    next if missing.empty?
+
+    line = source[0...match.begin(0)].count("\\n") + 1
+    errors << "#{relative_path}:#{line}: affiliate Markdown link missing rel tokens: #{missing.join(", ")}"
+  end
+end
+
 if errors.any?
   warn "Commerce validation failed:"
   errors.each { |error| warn " - #{error}" }
