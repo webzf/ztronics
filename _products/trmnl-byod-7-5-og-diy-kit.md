@@ -107,7 +107,7 @@ It is a hardware route into the TRMNL BYOD ecosystem, but it is not a complete b
 </figure>
 
 <div class="en-product-cta__buttons">
-  <a class="en-buy-button" href="https://www.seeedstudio.com/TRMNL-7-5-Inch-OG-DIY-Kit-p-6481.html?sensecap_affiliate=3jSyuVk&referring_service=link" target="_blank" rel="nofollow noopener">
+  <a class="en-buy-button" href="https://www.seeedstudio.com/TRMNL-7-5-Inch-OG-DIY-Kit-p-6481.html?sensecap_affiliate=3jSyuVk&referring_service=link" target="_blank" rel="nofollow sponsored noopener">
     <span class="en-buy-icon"><i class="fas fa-store"></i></span>
     <span class="en-buy-text"><strong>Buy from Seeed Studio</strong><small>Official manufacturer store · check current price and shipping</small></span>
     <span class="en-buy-arrow"><i class="fas fa-chevron-right"></i></span>
