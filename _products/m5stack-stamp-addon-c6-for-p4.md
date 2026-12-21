@@ -152,7 +152,7 @@ The module adds Wi-Fi; it does not replace the Ethernet interface.
 
 The AliExpress affiliate link below was supplied for this product. Confirm that the listing and selected option are specifically for **M5Stack Stamp-AddOn C6 For P4 (A172)** before ordering.
 
-[Check the Stamp-AddOn C6 For P4 on AliExpress](https://s.click.aliexpress.com/e/_c3th2nsV)
+[Check the Stamp-AddOn C6 For P4 on AliExpress](https://s.click.aliexpress.com/e/_c3th2nsV){: rel="nofollow sponsored noopener" target="_blank"}
 
 *Affiliate disclosure: Embedded Nerd may earn a commission from qualifying purchases through this link, at no additional cost to you.*
 
