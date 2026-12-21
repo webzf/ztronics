@@ -1,4 +1,28 @@
 #----------------
+wt32-sc01-plus:
+
+  preferred_store: aliexpress
+
+  notes: "AliExpress affiliate link supplied by the site owner. Confirm the listing is the WT32-SC01 PLUS / Smart Panlee SC01 Plus ESP32-S3 version, not the original WT32-SC01."
+
+  disclaimer: "Embedded Nerd may earn a commission from qualifying purchases at no extra cost to you."
+
+  badges:
+    recommended: false
+    editor_choice: true
+    best_value: false
+    fast_shipping: false
+
+  stores:
+    aliexpress:
+      enabled: true
+      affiliate: true
+      affiliate_url: "https://s.click.aliexpress.com/e/_c45QMy8l"
+      last_verified: "2026-12-21"
+
+#----------------
+
+#----------------
 guition-jc4827w543:
 
   preferred_store: aliexpress
