@@ -158,7 +158,9 @@ source_files.each do |file|
 
   # HTML anchors, including multi-line opening tags.
   source.to_enum(:scan, /<a\\b[^>]*>/im).each do
-    anchor = Regexp.last_match[0]
+    match = Regexp.last_match
+    anchor = match[0]
+    anchor_start = match.begin(0)
     href = anchor[/\\bhref\\s*=\\s*["']([^"']+)["']/i, 1]
     next unless href && href.match?(affiliate_url_pattern)
 
@@ -166,7 +168,7 @@ source_files.each do |file|
     missing = required_affiliate_rel - rel
     next if missing.empty?
 
-    line = source[0...Regexp.last_match.begin(0)].count("\\n") + 1
+    line = source[0...anchor_start].count("\\n") + 1
     errors << "#{relative_path}:#{line}: affiliate link missing rel tokens: #{missing.join(", ")}"
   end
 
