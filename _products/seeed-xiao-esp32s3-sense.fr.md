@@ -94,7 +94,7 @@ Si vous avez seulement besoin de la carte standard sans caméra, microphone ni e
 Avant de connecter des périphériques externes, faites attention aux **broches partagées** : le microphone, la carte SD et la LED utilisateur utilisent certains GPIO également présents sur le connecteur. Les tableaux ci-dessous détaillent ces affectations.
 
 <div class="en-product-cta__buttons">
-  <a class="en-buy-button" href="https://s.click.aliexpress.com/e/_c3KZgywe" target="_blank" rel="nofollow sponsored noopener"><span class="en-buy-icon"><i class="fas fa-cart-shopping"></i></span><span class="en-buy-text"><strong>Voir le prix — XIAO ESP32S3 Sense — $20.48</strong><small>AliExpress · Vérifiez la version caméra et les barrettes</small></span><span class="en-buy-arrow"><i class="fas fa-chevron-right"></i></span></a>
+  <a class="en-buy-button" href="https://s.click.aliexpress.com/e/_c3KZgywe" target="_blank" rel="nofollow sponsored noopener"><span class="en-buy-icon"><i class="fas fa-cart-shopping"></i></span><span class="en-buy-text"><strong>Voir le prix — XIAO ESP32S3 Sense — $20.48</strong><small>AliExpress · Vérifiez la version caméra et les barrettes</small><span style="display:inline-block;margin-top:5px;padding:3px 8px;border-radius:12px;background:#e8f5e9;color:#216e39;font-size:11px;font-weight:600;"><i class="fas fa-truck"></i> Expédié depuis l’Europe</span></span><span class="en-buy-arrow"><i class="fas fa-chevron-right"></i></span></a>
   <a class="en-buy-button" href="https://www.amazon.com/Seeed-Studio-XIAO-ESP32-Sense/dp/B0C69FFVHH?tag=embeddednerd2-20" target="_blank" rel="nofollow sponsored noopener"><span class="en-buy-icon"><i class="fab fa-amazon"></i></span><span class="en-buy-text"><strong>Voir le prix — Amazon — $27.99</strong><small>Vérifiez la version Sense et le contenu du colis</small></span><span class="en-buy-arrow"><i class="fas fa-chevron-right"></i></span></a>
 
   <a class="en-buy-button" href="https://www.seeedstudio.com/Seeed-Studio-XIAO-ESP32S3-Sense-Pre-Soldered-p-6335.html?sensecap_affiliate=3jSyuVk&referring_service=link" target="_blank" rel="nofollow sponsored noopener"><span class="en-buy-icon"><i class="fas fa-store"></i></span><span class="en-buy-text"><strong>Acheter chez Seeed Studio — $19.90</strong><small>Boutique officielle · version avec broches pré-soudées</small></span><span class="en-buy-arrow"><i class="fas fa-chevron-right"></i></span></a>
@@ -266,7 +266,7 @@ En tant que site affilié, Embedded Nerd peut recevoir une commission sur les ac
 
 
 <ul>
-  <li><a href="https://s.click.aliexpress.com/e/_c3KZgywe" target="_blank" rel="nofollow sponsored noopener">AliExpress — vérifier le prix et la variante</a></li>
+  <li><a href="https://s.click.aliexpress.com/e/_c3KZgywe" target="_blank" rel="nofollow sponsored noopener">AliExpress — vérifier le prix et la variante</a> <span style="display:inline-block;margin-top:5px;padding:3px 8px;border-radius:12px;background:#e8f5e9;color:#216e39;font-size:11px;font-weight:600;"><i class="fas fa-truck"></i> Expédié depuis l’Europe</span></li>
   <li><a href="https://www.amazon.com/Seeed-Studio-XIAO-ESP32-Sense/dp/B0C69FFVHH?tag=embeddednerd2-20" target="_blank" rel="nofollow sponsored noopener">Amazon — Seeed Studio XIAO ESP32S3 Sense</a></li>
   <li><a href="https://www.seeedstudio.com/Seeed-Studio-XIAO-ESP32S3-Sense-Pre-Soldered-p-6335.html?sensecap_affiliate=3jSyuVk&referring_service=link" target="_blank" rel="nofollow sponsored noopener">Seeed Studio XIAO ESP32S3 Sense — boutique officielle</a></li>
 </ul>
