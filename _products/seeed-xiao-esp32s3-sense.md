@@ -289,7 +289,7 @@ As an affiliate, Embedded Nerd may earn a commission from qualifying purchases a
 
 
 <ul>
-  <li><a href="https://s.click.aliexpress.com/e/_c3geFtkh" target="_blank" rel="nofollow sponsored noopener">AliExpress — check price and board variant</a></li>
+  <li><a href="https://s.click.aliexpress.com/e/_c3KZgywe" target="_blank" rel="nofollow sponsored noopener">AliExpress — check price and board variant</a></li>
   <li><a href="https://www.amazon.com/Seeed-Studio-XIAO-ESP32-Sense/dp/B0C69FFVHH?tag=embeddednerd2-20" target="_blank" rel="nofollow sponsored noopener">Amazon — Seeed Studio XIAO ESP32S3 Sense</a></li>
   <li><a href="https://www.seeedstudio.com/Seeed-Studio-XIAO-ESP32S3-Sense-Pre-Soldered-p-6335.html?sensecap_affiliate=3jSyuVk&referring_service=link" target="_blank" rel="nofollow sponsored noopener">Seeed Studio XIAO ESP32S3 Sense (Pre-Soldered) — official store</a></li>
 </ul>
