@@ -140,6 +140,8 @@ Je nach Priorität kann ein anderes Modell besser passen:
 
 Der [Embedded-Nerd-Vergleich der reTerminal E Series](/seeed-reterminal-e-series-comparison/) stellt Displaygröße, Farbe, Touch, Aktualisierung, Akku und Softwarekompatibilität gegenüber.
 
+{% include product-stock-notice.html %}
+
 ## Bezugsquelle
 
 Prüfe im offiziellen Seeed-Studio-Angebot den aktuellen Preis, die Verfügbarkeit, das Versandziel und den Lieferumfang.
