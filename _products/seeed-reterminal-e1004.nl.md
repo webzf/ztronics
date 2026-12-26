@@ -173,6 +173,8 @@ De E1004 is een gespecialiseerd display. Houd rekening met de volgende beperking
 
 De ingebouwde batterij heeft een capaciteit van 5000 mAh. Seeed noemt een gebruiksduur tot zes maanden, maar dit is een schatting van de fabrikant en geen garantie. Verversingsfrequentie, draadloze activiteit, firmware en gebruiksomstandigheden beïnvloeden het werkelijke verbruik. Plan op basis van het verwachte aantal updates, niet alleen op basis van de maximale opgegeven gebruiksduur.
 
+{% include product-stock-notice.html %}
+
 ## Waar koop je de Seeed reTerminal E1004?
 
 De officiële Seeed Studio-winkel is de aankoopbron voor dit product. Controleer vóór het bestellen de actuele prijs, voorraad, verzendbestemming en inhoud van de verpakking.
