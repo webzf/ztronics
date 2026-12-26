@@ -216,7 +216,6 @@ Der E1004 ist ein Spezialdisplay. Beachte bei der Auswahl:
 - Farbe in kleinerem Format benötigt wird: Vergleiche den 7,3-Zoll-E1002.
 - Eine reaktionsschnelle Oberfläche benötigt wird: Ein herkömmliches ESP32-LCD- oder AMOLED-Display ist besser geeignet.
 
-{% include product-stock-notice.html %}
 
 ## Bezugsquelle für das Seeed reTerminal E1004
 
