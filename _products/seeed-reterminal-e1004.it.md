@@ -204,6 +204,8 @@ L'E1004 è un display specializzato e i suoi limiti sono importanti nella scelta
 - Vuoi il colore in un formato più compatto: confronta E1002 da 7,3 pollici.
 - Vuoi un'interfaccia reattiva: un display LCD o AMOLED tradizionale per ESP32 è una scelta migliore.
 
+{% include product-stock-notice.html %}
+
 ## Dove acquistare il Seeed reTerminal E1004
 
 Il negozio ufficiale Seeed Studio è il riferimento per l'acquisto di questo prodotto. Prima dell'ordine, verifica direttamente con Seeed il prezzo aggiornato, la disponibilità, la destinazione di spedizione e il contenuto della confezione.

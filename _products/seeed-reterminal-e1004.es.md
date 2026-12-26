@@ -216,6 +216,8 @@ El E1004 es una pantalla especializada. Ten en cuenta:
 - Necesitas color en un formato más pequeño: compara el E1002 de 7,3 pulgadas.
 - Necesitas una interfaz ágil: una pantalla LCD o AMOLED convencional para ESP32 es mejor opción.
 
+{% include product-stock-notice.html %}
+
 ## Dónde comprar el Seeed reTerminal E1004
 
 La tienda oficial de Seeed Studio es el punto de compra de este producto. Comprueba el precio, las existencias, el destino de envío y el contenido del paquete antes de realizar el pedido.

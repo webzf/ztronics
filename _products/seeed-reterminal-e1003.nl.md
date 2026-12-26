@@ -154,6 +154,8 @@ De E1003 is de interessantste keuze uit de E-serie wanneer directe bediening via
 
 Vergelijk schermgrootte, kleur, touch, verversing, batterij en softwarecompatibiliteit in de [Embedded Nerd-vergelijking van de reTerminal E-serie](/seeed-reterminal-e-series-comparison/).
 
+{% include product-stock-notice.html %}
+
 ## Waar te koop
 
 Controleer de officiële Seeed Studio-productpagina voor actuele prijzen, voorraad, verzendbestemming en inhoud van de verpakking.

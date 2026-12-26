@@ -173,6 +173,8 @@ E1004 to wyspecjalizowany wyświetlacz. Przed wyborem uwzględnij następujące 
 
 Wbudowany akumulator ma pojemność 5000 mAh. Seeed deklaruje czas pracy do sześciu miesięcy, ale jest to szacunek producenta, a nie gwarancja. Częstotliwość odświeżania, aktywność sieci bezprzewodowej, firmware i warunki pracy wpływają na rzeczywiste zużycie energii. Planuj na podstawie przewidywanej liczby aktualizacji, a nie wyłącznie maksymalnej deklarowanej wartości.
 
+{% include product-stock-notice.html %}
+
 ## Gdzie kupić Seeed reTerminal E1004
 
 Oficjalny sklep Seeed Studio jest źródłem zakupu tego produktu. Przed zamówieniem sprawdź aktualną cenę, dostępność, miejsce wysyłki i zawartość zestawu.

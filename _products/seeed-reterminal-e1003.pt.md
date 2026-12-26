@@ -154,6 +154,8 @@ O E1003 é a escolha mais interessante da série E quando a interação direta p
 
 Para comparar dimensões, cor, toque, atualização, bateria e compatibilidade de software, consulta a [comparação reTerminal E Series do Embedded Nerd](/seeed-reterminal-e-series-comparison/).
 
+{% include product-stock-notice.html %}
+
 ## Onde comprar
 
 Consulta a página oficial da Seeed Studio para verificar o preço atual, disponibilidade, destino de envio e conteúdo da embalagem.

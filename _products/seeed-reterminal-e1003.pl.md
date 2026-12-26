@@ -154,6 +154,8 @@ E1003 to najlepszy wybór z serii E, gdy bezpośrednia obsługa dotykowa jest wa
 
 Porównanie rozmiaru, kolorów, dotyku, odświeżania, akumulatora i zgodności oprogramowania znajdziesz w [porównaniu reTerminal E Series przygotowanym przez Embedded Nerd](/seeed-reterminal-e-series-comparison/).
 
+{% include product-stock-notice.html %}
+
 ## Gdzie kupić
 
 Sprawdź oficjalną ofertę Seeed Studio, aby poznać aktualną cenę, dostępność, koszt wysyłki i zawartość zestawu.
