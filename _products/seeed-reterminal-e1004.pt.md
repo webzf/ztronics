@@ -173,6 +173,8 @@ O E1004 é um ecrã especializado. Antes de o escolher, considera estas limitaç
 
 A bateria integrada tem uma capacidade de 5000 mAh. A Seeed anuncia uma autonomia de até seis meses, mas trata-se de uma estimativa do fabricante, não de uma garantia. A frequência de atualização, atividade sem fios, firmware e condições de funcionamento afetam o consumo real. Planeia em função do número de atualizações previsto, e não apenas do valor máximo anunciado.
 
+{% include product-stock-notice.html %}
+
 ## Onde comprar o Seeed reTerminal E1004
 
 A loja oficial da Seeed Studio é a referência de compra deste produto. Antes de encomendar, verifica o preço atual, stock, destino de envio e conteúdo da embalagem.
