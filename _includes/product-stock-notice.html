@@ -1,0 +1,21 @@
+{% assign stock_lang = page.lang | default: 'en' %}
+{% assign stock_prefix = '' %}
+{% unless stock_lang == 'en' %}{% assign stock_prefix = '/' | append: stock_lang %}{% endunless %}
+{% case stock_lang %}
+{% when 'de' %}{% assign stock_message = 'Nur auf Rückbestellung verfügbar: Dieses Modell ist derzeit nicht auf Lager.' %}{% assign stock_alt = 'Alternativen ansehen:' %}{% assign stock_e1001 = 'E1001 ansehen' %}{% assign stock_e1002 = 'E1002 ansehen' %}
+{% when 'es' %}{% assign stock_message = 'Solo disponible bajo pedido: este modelo está actualmente agotado.' %}{% assign stock_alt = 'Ver alternativas:' %}{% assign stock_e1001 = 'Ver E1001' %}{% assign stock_e1002 = 'Ver E1002' %}
+{% when 'fr' %}{% assign stock_message = 'Disponible uniquement sur commande : ce modèle est actuellement en rupture de stock.' %}{% assign stock_alt = 'Voir les alternatives :' %}{% assign stock_e1001 = 'Voir E1001' %}{% assign stock_e1002 = 'Voir E1002' %}
+{% when 'it' %}{% assign stock_message = 'Disponibile solo su ordinazione: questo modello è attualmente esaurito.' %}{% assign stock_alt = 'Scopri le alternative:' %}{% assign stock_e1001 = 'Vedi E1001' %}{% assign stock_e1002 = 'Vedi E1002' %}
+{% when 'nl' %}{% assign stock_message = 'Alleen op bestelling: dit model is momenteel niet op voorraad.' %}{% assign stock_alt = 'Bekijk alternatieven:' %}{% assign stock_e1001 = 'Bekijk E1001' %}{% assign stock_e1002 = 'Bekijk E1002' %}
+{% when 'pl' %}{% assign stock_message = 'Dostępny wyłącznie na zamówienie: ten model jest obecnie niedostępny w magazynie.' %}{% assign stock_alt = 'Zobacz alternatywy:' %}{% assign stock_e1001 = 'Zobacz E1001' %}{% assign stock_e1002 = 'Zobacz E1002' %}
+{% when 'pt' %}{% assign stock_message = 'Disponível apenas por encomenda (backorder): este modelo está atualmente esgotado.' %}{% assign stock_alt = 'Ver alternativas:' %}{% assign stock_e1001 = 'Ver E1001' %}{% assign stock_e1002 = 'Ver E1002' %}
+{% else %}{% assign stock_message = 'Backorder only: this model is currently out of stock and can only be ordered as a backorder.' %}{% assign stock_alt = 'Available alternatives:' %}{% assign stock_e1001 = 'View E1001' %}{% assign stock_e1002 = 'View E1002' %}
+{% endcase %}
+<div role="status" style="margin:1rem 0;padding:0.8rem 1rem;border:1px solid #d6a64b;border-left:4px solid #c58a24;border-radius:8px;background:rgba(197,138,36,0.08);">
+  <p style="margin:0 0 0.65rem;font-size:0.95rem;"><strong>{{ stock_message }}</strong></p>
+  <div style="display:flex;align-items:center;flex-wrap:wrap;gap:0.45rem;font-size:0.85rem;">
+    <span>{{ stock_alt }}</span>
+    <a href="{{ stock_prefix }}/products/seeed-reterminal-e1001/" style="display:inline-block;padding:0.25rem 0.6rem;border:1px solid currentColor;border-radius:5px;text-decoration:none;font-weight:600;">{{ stock_e1001 }}</a>
+    <a href="{{ stock_prefix }}/products/seeed-reterminal-e1002/" style="display:inline-block;padding:0.25rem 0.6rem;border:1px solid currentColor;border-radius:5px;text-decoration:none;font-weight:600;">{{ stock_e1002 }}</a>
+  </div>
+</div>
