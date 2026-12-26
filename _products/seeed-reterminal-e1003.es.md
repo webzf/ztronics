@@ -140,6 +140,8 @@ Elige otro modelo si tus prioridades son diferentes:
 
 Consulta la [comparativa Embedded Nerd de reTerminal E Series](/seeed-reterminal-e-series-comparison/) para comparar tamaño, color, tacto, actualización, batería y compatibilidad de software.
 
+{% include product-stock-notice.html %}
+
 ## Dónde comprar
 
 Consulta la ficha oficial de Seeed Studio para conocer el precio actual, disponibilidad, destino de envío y contenido del paquete.
