@@ -218,7 +218,6 @@ The E1004 is a specialist display, and its limitations are important when choosi
 - You need color in a smaller form factor: compare the 7.3-inch E1002.
 - You need a responsive user interface: a conventional ESP32 LCD or AMOLED display is a better choice.
 
-{% include product-stock-notice.html %}
 
 ## Where to buy the Seeed reTerminal E1004
 
