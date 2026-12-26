@@ -216,7 +216,6 @@ Le E1004 est un écran spécialisé. Tenez compte des points suivants :
 - Vous souhaitez la couleur dans un format plus compact : comparez le E1002 de 7,3 pouces.
 - Vous avez besoin d’une interface réactive : un écran LCD ou AMOLED ESP32 classique sera plus adapté.
 
-{% include product-stock-notice.html %}
 
 ## Où acheter le Seeed reTerminal E1004
 
