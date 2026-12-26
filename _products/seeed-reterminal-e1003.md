@@ -159,8 +159,7 @@ Choose another model if your priorities differ:
 - Choose **E1004** for a much larger full-color ePaper panel, without capacitive touch.
 
 For a side-by-side look at screen size, color, touch, refresh behavior, battery and software compatibility, see the [Embedded Nerd reTerminal E Series comparison](/seeed-reterminal-e-series-comparison/).
-
-{% include product-stock-notice.html %}
+ 
 
 ## Where to buy
 

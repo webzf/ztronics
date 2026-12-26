@@ -140,7 +140,6 @@ Choisissez un autre modèle si vos priorités sont différentes :
 
 Consultez le [comparatif Embedded Nerd de la reTerminal E Series](/seeed-reterminal-e-series-comparison/) pour comparer la taille, la couleur, le tactile, le rafraîchissement, la batterie et la compatibilité logicielle.
 
-{% include product-stock-notice.html %}
 
 ## Où acheter
 

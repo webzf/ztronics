@@ -60,6 +60,10 @@
     {% unless product.product_id == 'trmnl-byod-7-5-og-diy-kit' %}
     <div class="en-product-cta">
 
+      {% if product.product_id == "seeed-reterminal-e1003" or product.product_id == "seeed-reterminal-e1004" %}
+        {% include product-stock-notice.html %}
+      {% endif %}
+
       {% assign preferred = commerce.preferred_store %}
       {% assign store = commerce.stores[preferred] %}
       {% assign store_url = store.affiliate_url | default: store.product_url %}

@@ -139,8 +139,7 @@ Je nach Priorität kann ein anderes Modell besser passen:
 - **E1004:** deutlich größeres Spectra-6-Farbdisplay ohne kapazitiven Touch.
 
 Der [Embedded-Nerd-Vergleich der reTerminal E Series](/seeed-reterminal-e-series-comparison/) stellt Displaygröße, Farbe, Touch, Aktualisierung, Akku und Softwarekompatibilität gegenüber.
-
-{% include product-stock-notice.html %}
+ 
 
 ## Bezugsquelle
 
