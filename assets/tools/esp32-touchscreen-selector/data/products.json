@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.1",
+  "schema_version": "2.2",
   "products": [
     {
       "id": "ili9341-xpt2046-2-8-touchscreen",
@@ -2599,6 +2599,803 @@
       "manufacturer_sku": "JC4827W543C",
       "image": "/assets/images/products/jc4827w543-front.webp",
       "commerce_id": "guition-jc4827w543"
+    },
+    {
+      "id": "st7789-tft",
+      "name": "ST7789 TFT Display",
+      "manufacturer": "Sitronix",
+      "product_type": "display_module",
+      "category": "display_module",
+      "description": "ST7789 colour TFT controller family used in SPI display modules; exact panel size and resolution depend on the module.",
+      "product_url": "/products/st7789-tft/",
+      "tags": [
+        "ST7789",
+        "TFT",
+        "SPI"
+      ],
+      "esp32": {
+        "family": [
+          "ESP32",
+          "ESP32-S2",
+          "ESP32-S3",
+          "ESP32-C3",
+          "ESP32-C5",
+          "ESP32-C6"
+        ],
+        "exact_mcu": null,
+        "flash_mb": null,
+        "psram_mb": null
+      },
+      "display": {
+        "display_present": true,
+        "technology": "TFT",
+        "monochrome": false,
+        "color": true,
+        "shape": "rectangular",
+        "size_inches": null,
+        "resolution": null,
+        "controller": "ST7789",
+        "interface": "SPI"
+      },
+      "touch": {
+        "touch": false,
+        "touch_type": null,
+        "touch_controller": null,
+        "touch_interface": null
+      },
+      "hardware": {
+        "microsd": null,
+        "battery": null,
+        "battery_charging": null,
+        "audio": null,
+        "sensors": [],
+        "other_peripherals": []
+      },
+      "features": {
+        "battery": null,
+        "imu": null,
+        "rtc": null,
+        "audio": null
+      },
+      "software": {
+        "lvgl": {
+          "support": null,
+          "level": null,
+          "framework": null
+        }
+      },
+      "sources": [
+        {
+          "type": "embedded-nerd-product",
+          "url": "/products/st7789-tft/"
+        }
+      ],
+      "data_quality": "verified_product_page",
+      "image": "/assets/images/products/st7789-tft.webp",
+      "image_alt": "ST7789 TFT Display"
+    },
+    {
+      "id": "seeed-reterminal-e1001",
+      "name": "Seeed Studio reTerminal E1001",
+      "manufacturer": "Seeed Studio",
+      "product_type": "board_with_display",
+      "category": "board_with_display",
+      "description": "7.5-inch 800×480 monochrome ESP32-S3 ePaper terminal with partial refresh, 32MB Flash and 8MB PSRAM.",
+      "product_url": "/products/seeed-reterminal-e1001/",
+      "tags": [
+        "Seeed",
+        "ePaper",
+        "partial-refresh"
+      ],
+      "esp32": {
+        "family": [
+          "ESP32-S3"
+        ],
+        "exact_mcu": null,
+        "flash_mb": 32,
+        "psram_mb": 8
+      },
+      "display": {
+        "display_present": true,
+        "technology": "e-paper",
+        "monochrome": true,
+        "color": false,
+        "shape": "rectangular",
+        "size_inches": 7.5,
+        "resolution": {
+          "width": 800,
+          "height": 480
+        },
+        "controller": null,
+        "interface": null
+      },
+      "touch": {
+        "touch": false,
+        "touch_type": null,
+        "touch_controller": null,
+        "touch_interface": null
+      },
+      "hardware": {
+        "microsd": null,
+        "battery": true,
+        "battery_charging": true,
+        "audio": null,
+        "sensors": [],
+        "other_peripherals": []
+      },
+      "features": {
+        "battery": true,
+        "imu": null,
+        "rtc": null,
+        "audio": null
+      },
+      "software": {
+        "lvgl": {
+          "support": null,
+          "level": null,
+          "framework": "ESPHome, Arduino"
+        }
+      },
+      "sources": [
+        {
+          "type": "embedded-nerd-product",
+          "url": "/products/seeed-reterminal-e1001/"
+        }
+      ],
+      "data_quality": "verified_product_page",
+      "image": "https://files.seeedstudio.com/wiki/reterminal_e10xx/img/24.jpg",
+      "image_alt": "Seeed Studio reTerminal E1001"
+    },
+    {
+      "id": "seeed-reterminal-e1002",
+      "name": "Seeed Studio reTerminal E1002",
+      "manufacturer": "Seeed Studio",
+      "product_type": "board_with_display",
+      "category": "board_with_display",
+      "description": "7.3-inch 800×480 E Ink Spectra 6 full-colour ESP32-S3 ePaper terminal with full-screen refresh.",
+      "product_url": "/products/seeed-reterminal-e1002/",
+      "tags": [
+        "Seeed",
+        "ePaper",
+        "Spectra 6"
+      ],
+      "esp32": {
+        "family": [
+          "ESP32-S3"
+        ],
+        "exact_mcu": null,
+        "flash_mb": 32,
+        "psram_mb": 8
+      },
+      "display": {
+        "display_present": true,
+        "technology": "e-paper",
+        "monochrome": false,
+        "color": true,
+        "shape": "rectangular",
+        "size_inches": 7.3,
+        "resolution": {
+          "width": 800,
+          "height": 480
+        },
+        "controller": null,
+        "interface": null
+      },
+      "touch": {
+        "touch": false,
+        "touch_type": null,
+        "touch_controller": null,
+        "touch_interface": null
+      },
+      "hardware": {
+        "microsd": null,
+        "battery": true,
+        "battery_charging": true,
+        "audio": null,
+        "sensors": [],
+        "other_peripherals": []
+      },
+      "features": {
+        "battery": true,
+        "imu": null,
+        "rtc": null,
+        "audio": null
+      },
+      "software": {
+        "lvgl": {
+          "support": null,
+          "level": null,
+          "framework": "ESPHome, Arduino"
+        }
+      },
+      "sources": [
+        {
+          "type": "embedded-nerd-product",
+          "url": "/products/seeed-reterminal-e1002/"
+        }
+      ],
+      "data_quality": "verified_product_page",
+      "image": "https://files.seeedstudio.com/wiki/reterminal_e10xx/img/25.jpg",
+      "image_alt": "Seeed Studio reTerminal E1002"
+    },
+    {
+      "id": "seeed-reterminal-e1003",
+      "name": "Seeed Studio reTerminal E1003",
+      "manufacturer": "Seeed Studio",
+      "product_type": "board_with_display",
+      "category": "board_with_display",
+      "description": "10.3-inch 1404×1872 monochrome ESP32-S3 ePaper touchscreen with 16-level grayscale and partial refresh.",
+      "product_url": "/products/seeed-reterminal-e1003/",
+      "tags": [
+        "Seeed",
+        "ePaper",
+        "touch",
+        "partial-refresh"
+      ],
+      "esp32": {
+        "family": [
+          "ESP32-S3"
+        ],
+        "exact_mcu": null,
+        "flash_mb": 32,
+        "psram_mb": 8
+      },
+      "display": {
+        "display_present": true,
+        "technology": "e-paper",
+        "monochrome": true,
+        "color": false,
+        "shape": "rectangular",
+        "size_inches": 10.3,
+        "resolution": {
+          "width": 1404,
+          "height": 1872
+        },
+        "controller": null,
+        "interface": null
+      },
+      "touch": {
+        "touch": true,
+        "touch_type": "capacitive",
+        "touch_controller": "GT911",
+        "touch_interface": "I2C"
+      },
+      "hardware": {
+        "microsd": null,
+        "battery": true,
+        "battery_charging": true,
+        "audio": null,
+        "sensors": [],
+        "other_peripherals": []
+      },
+      "features": {
+        "battery": true,
+        "imu": null,
+        "rtc": null,
+        "audio": null
+      },
+      "software": {
+        "lvgl": {
+          "support": null,
+          "level": null,
+          "framework": "ESPHome, Arduino"
+        }
+      },
+      "sources": [
+        {
+          "type": "embedded-nerd-product",
+          "url": "/products/seeed-reterminal-e1003/"
+        }
+      ],
+      "data_quality": "verified_product_page",
+      "image": "https://files.seeedstudio.com/wiki/reterminal_e10xx/img/e1003/2-reTerminal-E1003-Epaper-Display.jpg",
+      "image_alt": "Seeed Studio reTerminal E1003"
+    },
+    {
+      "id": "seeed-reterminal-e1004",
+      "name": "Seeed Studio reTerminal E1004",
+      "manufacturer": "Seeed Studio",
+      "product_type": "board_with_display",
+      "category": "board_with_display",
+      "description": "13.3-inch 1200×1600 E Ink Spectra 6 full-colour ESP32-S3 ePaper terminal with 32MB Flash and 8MB PSRAM.",
+      "product_url": "/products/seeed-reterminal-e1004/",
+      "tags": [
+        "Seeed",
+        "ePaper",
+        "Spectra 6"
+      ],
+      "esp32": {
+        "family": [
+          "ESP32-S3"
+        ],
+        "exact_mcu": null,
+        "flash_mb": 32,
+        "psram_mb": 8
+      },
+      "display": {
+        "display_present": true,
+        "technology": "e-paper",
+        "monochrome": false,
+        "color": true,
+        "shape": "rectangular",
+        "size_inches": 13.3,
+        "resolution": {
+          "width": 1200,
+          "height": 1600
+        },
+        "controller": null,
+        "interface": null
+      },
+      "touch": {
+        "touch": false,
+        "touch_type": null,
+        "touch_controller": null,
+        "touch_interface": null
+      },
+      "hardware": {
+        "microsd": true,
+        "battery": true,
+        "battery_charging": true,
+        "audio": null,
+        "sensors": [],
+        "other_peripherals": []
+      },
+      "features": {
+        "battery": true,
+        "imu": null,
+        "rtc": null,
+        "audio": null
+      },
+      "software": {
+        "lvgl": {
+          "support": null,
+          "level": null,
+          "framework": "ESPHome, Arduino"
+        }
+      },
+      "sources": [
+        {
+          "type": "embedded-nerd-product",
+          "url": "/products/seeed-reterminal-e1004/"
+        }
+      ],
+      "data_quality": "verified_product_page",
+      "image": "https://media-cdn.seeedstudio.com/media/catalog/product/cache/48035b5512857d0ab907b31a092da78f/2/-/2-reterminal-e1004-epaper-display.jpg",
+      "image_alt": "Seeed Studio reTerminal E1004"
+    },
+    {
+      "id": "waveshare-esp32-p4-wifi6-touch-lcd-x",
+      "name": "Waveshare ESP32-P4-WIFI6-Touch-LCD-X",
+      "manufacturer": "Waveshare",
+      "product_type": "board_with_display",
+      "category": "board_with_display",
+      "description": "ESP32-P4 and ESP32-C6 HMI family with 7, 8 or 10.1-inch MIPI-DSI touchscreen options.",
+      "product_url": "/products/waveshare-esp32-p4-wifi6-touch-lcd-x/",
+      "tags": [
+        "Waveshare",
+        "ESP32-P4",
+        "MIPI-DSI",
+        "7-inch",
+        "8-inch",
+        "10.1-inch"
+      ],
+      "esp32": {
+        "family": [
+          "ESP32-P4"
+        ],
+        "exact_mcu": null,
+        "flash_mb": 32,
+        "psram_mb": 32
+      },
+      "display": {
+        "display_present": true,
+        "technology": "LCD",
+        "monochrome": null,
+        "color": true,
+        "shape": "rectangular",
+        "size_inches": null,
+        "resolution": null,
+        "controller": null,
+        "interface": "MIPI-DSI"
+      },
+      "touch": {
+        "touch": true,
+        "touch_type": "capacitive",
+        "touch_controller": "GT9271",
+        "touch_interface": null
+      },
+      "hardware": {
+        "microsd": true,
+        "battery": null,
+        "battery_charging": null,
+        "audio": true,
+        "sensors": [],
+        "other_peripherals": []
+      },
+      "features": {
+        "battery": null,
+        "imu": null,
+        "rtc": null,
+        "audio": true
+      },
+      "software": {
+        "lvgl": {
+          "support": true,
+          "level": null,
+          "framework": "ESP-IDF"
+        }
+      },
+      "sources": [
+        {
+          "type": "embedded-nerd-product",
+          "url": "/products/waveshare-esp32-p4-wifi6-touch-lcd-x/"
+        }
+      ],
+      "data_quality": "verified_product_page",
+      "image": "/assets/images/waveshare-p4-product-family.webp",
+      "image_alt": "Waveshare ESP32-P4-WIFI6-Touch-LCD-X"
+    },
+    {
+      "id": "esp-mosaico",
+      "name": "ESP-Mosaico (ESP32-S31)",
+      "manufacturer": "Espressif",
+      "product_type": "board_with_display",
+      "category": "board_with_display",
+      "description": "Modular ESP32-S31 development kit with a 2.16-inch 480×480 QSPI AMOLED touchscreen.",
+      "product_url": "/products/esp-mosaico/",
+      "tags": [
+        "Espressif",
+        "ESP32-S31",
+        "AMOLED",
+        "touch"
+      ],
+      "esp32": {
+        "family": [],
+        "exact_mcu": "ESP32-S31NRV16",
+        "flash_mb": 16,
+        "psram_mb": 16
+      },
+      "display": {
+        "display_present": true,
+        "technology": "AMOLED",
+        "monochrome": null,
+        "color": true,
+        "shape": "square",
+        "size_inches": 2.16,
+        "resolution": {
+          "width": 480,
+          "height": 480
+        },
+        "controller": "CO5300",
+        "interface": "QSPI"
+      },
+      "touch": {
+        "touch": true,
+        "touch_type": "capacitive",
+        "touch_controller": "CST9220",
+        "touch_interface": "I2C"
+      },
+      "hardware": {
+        "microsd": null,
+        "battery": true,
+        "battery_charging": null,
+        "audio": true,
+        "sensors": [],
+        "other_peripherals": []
+      },
+      "features": {
+        "battery": true,
+        "imu": true,
+        "rtc": null,
+        "audio": true
+      },
+      "software": {
+        "lvgl": {
+          "support": null,
+          "level": null,
+          "framework": null
+        }
+      },
+      "sources": [
+        {
+          "type": "embedded-nerd-product",
+          "url": "/products/esp-mosaico/"
+        }
+      ],
+      "data_quality": "verified_product_page",
+      "image": "/assets/images/esp-mosaico-vision-combo.webp",
+      "image_alt": "ESP-Mosaico (ESP32-S31)"
+    },
+    {
+      "id": "wt32-sc01-plus",
+      "name": "WT32-SC01 PLUS",
+      "manufacturer": "Wireless-Tag / Smart Panlee",
+      "product_type": "board_with_display",
+      "category": "board_with_display",
+      "description": "ESP32-S3 smart panel with a 3.5-inch 480×320 IPS capacitive touchscreen, 16MB Flash and 2MB PSRAM.",
+      "product_url": "/products/wt32-sc01-plus/",
+      "tags": [
+        "WT32-SC01 PLUS",
+        "ESP32-S3",
+        "touch",
+        "HMI"
+      ],
+      "esp32": {
+        "family": [
+          "ESP32-S3"
+        ],
+        "exact_mcu": null,
+        "flash_mb": 16,
+        "psram_mb": 2
+      },
+      "display": {
+        "display_present": true,
+        "technology": "TFT",
+        "monochrome": null,
+        "color": true,
+        "shape": "rectangular",
+        "size_inches": 3.5,
+        "resolution": {
+          "width": 480,
+          "height": 320
+        },
+        "controller": "ST7796UI",
+        "interface": "8080"
+      },
+      "touch": {
+        "touch": true,
+        "touch_type": "capacitive",
+        "touch_controller": "FT6336U",
+        "touch_interface": "I2C"
+      },
+      "hardware": {
+        "microsd": true,
+        "battery": null,
+        "battery_charging": null,
+        "audio": true,
+        "sensors": [],
+        "other_peripherals": []
+      },
+      "features": {
+        "battery": null,
+        "imu": null,
+        "rtc": null,
+        "audio": true
+      },
+      "software": {
+        "lvgl": {
+          "support": true,
+          "level": null,
+          "framework": "Arduino, ESP-IDF, ESPHome"
+        }
+      },
+      "sources": [
+        {
+          "type": "embedded-nerd-product",
+          "url": "/products/wt32-sc01-plus/"
+        }
+      ],
+      "data_quality": "verified_product_page",
+      "image": "/assets/images/products/wt32-sc01-plus-board.webp",
+      "image_alt": "WT32-SC01 PLUS"
+    },
+    {
+      "id": "m5stack-corep4x",
+      "name": "M5Stack CoreP4X",
+      "manufacturer": "M5Stack",
+      "product_type": "board_with_display",
+      "category": "board_with_display",
+      "description": "ESP32-P4 controller with a 2.64-inch 480×480 multi-touch LCD, Ethernet, audio and USB Host.",
+      "product_url": "/products/m5stack-corep4x/",
+      "tags": [
+        "M5Stack",
+        "CoreP4X",
+        "ESP32-P4",
+        "MIPI-DSI"
+      ],
+      "esp32": {
+        "family": [
+          "ESP32-P4"
+        ],
+        "exact_mcu": null,
+        "flash_mb": 16,
+        "psram_mb": 32
+      },
+      "display": {
+        "display_present": true,
+        "technology": "LCD",
+        "monochrome": null,
+        "color": true,
+        "shape": "square",
+        "size_inches": 2.64,
+        "resolution": {
+          "width": 480,
+          "height": 480
+        },
+        "controller": "ST7102",
+        "interface": "MIPI-DSI"
+      },
+      "touch": {
+        "touch": true,
+        "touch_type": "capacitive",
+        "touch_controller": "CST3530",
+        "touch_interface": null
+      },
+      "hardware": {
+        "microsd": null,
+        "battery": null,
+        "battery_charging": null,
+        "audio": true,
+        "sensors": [],
+        "other_peripherals": []
+      },
+      "features": {
+        "battery": null,
+        "imu": true,
+        "rtc": true,
+        "audio": true
+      },
+      "software": {
+        "lvgl": {
+          "support": true,
+          "level": null,
+          "framework": "Arduino, ESP-IDF"
+        }
+      },
+      "sources": [
+        {
+          "type": "embedded-nerd-product",
+          "url": "/products/m5stack-corep4x/"
+        }
+      ],
+      "data_quality": "verified_product_page",
+      "image": "/assets/images/products/m5stack-corep4x.webp",
+      "image_alt": "M5Stack CoreP4X"
+    },
+    {
+      "id": "waveshare-esp32-c6-touch-amoled-2-16",
+      "name": "Waveshare ESP32-C6-Touch-AMOLED-2.16",
+      "manufacturer": "Waveshare",
+      "product_type": "board_with_display",
+      "category": "board_with_display",
+      "description": "ESP32-C6 board with a 2.16-inch 480×480 QSPI AMOLED touchscreen, IMU, RTC and audio.",
+      "product_url": "/products/waveshare-esp32-c6-touch-amoled-2-16/",
+      "tags": [
+        "Waveshare",
+        "ESP32-C6",
+        "AMOLED",
+        "touch"
+      ],
+      "esp32": {
+        "family": [
+          "ESP32-C6"
+        ],
+        "exact_mcu": null,
+        "flash_mb": 16,
+        "psram_mb": null
+      },
+      "display": {
+        "display_present": true,
+        "technology": "AMOLED",
+        "monochrome": null,
+        "color": true,
+        "shape": "square",
+        "size_inches": 2.16,
+        "resolution": {
+          "width": 480,
+          "height": 480
+        },
+        "controller": "CO5300",
+        "interface": "QSPI"
+      },
+      "touch": {
+        "touch": true,
+        "touch_type": "capacitive",
+        "touch_controller": "CST9220",
+        "touch_interface": "I2C"
+      },
+      "hardware": {
+        "microsd": true,
+        "battery": null,
+        "battery_charging": null,
+        "audio": true,
+        "sensors": [],
+        "other_peripherals": []
+      },
+      "features": {
+        "battery": null,
+        "imu": true,
+        "rtc": true,
+        "audio": true
+      },
+      "software": {
+        "lvgl": {
+          "support": true,
+          "level": null,
+          "framework": "Arduino, ESP-IDF"
+        }
+      },
+      "sources": [
+        {
+          "type": "embedded-nerd-product",
+          "url": "/products/waveshare-esp32-c6-touch-amoled-2-16/"
+        }
+      ],
+      "data_quality": "verified_product_page",
+      "image": "/assets/images/waveshare-esp32-c6-touch-amoled-2-16-front.webp",
+      "image_alt": "Waveshare ESP32-C6-Touch-AMOLED-2.16"
+    },
+    {
+      "id": "trmnl-byod-7-5-og-diy-kit",
+      "name": "TRMNL BYOD 7.5-inch OG DIY Kit",
+      "manufacturer": "Seeed Studio / TRMNL",
+      "product_type": "board_with_display",
+      "category": "board_with_display",
+      "description": "7.5-inch 800×480 monochrome ePaper DIY kit with XIAO ESP32-S3 Plus and a 2000mAh battery.",
+      "product_url": "/products/trmnl-byod-7-5-og-diy-kit/",
+      "tags": [
+        "TRMNL",
+        "ePaper",
+        "XIAO ESP32-S3 Plus"
+      ],
+      "esp32": {
+        "family": [
+          "ESP32-S3"
+        ],
+        "exact_mcu": null,
+        "flash_mb": null,
+        "psram_mb": null
+      },
+      "display": {
+        "display_present": true,
+        "technology": "e-paper",
+        "monochrome": true,
+        "color": false,
+        "shape": "rectangular",
+        "size_inches": 7.5,
+        "resolution": {
+          "width": 800,
+          "height": 480
+        },
+        "controller": null,
+        "interface": "SPI"
+      },
+      "touch": {
+        "touch": false,
+        "touch_type": null,
+        "touch_controller": null,
+        "touch_interface": null
+      },
+      "hardware": {
+        "microsd": null,
+        "battery": true,
+        "battery_charging": true,
+        "audio": null,
+        "sensors": [],
+        "other_peripherals": []
+      },
+      "features": {
+        "battery": true,
+        "imu": null,
+        "rtc": null,
+        "audio": null
+      },
+      "software": {
+        "lvgl": {
+          "support": null,
+          "level": null,
+          "framework": "TRMNL BYOD, ESPHome, Arduino"
+        }
+      },
+      "sources": [
+        {
+          "type": "embedded-nerd-product",
+          "url": "/products/trmnl-byod-7-5-og-diy-kit/"
+        }
+      ],
+      "data_quality": "verified_product_page",
+      "image": "https://files.seeedstudio.com/wiki/XIAO_Gadget/TRMNL_Kit_Pic/head.webp",
+      "image_alt": "TRMNL BYOD 7.5-inch OG DIY Kit"
     }
   ]
 }
