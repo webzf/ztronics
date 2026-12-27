@@ -1,3 +1,9 @@
+nextion-displays:
+  en: /products/nextion-displays/
+
+nextion-esp32:
+  en: /nextion-esp32/
+
 m5stack-corep4x:
   en: /products/m5stack-corep4x/
 

@@ -18,6 +18,10 @@ embedded:
     children:
       - title: "ESP32 Touchscreen Guide"
         url: /esp32-touchscreen-displays-guide/
+      - title: "Nextion Displays"
+        url: /products/nextion-displays/
+      - title: "Nextion with ESP32"
+        url: /nextion-esp32/
       - title: "★ ESP32 Touchscreen Selector"
         url: /tools/esp32-touchscreen-selector/
       - title: "Waveshare ESP32-S3-Touch-LCD-7"
