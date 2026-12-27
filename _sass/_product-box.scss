@@ -1191,3 +1191,22 @@ text-decoration:none;
   .en-xiaozhi-gallery img { height: 155px; padding: .4rem; }
   .en-xiaozhi-gallery figcaption { padding: .5rem; font-size: .74rem; }
 }
+
+
+/* Display selector cross-link inside product cards */
+.en-display-selector-link{
+  padding:0 2rem 1.5rem;
+  margin-top:-.5rem;
+}
+.en-display-selector-link a{
+  display:inline-flex;
+  align-items:center;
+  gap:.45rem;
+  color:$link-color;
+  font-size:.92rem;
+  font-weight:650;
+  text-decoration:none;
+}
+.en-display-selector-link a:hover{text-decoration:underline;}
+.en-display-selector-link a:focus-visible{outline:2px solid $link-color;outline-offset:3px;border-radius:3px;}
+@media (max-width:768px){.en-display-selector-link{padding:0 1.25rem 1.25rem;}}

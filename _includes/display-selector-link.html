@@ -1,0 +1,15 @@
+{% assign label = "Compare with other displays" %}
+{% case site.active_lang %}
+  {% when "de" %}{% assign label = "Mit anderen Displays vergleichen" %}
+  {% when "fr" %}{% assign label = "Comparer avec d’autres écrans" %}
+  {% when "es" %}{% assign label = "Comparar con otras pantallas" %}
+  {% when "it" %}{% assign label = "Confronta con altri display" %}
+  {% when "nl" %}{% assign label = "Vergelijk met andere displays" %}
+  {% when "pl" %}{% assign label = "Porównaj z innymi wyświetlaczami" %}
+  {% when "pt" %}{% assign label = "Comparar com outros ecrãs" %}
+{% endcase %}
+<div class="en-display-selector-link">
+  <a href="{{ '/tools/esp32-touchscreen-selector/?product=' | append: include.product.product_id | relative_url }}">
+    <span aria-hidden="true">⌕</span> {{ label }} <span aria-hidden="true">→</span>
+  </a>
+</div>

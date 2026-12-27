@@ -53,6 +53,10 @@ Embedded Nerd Product Box v6 Final
     {% include affiliate-disclosure.html commerce=commerce %}
   {% endif %}
 
+  {% if product.category == "Displays" or product.categories contains "Displays" %}
+    {% include display-selector-link.html product=product %}
+  {% endif %}
+
   {% unless product.product_id == "seeed-xiao-esp32s3-sense" and product.lang == nil %}
     {% include product-links.html product=product %}
     {% include product-tags.html product=product %}

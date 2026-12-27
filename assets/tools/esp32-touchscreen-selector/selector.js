@@ -10,6 +10,7 @@ var products=[];
 var lastEvaluation=null;
 var requiredTouched={};
 var selectedUseCase=null;
+var focusedProductId=null;
 
 var EMBEDDED_NERD_ORIGIN="https://embeddednerd.com";
 var COMMERCE_PATH="/go/hardware/";
@@ -216,6 +217,7 @@ function syncUrl(presetId){
 }
 function loadUrl(){
   var p=new URLSearchParams(location.search),found=false,preset=p.get("preset"),project=p.get("project");
+  focusedProductId=p.get("product")||null;
   if(project&&ProjectEngine&&ProjectEngine.USE_CASES[project]){selectedUseCase=project;found=true;}
   if(preset&&applyPreset(preset,false)){document.querySelectorAll("[data-preset]").forEach(function(b){b.classList.toggle("active",b.getAttribute("data-preset")===preset);});found=true;}
   p.forEach(function(v,k){if(k==="preset"||k==="project"||k.endsWith("_req"))return;var e=$(k);if(e){e.value=v;found=true;var r=$(k+"-required");if(r)r.checked=p.get(k+"_req")==="1";}});
@@ -229,9 +231,10 @@ function setMode(mode){
 }
 function searchMatch(p,q){
   if(!q)return true;q=q.toLowerCase();
-  return [p.name,p.manufacturer,p.product_type,(p.esp32.family||[]).join(" "),p.esp32.exact_mcu,p.display.technology,p.display.controller,p.touch.touch_controller,(p.tags||[]).join(" ")].filter(Boolean).join(" ").toLowerCase().includes(q);
+  return [p.id,p.product_url,p.name,p.manufacturer,p.product_type,(p.esp32.family||[]).join(" "),p.esp32.exact_mcu,p.display.technology,p.display.controller,p.touch.touch_controller,(p.tags||[]).join(" ")].filter(Boolean).join(" ").toLowerCase().includes(q);
 }
 function commerceUrl(p){return EMBEDDED_NERD_ORIGIN+COMMERCE_PATH+encodeURIComponent(p.commerce_id||p.id)+"/";}
+function isFocusedProduct(p){return !!focusedProductId&&(p.id===focusedProductId||p.product_url==="/products/"+focusedProductId+"/");}
 
 function recommendationReason(item){
   if(item.useCaseExplanation)return item.useCaseExplanation;
@@ -278,7 +281,7 @@ function card(item,requirements){
   var intentReason=recommendationReason(item);
   var scoreLabel=selectedUseCase?((item.useCaseScore||0)+"% project fit"):(item.score?(item.score+"% preference match"):"");
   var unknownIntent=(item.useCaseUnknown||[]).slice(0,3);
-  return '<article class="product-card">'+imageHtml+
+  return '<article class="product-card'+(isFocusedProduct(p)?' product-card--focused':'')+'">'+(isFocusedProduct(p)?'<div class="current-product-label">Current product</div>':'')+imageHtml+
     '<div class="product-head"><div><span class="eyebrow">'+esc(p.manufacturer||"Manufacturer unknown")+'</span><h3><a class="product-title-link" href="'+esc(technicalUrl)+'">'+esc(p.name)+'</a></h3><span class="type-badge">'+esc((p.product_type||"hardware").replace(/_/g," "))+'</span></div>'+
     (scoreLabel?'<strong class="match-badge">'+esc(scoreLabel)+"</strong>":"")+'</div>'+
     '<div class="match-badges">'+contextual.join("")+"</div>"+
@@ -379,8 +382,8 @@ $("mode-requirements").addEventListener("click",function(){setMode("requirements
 $("clear-use-case").addEventListener("click",clearUseCase);
 setupAdvancedFilters();setupTermHelp();initUseCases();setupPresets();updatePlatformGuidance();loadUrl();if(selectedUseCase){selectUseCase(selectedUseCase);}updateActiveFilterSummary();
 
-fetch("/assets/tools/esp32-touchscreen-selector/data/products.json?v=20261206b").then(function(r){if(!r.ok)throw Error("Catalog load failed");return r.json();}).then(function(data){
+fetch("/assets/tools/esp32-touchscreen-selector/data/products.json?v=20261227a").then(function(r){if(!r.ok)throw Error("Catalog load failed");return r.json();}).then(function(data){
   products=(data.products||[]).map(Engine.normalizeProduct);$("catalog-count").textContent=products.length;conditional();updateLiveCount();
-  run();
+  if(focusedProductId){var focused=products.filter(isFocusedProduct);if(focused.length){setMode("browse");$("hardware-search").value=focusedProductId;browse();var target=productGrid.querySelector(".product-card--focused");if(target)target.scrollIntoView({behavior:"smooth",block:"center"});}else{run();}}else{run();}
 }).catch(function(e){$("catalog-error").hidden=false;$("catalog-error").textContent="The hardware catalog could not be loaded. "+e.message;});
 })();
