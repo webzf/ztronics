@@ -9,7 +9,7 @@ permalink: /tools/esp32-touchscreen-selector/
 redirect_from:
   - /esp32-touchscreen-selector
 canonical_url: https://embeddednerd.com/tools/esp32-touchscreen-selector/
-excerpt: "Compare 14 ESP32 hardware entries: 12 display boards and 2 display modules. Filter by screen size, resolution, touch, PSRAM, LVGL and interface."
+excerpt: "Compare 28 display hardware entries, including ESP32 boards, ePaper terminals and standalone display modules. Filter by screen size, resolution, touch, PSRAM, LVGL and interface."
 show_date: false
 read_time: false
 last_modified_at: false
@@ -49,14 +49,14 @@ tags:
 <p>Start with the interactive filters below, or explore popular hardware: <a href="/products/guition-esp32-s3-4848s040/">Guition ESP32-S3 4-inch touchscreen</a>, <a href="/products/sunton-esp32-8048s043c/">Sunton 4.3-inch ESP32-S3 display</a>, <a href="/products/waveshare-esp32-s3-touch-lcd-4-3/">Waveshare 4.3-inch ESP32 touchscreen</a> and <a href="/products/esp32-2432s028-2-8-cyd/">ESP32-2432S028 CYD</a>. For help choosing a screen, read the <a href="/esp32-touchscreen-displays-guide/">ESP32 touchscreen displays guide</a>.</p>
 </section>
 
-<link rel="stylesheet" href="/assets/tools/esp32-touchscreen-selector/selector.css?v=20261012b">
+<link rel="stylesheet" href="/assets/tools/esp32-touchscreen-selector/selector.css?v=20261227a">
 
 <div class="selector-app-shell">
 <p class="site-label">Embedded Nerd · Open Source Tool</p>
 <header class="hero"><span class="eyebrow">ESP32 HARDWARE DISCOVERY</span><h2>ESP32 Board &amp; Display Selector</h2><p>Find compatible ESP32 display boards and display modules, including touchscreen options, for your project. Start with your project type or use technical requirements directly. <strong>Required</strong> filters exclude incompatible hardware; project intent and other preferences influence ranking.</p><p>Need help choosing a display first? Read our <a href="/esp32-touchscreen-displays-guide/">ESP32 touchscreen displays guide</a> for a practical comparison of screen sizes, touch technologies, SPI vs RGB, and ESP32-S3 options.</p></header>
 <section class="tool" aria-labelledby="tool-title">
 <h2 id="tool-title" class="sr-only">Hardware selector</h2>
-<div class="mode-bar"><div class="mode-buttons"><button type="button" id="mode-requirements" class="mode-button active" data-mode="requirements">Choose &amp; filter</button><button type="button" id="browse-btn" class="mode-button" data-mode="browse">Browse all hardware</button></div><span class="catalog-status"><span id="catalog-count">14</span> hardware entries</span></div>
+<div class="mode-bar"><div class="mode-buttons"><button type="button" id="mode-requirements" class="mode-button active" data-mode="requirements">Choose &amp; filter</button><button type="button" id="browse-btn" class="mode-button" data-mode="browse">Browse all hardware</button></div><span class="catalog-status"><span id="catalog-count">28</span> hardware entries</span></div>
 
 <section id="project-intent" class="project-intent" aria-labelledby="project-intent-title">
 <div class="section-heading intent-heading"><div><span class="step">01</span><h2 id="project-intent-title">What are you building?</h2></div><p>Choose one use case to influence ranking. Change it later, clear it, or skip it and use the technical filters.</p></div>
@@ -146,7 +146,7 @@ tags:
 
 <script src="/assets/tools/esp32-touchscreen-selector/compatibility-engine.js?v=20261024b" defer></script>
 <script src="/assets/tools/esp32-touchscreen-selector/project-recommendations.js?v=20261012" defer></script>
-<script src="/assets/tools/esp32-touchscreen-selector/selector.js?v=20261024b" defer></script>
+<script src="/assets/tools/esp32-touchscreen-selector/selector.js?v=20261227a" defer></script>
 
 ## Popular ESP32 boards and display modules compared
 
