@@ -1345,3 +1345,25 @@ m5stack-stamp-addon-c6-for-p4:
       enabled: false
       affiliate: false
       affiliate_url: ""
+
+#----------------
+
+trmnl-byod-7-5-og-diy-kit:
+
+  preferred_store: aliexpress
+
+  notes: "AliExpress affiliate link already published on the TRMNL BYOD product page. The kit does not include the TRMNL BYOD platform license or an enclosure."
+
+  disclaimer: "Embedded Nerd may earn a commission from qualifying purchases at no extra cost to you."
+
+  badges:
+    recommended: false
+    editor_choice: false
+    best_value: false
+    fast_shipping: false
+
+  stores:
+    aliexpress:
+      enabled: true
+      affiliate: true
+      affiliate_url: "https://s.click.aliexpress.com/e/_c3X1CJ41"
