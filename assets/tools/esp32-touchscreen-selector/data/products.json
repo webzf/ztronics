@@ -3050,7 +3050,9 @@
         "touch"
       ],
       "esp32": {
-        "family": [],
+        "family": [
+          "ESP32-S31"
+        ],
         "exact_mcu": "ESP32-S31NRV16",
         "flash_mb": 16,
         "psram_mb": 16
