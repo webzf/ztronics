@@ -45,8 +45,6 @@ related: true
 share: true
 ---
 
-# M5Stack Cardputer-Adv Home Assistant Remote: Build a Portable MQTT Controller
-
 The **M5Stack Cardputer-Adv** is a compact ESP32-S3 computer with a physical keyboard and colour display. Those features make it a natural fit for small standalone interfaces, and one particularly useful example is a handheld remote for **Home Assistant**.
 
 A public GitHub project by [MajsterTukan](https://github.com/MajsterTukan/Cardputer-HA-Remote) turns the Cardputer-Adv into a room-based smart-home controller. It can display live entity states and operate lights, switches, covers, scenes, scripts and buttons through MQTT.
@@ -77,6 +75,24 @@ The current project documentation describes these functions:
 This is more than a generic MQTT terminal. The firmware presents a compact room-and-device interface, while a generated Home Assistant package handles the communication between MQTT messages and Home Assistant entities.
 
 The upstream README identifies the current release as **Cardputer ADV Smart Home Remote v0.2.0**. Check the repository before following the steps below because configuration formats and dependencies can change.
+
+## Using the handheld remote
+
+The project organises the display around rooms and the entities assigned to each room. The README documents the following keyboard controls:
+
+| Key | Action |
+|---|---|
+| `Fn` + Left / Right | Previous or next room |
+| `Fn` + Up / Down | Previous or next entity |
+| `A` / `D` | Alternative room navigation |
+| `W` / `S` | Alternative entity navigation |
+| `Enter` | Toggle a light or switch; activate a scene, script or button; stop a cover |
+| `1` / `2` / `3` | Open, stop or close a cover |
+| `R` | Request a full state refresh |
+
+The first key press after the display has gone to sleep wakes the screen rather than executing an action. This is a useful safeguard against an accidental key press triggering a light or moving a cover while the display is asleep.
+
+The interface can show a cached state while waiting for a fresh MQTT update. The project marks a cached value with a `~` prefix. Treat that marker as a reminder that the value is the last known state, not confirmation of the entity's current state.
 
 ## Hardware and software requirements
 
@@ -156,7 +172,7 @@ A simplified room entry looks like this:
   "devices": [
     {
       "name": "Main Light",
-      "entity_id": "light.living_room",
+      "entity_id": "light.living_room_main",
       "type": "light"
     },
     {
@@ -169,7 +185,7 @@ A simplified room entry looks like this:
 }
 ```
 
-The example shows the structure only. It does not create those entities in Home Assistant. Use the exact entity IDs shown in **Settings → Devices & services → Entities** in your own installation.
+The example shows the structure only. It does not create those entities in Home Assistant. Use the exact entity IDs shown in **Settings → Devices & services → Entities** in your own installation. The upstream repository's sample `devices.json` uses Polish room and device display names (for example, `Salon` and `Swiatlo glowne`). The example above uses English display names for readability; these labels can be changed freely, but the entity IDs must match your own Home Assistant entities.
 
 ### Supported entity types
 
@@ -186,7 +202,7 @@ The current generator recognises these entity domains:
 | `sensor` | `sensor.*` | Read-only state |
 | `binary_sensor` | `binary_sensor.*` | Read-only state |
 
-The generator validates entity IDs and checks that the declared type matches the entity domain. It also rejects duplicate entities, unsupported types, empty room definitions and configurations that exceed the project's documented limits of 24 rooms and 64 devices.
+The generator validates entity IDs and checks that the declared type matches the entity domain. It also rejects duplicate entities, unsupported types, empty room definitions and configurations that exceed the project's documented limits of 24 rooms, 64 devices, 24 characters per room name and 32 characters per device name.
 
 For the room climate bar, a sensor can optionally use `climate_role` with either `temperature` or `humidity`. Assign no more than one sensor of each role in a room. If the role is not configured, the interface can show an empty placeholder instead of inventing a value.
 
@@ -194,7 +210,7 @@ For the room climate bar, a sensor can optionally use `climate_role` with either
 
 ### A configuration detail to check upstream
 
-During review, the README's example for `project_url` did not match the value currently present in `config/devices.json`, and the generator limits that field to 36 characters. This field is used for the startup screen rather than MQTT communication. Do not paste a longer value from an older README example without checking the current generator; keep the repository's matching configuration until the maintainer resolves the discrepancy.
+The README's `project_url` example is longer than the generator's 36-character limit, so keep the value in `devices.json` within that limit.
 
 ## Configure Wi-Fi and MQTT credentials
 
@@ -231,7 +247,7 @@ PlatformIO also runs the generator before a build, according to the project's cu
 
 *The JSON file is the source of truth for both generated outputs. Update it first, then regenerate and deploy both sides.*
 
-If validation fails, check the JSON syntax, room names, entity IDs, device types and climate roles. Correct the source `devices.json` file and run the generator again; do not hand-edit the generated header as a substitute for fixing the source configuration.
+If validation fails, check the JSON syntax, room names, entity IDs, device types and climate roles. Correct the source `devices.json` file and run the generator again; do not hand-edit the generated header as a substitute for fixing the source configuration. One detail may surprise English-speaking users: the current upstream generator prints validation errors in Polish (for example, `Maksymalna liczba pomieszczen to 24` means “The maximum number of rooms is 24”, and `Nazwa urzadzenia ... jest za dluga` means “The device name ... is too long”). These are messages from the generator, not Home Assistant or PlatformIO errors. The generated Home Assistant automation aliases are also Polish: `Cardputer - wykonaj polecenie` means “Cardputer - execute command”, `Cardputer - publikuj zmiany stanow` means “Cardputer - publish state changes”, and `Cardputer - publikuj pelny stan` means “Cardputer - publish full state”. The aliases are display labels and do not affect automation behaviour.
 
 ## Add the package to Home Assistant
 
@@ -299,24 +315,6 @@ Use the [official download-mode instructions](https://docs.m5stack.com/en/core/C
 
 *Manufacturer dimension reference for the handheld enclosure.*
 
-## Using the handheld remote
-
-The project organises the display around rooms and the entities assigned to each room. The README documents the following keyboard controls:
-
-| Key | Action |
-|---|---|
-| `Fn` + Left / Right | Previous or next room |
-| `Fn` + Up / Down | Previous or next entity |
-| `A` / `D` | Alternative room navigation |
-| `W` / `S` | Alternative entity navigation |
-| `Enter` | Toggle a light or switch; activate a scene, script or button; stop a cover |
-| `1` / `2` / `3` | Open, stop or close a cover |
-| `R` | Request a full state refresh |
-
-The first key press after the display has gone to sleep wakes the screen rather than executing an action. This is a useful safeguard against an accidental key press triggering a light or moving a cover while the display is asleep.
-
-The interface can show a cached state while waiting for a fresh MQTT update. The project marks a cached value with a `~` prefix. Treat that marker as a reminder that the value is the last known state, not confirmation of the entity's current state.
-
 ## Security: important checks before connecting it
 
 A handheld remote that can operate lights, covers and scripts should be treated as a control device, not as a harmless display.
@@ -369,7 +367,6 @@ This project is a useful example of a compact MQTT control surface, but it has p
 - The firmware configuration and Home Assistant package must stay synchronised.
 - Plain MQTT on port 1883 should remain inside a trusted network.
 - The current project documentation does not describe a cloud or internet-facing control path.
-- Embedded Nerd has not verified runtime behaviour on physical Cardputer-Adv hardware.
 
 **Licensing note:** At the time this article was prepared, the public repository did not contain a visible `LICENSE` file. A public GitHub repository is not automatically licensed for reuse or redistribution. This article therefore links to the author's repository and describes its documented architecture; it does not republish the firmware, copy its source files or offer a modified firmware download. Contact the maintainer for permission before redistributing or incorporating the project's code into another product.
 
@@ -401,21 +398,10 @@ No. This article is a source-based technical walkthrough. We have not physically
 
 ### Can I redistribute or modify the original firmware?
 
-The repository did not show an explicit license when reviewed. Do not assume that public visibility grants permission to redistribute or create derivative distributions. Ask the project maintainer for clarification.
+The repository did not show an explicit license when reviewed, so ask the maintainer for permission before redistributing or modifying the firmware.
 
 ## Where to go next
 
-If you want to build this type of handheld controller, start with the [M5Stack Cardputer-Adv product guide](/products/m5stack-cardputer-adv/) and read the complete [Cardputer-HA-Remote project on GitHub](https://github.com/MajsterTukan/Cardputer-HA-Remote). The upstream repository is the authoritative place for firmware releases, configuration changes and issue reports.
-
-For another Home Assistant display approach, see the [Seeed reTerminal E1003 Home Assistant and ESPHome guide](/reterminal-e1003-home-assistant-esphome-dashboard/). Unlike the Cardputer, that device is designed around a larger ePaper touchscreen rather than a pocket keyboard interface.
-
-Other Embedded Nerd resources that provide useful context:
-
-- [M5Stack Cardputer-Adv product guide](/products/m5stack-cardputer-adv/) — hardware specifications, buying options and model differences.
-- [M5Stack Cardputer Mesh Kit](/products/m5stack-cardputer-mesh-kit/) — the Cardputer-Adv combined with LoRa/GNSS expansion for Meshtastic.
-- [Seeed reTerminal E1003 product guide](/products/seeed-reterminal-e1003/) — a larger ePaper device for Home Assistant dashboards.
-- [Seeed reTerminal E1003 Home Assistant and ESPHome dashboard](/reterminal-e1003-home-assistant-esphome-dashboard/) — an alternative touchscreen-based smart-home interface.
-- [ESP32 Touchscreen Selector](/tools/esp32-touchscreen-selector/) — compare ESP32 display hardware for a different control-panel project.
-- [ESP32-P4 Weather Station architecture guide](/esp32-p4-weather-station/) — another example of separating responsibilities across an embedded system.
+To explore the hardware and the upstream implementation, start with the [M5Stack Cardputer-Adv product guide](/products/m5stack-cardputer-adv/) and the [Cardputer-HA-Remote project on GitHub](https://github.com/MajsterTukan/Cardputer-HA-Remote). For a different Home Assistant display approach, see the [Seeed reTerminal E1003 Home Assistant and ESPHome guide](/reterminal-e1003-home-assistant-esphome-dashboard/).
 
 The key lesson from this project is architectural: a small ESP32-S3 device can become a useful smart-home controller when its local interface, MQTT messaging and Home Assistant automation responsibilities are kept separate. The Cardputer-Adv supplies the physical controls; MQTT transports the messages; and Home Assistant remains in charge of the actual devices.
