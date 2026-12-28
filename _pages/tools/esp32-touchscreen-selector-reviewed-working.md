@@ -49,7 +49,7 @@ tags:
 <p>Start with the interactive filters below, or explore popular hardware: <a href="/products/guition-esp32-s3-4848s040/">Guition ESP32-S3 4-inch touchscreen</a>, <a href="/products/sunton-esp32-8048s043c/">Sunton 4.3-inch ESP32-S3 display</a>, <a href="/products/waveshare-esp32-s3-touch-lcd-4-3/">Waveshare 4.3-inch ESP32 touchscreen</a> and <a href="/products/esp32-2432s028-2-8-cyd/">ESP32-2432S028 CYD</a>. For help choosing a screen, read the <a href="/esp32-touchscreen-displays-guide/">ESP32 touchscreen displays guide</a>.</p>
 </section>
 
-<link rel="stylesheet" href="/assets/tools/esp32-touchscreen-selector/selector.css?v=20261228a">
+<link rel="stylesheet" href="/assets/tools/esp32-touchscreen-selector/selector.css?v=20261227a">
 
 <div class="selector-app-shell">
 <p class="site-label">Embedded Nerd · Open Source Tool</p>
