@@ -95,6 +95,15 @@ The first key press after the display has gone to sleep wakes the screen rather 
 
 The interface can show a cached state while waiting for a fresh MQTT update. The project marks a cached value with a `~` prefix. Treat that marker as a reminder that the value is the last known state, not confirmation of the entity's current state.
 
+The project is designed specifically for the **M5Stack Cardputer-Adv**. The product card below links to its full specifications and current buying options.
+
+<div class="en-hardware-grid">
+  {% assign cardputer_product = site.products | where: "product_id", "m5stack-cardputer-adv" | first %}
+  {% if cardputer_product %}
+    {% include product-card.html product=cardputer_product %}
+  {% endif %}
+</div>
+
 ## Cardputer-Adv hardware and software requirements
 
 ### Hardware
