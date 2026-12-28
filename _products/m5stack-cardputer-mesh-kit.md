@@ -213,6 +213,8 @@ GNSS performance depends on satellite visibility, antenna placement and the surr
 
 If you are comparing ready-to-use handheld LoRa trackers, also see the [Seeed Wio Tracker L1 Pro](/products/seeed-wio-tracker-l1-pro/). Its Meshtastic edition can join a Meshtastic network like this kit, while its separately sold MeshCore edition belongs to a different, incompatible ecosystem. The Wio is more tracker-oriented; the Cardputer adds a physical keyboard and an ESP32-S3 development platform. Browse the [LoRa & Wireless Devices category](/products/lora-wireless/) to compare these with other wireless hardware.
 
+If you want to explore a different firmware project on the Cardputer-Adv hardware, see the [Cardputer-Adv Home Assistant remote guide](/m5stack-cardputer-adv-home-assistant-remote/). It uses custom PlatformIO firmware and MQTT rather than Meshtastic; treat it as a separate project, not a feature of the pre-installed Mesh Kit firmware.
+
 ## Development beyond Meshtastic
 
 The Cardputer-Adv remains an ESP32-S3 development platform. M5Stack lists Arduino, UiFlow2, ESP-IDF and PlatformIO as development options. The Cap LoRa-1262 also has documentation and libraries for LoRa and GNSS development.
