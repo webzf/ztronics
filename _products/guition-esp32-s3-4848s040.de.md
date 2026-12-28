@@ -181,6 +181,12 @@ Die YAML-Datei des Community-Projekts ist eine Vorlage, die ein Paket aus demsel
 
 Verwenden Sie die aktuelle [ESPHome-YAML-Vorlage des Projekts](https://github.com/jtenniswood/esphome-lvgl/blob/main/guition-esp32-s3-4848s040/esphome.yaml) als Ausgangspunkt. Prüfen Sie die Kompatibilität mit Ihrer installierten ESPHome-Version und der genauen Platinenvariante. Embedded Nerd behauptet nicht, diese Community-YAML unabhängig getestet zu haben.
 
+### EVCC als Garagendisplay
+
+Das quadratische 4-Zoll-Display kann als Basis für ein eigenes Garagen-Dashboard rund um [evcc](https://evcc.io/) dienen. Dabei läuft evcc separat, zum Beispiel auf einem Raspberry Pi oder NAS – das Guition ist weder ein eigenständiger evcc-Server noch ein Plug-and-Play-Browserdisplay.
+
+Mit einem eigenen ESPHome-/LVGL-Projekt lassen sich ausgewählte Werte einer vorhandenen evcc-Installation, etwa Ladeleistung, Fahrzeugstatus oder PV-Leistung, über die [evcc-MQTT-Schnittstelle](https://docs.evcc.io/docs/integrations/mqtt-api/) auf dem Display darstellen. Dafür sind eine eigene Konfiguration und Benutzeroberfläche nötig. Eine fertige, von Embedded Nerd getestete EVCC-Konfiguration für dieses Board liegt nicht vor.
+
 ## Bezugsquellen
 
 {% include guition-variant-buttons.html %}
