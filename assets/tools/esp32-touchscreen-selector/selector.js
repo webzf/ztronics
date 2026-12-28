@@ -293,7 +293,7 @@ function card(item,requirements){
       ((item.matches||[]).length?'<ul>'+item.matches.map(function(x){return "<li>"+esc(x)+"</li>";}).join("")+"</ul>":"<p>No optional technical preferences selected.</p>")+
       ((item.conflicts||[]).length?'<div class="conflict-warning" role="note"><strong>⚠ Conflicts with your preferences</strong><ul>'+item.conflicts.map(function(x){return "<li>"+esc(x)+"</li>";}).join("")+"</ul></div>":"")+
       ((item.misses||[]).length?'<strong class="not-matched-heading">~ Not matched</strong><ul class="not-matched-list">'+item.misses.slice(0,4).map(function(x){return "<li>"+esc(x)+"</li>";}).join("")+"</ul>":"")+
-    '</div><div class="product-actions"><a class="btn-small btn-link" href="'+esc(technicalUrl)+'">View technical details</a><a class="btn-small btn-commerce" href="'+esc(commerceUrl(p))+'" rel="nofollow sponsored noopener">Where to buy</a></div>'+
+    '</div><div class="product-actions"><a class="btn-small btn-link" href="'+esc(technicalUrl)+'">View technical details</a><a class="btn-small btn-commerce" href="'+esc(commerceUrl(p))+'" rel="nofollow sponsored noopener">Check price</a></div>'+
   "</article>";
 }
 function exclusions(ev){
@@ -321,7 +321,7 @@ function updateResultNotice(ev,visible,defaultView){
   }
   box.innerHTML=parts.join("");box.hidden=parts.length===0;
 }
-function show(ev){
+function show(ev,shouldScroll){
   var visible=relevantRanked(ev);
   var active=Object.keys(build().r).length+Object.keys(build().p).length+(selectedUseCase?1:0);
   var defaultView=!selectedUseCase&&active===0;
@@ -342,7 +342,7 @@ function show(ev){
     var requirements=build().r;productGrid.innerHTML=visible.slice(0,50).map(function(item){return card(item,requirements);}).join("");
   }
   results.hidden=false;
-  if(!defaultView)results.scrollIntoView({behavior:"smooth",block:"start"});
+  if(!defaultView&&shouldScroll!==false)results.scrollIntoView({behavior:"smooth",block:"start"});
 }
 function browse(){
   var q=$("hardware-search").value.trim();
@@ -372,7 +372,7 @@ $("empty-state").addEventListener("click",function(e){var btn=e.target.closest("
 if($("result-notice"))$("result-notice").addEventListener("click",function(e){var btn=e.target.closest(".relax-action");if(btn)applyRelax(btn.getAttribute("data-relax-key"));});
 form.addEventListener("change",function(e){
   if(e.target&&e.target.id){if(/-required$/.test(e.target.id))requiredTouched[e.target.id.replace(/-required$/,"")]=true;else autoRequire(e.target.id);}
-  conditional();updateLiveCount();updateActiveFilterSummary();syncUrl();
+  conditional();updateLiveCount();updateActiveFilterSummary();syncUrl();run(false);
 });
 form.addEventListener("submit",function(e){e.preventDefault();run();syncUrl();});
 $("browse-btn").addEventListener("click",function(){setMode("browse");browse();window.requestAnimationFrame(function(){var p=$("browse-note");if(p){p.scrollIntoView({behavior:"smooth",block:"nearest"});$("hardware-search").focus();}});});

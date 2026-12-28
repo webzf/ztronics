@@ -82,7 +82,7 @@ tags:
 <div class="browse-placeholder"><div id="browse-note" class="browse-panel" hidden><label for="hardware-search">Search all hardware</label><p>Search by product, manufacturer, MCU, display or tag.</p><input id="hardware-search" type="search" placeholder="e.g. ESP32-P4, ESP32-S3, Waveshare, touch"></div></div>
 
 <form id="selector-form">
-<section class="filter-section"><div class="section-heading"><div><span class="step">02</span><h2>Refine the hardware</h2></div><p>Start with the five essentials below. Selections become <strong>Required</strong> automatically; uncheck <strong>Required</strong> when you want a preference instead.</p></div>
+<section class="filter-section"><div class="section-heading"><div><span class="step">02</span><h2>Refine the hardware</h2></div><p>Results update automatically as you change filters. Start with the five essentials below; selections become <strong>Required</strong> automatically. Uncheck <strong>Required</strong> when you want a preference instead.</p></div>
 <div class="filter-grid">
 <div class="filter-card"><label for="family">ESP32 family</label><select id="family" name="family"><option value="">Any family</option><option>ESP32</option><option>ESP32-S2</option><option>ESP32-S3</option><option>ESP32-S31</option><option>ESP32-P4</option><option>ESP32-C3</option><option>ESP32-C5</option><option>ESP32-C6</option></select><label class="required-toggle"><input id="family-required" type="checkbox"> Required</label></div>
 <div class="filter-card"><label for="size_min">Display size</label><select id="size_min" name="size_min"><option value="">Any size</option><option value="2">≥ 2″</option><option value="3">≥ 3″</option><option value="4">≥ 4″</option><option value="5">≥ 5″</option></select><label class="required-toggle"><input id="size_min-required" type="checkbox"> Required</label></div>
@@ -132,8 +132,8 @@ tags:
 </div></section>
 
 <div id="active-filter-summary" class="active-filter-summary" hidden></div>
-<div id="live-result-bar" class="live-result-bar selector-live-bar" aria-live="polite"><strong>Results</strong><span id="live-count">14 hardware entries are available: 12 display boards and 2 display modules. Choose a project or set technical filters to see recommendations.</span></div>
-<div class="form-actions"><button type="submit" class="btn-primary">Find recommended hardware</button><button type="button" id="reset-btn" class="btn-secondary">Clear All Filters</button><button type="button" id="share-btn" class="btn-secondary">Share setup</button></div>
+<div id="live-result-bar" class="live-result-bar selector-live-bar" aria-live="polite"><strong>Results</strong><span id="live-count">Loading the hardware catalog…</span></div>
+<div class="form-actions"><button type="submit" class="btn-primary">Refresh results</button><button type="button" id="reset-btn" class="btn-secondary">Clear All Filters</button><button type="button" id="share-btn" class="btn-secondary">Share setup</button></div>
 </form>
 <div id="catalog-error" class="error-panel" hidden></div><div id="catalog-warning" class="warning-panel" hidden></div>
 </section>
@@ -146,7 +146,7 @@ tags:
 
 <script src="/assets/tools/esp32-touchscreen-selector/compatibility-engine.js?v=20261024b" defer></script>
 <script src="/assets/tools/esp32-touchscreen-selector/project-recommendations.js?v=20261012" defer></script>
-<script src="/assets/tools/esp32-touchscreen-selector/selector.js?v=20261227a" defer></script>
+<script src="/assets/tools/esp32-touchscreen-selector/selector.js?v=20261228a" defer></script>
 
 ## Popular ESP32 boards and display modules compared
 
@@ -160,32 +160,13 @@ The selector helps narrow the catalog, but sometimes it is easier to start by co
 | [Guition JC8048W550](/products/guition-jc8048w550/) | 5-inch IPS · 800×480 | No touch (N), resistive touch (R) or capacitive touch (C), depending on suffix | Larger HMI and control-panel layouts |
 | [ESP-Mosaico](/products/esp-mosaico/) | 2.16-inch AMOLED · 480×480 · QSPI | Touchscreen (CST9220 series) | Compact interactive projects that also need sensors, audio and modular expansion |
 
-**Important variant checks:** the CYD family has board revisions with different display controllers; the Sunton page covers the **8048S043C capacitive-touch** version; and the JC8048W550 suffix determines whether the board has no touch (N), resistive touch (R) or capacitive touch (C). The ESP-Mosaico uses the **ESP32-S31**, not the ESP32-S3. The Guition JC8048W550 and ESP-Mosaico are examples from the wider Embedded Nerd product catalogue; they are not currently included in the interactive selector’s 14 hardware entries. Read the linked product pages before choosing a board or copying a pin configuration.
+**Variant checks:** the CYD family has revisions with different display controllers; the Sunton page covers the **8048S043C capacitive-touch** version; and the JC8048W550 suffix identifies the no-touch (N), resistive (R) or capacitive (C) version. Both the JC8048W550 and ESP-Mosaico are included in the selector. The ESP-Mosaico uses the **ESP32-S31**, not the ESP32-S3. Read the linked product pages before choosing a board or copying a pin configuration.
 
 For a Home Assistant wall panel, start with the [Guition 4848S040 guide](/guition-esp32-s3-4848s040-pinout-esphome/). The [JC8048W550 product page](/products/guition-jc8048w550/) also links to a community ESPHome configuration, but you should match its pins and touch setup to the exact suffix and board revision.
 
-## Hardware currently covered by the selector
+## Catalog coverage
 
-The interactive catalog currently covers 14 ESP32 hardware entries: 12 boards with integrated displays and 2 standalone display modules. The comparison table above also includes two wider-catalogue examples (Guition JC8048W550 and ESP-Mosaico) that are not yet available as selector results. The linked product pages provide detailed specifications, documentation and available purchasing options.
-
-<div class="selector-catalog-links">
-<ul>
-<li><a href="/products/ili9341-xpt2046-2-8-touchscreen/"><strong>ILI9341 2.8″ SPI TFT + XPT2046 Touch</strong></a> — 2.8″ · 240×320 · SPI · resistive touch</li>
-<li><a href="/products/waveshare-esp32-s3-touch-lcd-4-3/"><strong>Waveshare ESP32-S3-Touch-LCD-4.3</strong></a> — 4.3″ · 800×480 · RGB · capacitive touch</li>
-<li><a href="/products/waveshare-esp32-s3-touch-lcd-7/"><strong>Waveshare ESP32-S3-Touch-LCD-7</strong></a> — 7″ · 800×480 · RGB · capacitive touch</li>
-<li><a href="/products/waveshare-esp32-s3-touch-lcd-1-85b/"><strong>Waveshare ESP32-S3-Touch-LCD-1.85B</strong></a> — 1.85″ · 360×360 · QSPI · IMU · RTC</li>
-<li><a href="/products/waveshare-esp32-c6-touch-amoled-1-8/"><strong>Waveshare ESP32-C6-Touch-AMOLED-1.8</strong></a> — 1.8″ · AMOLED · touch · ESP32-C6</li>
-<li><a href="/products/waveshare-esp32-s3-touch-amoled-1-75/"><strong>Waveshare ESP32-S3-Touch-AMOLED-1.75</strong></a> — 1.75″ · AMOLED · touch · ESP32-S3</li>
-<li><a href="/products/waveshare-esp32-s3-touch-amoled-2-41/"><strong>Waveshare ESP32-S3-Touch-AMOLED-2.41</strong></a> — 2.41″ · AMOLED · touch · ESP32-S3</li>
-<li><a href="/products/sunton-esp32-8048s043c/"><strong>Sunton ESP32-8048S043C</strong></a> — 4.3″ · 800×480 · ESP32 touchscreen</li>
-<li><a href="/products/guition-esp32-s3-4848s040/"><strong>Guition ESP32-S3-4848S040</strong></a> — 4″ · 480×480 · RGB · capacitive touch · ESP32-S3</li>
-<li><a href="/products/esp32-2432s028-2-8-cyd/"><strong>ESP32-2432S028 2.8″ CYD</strong></a> — 2.8″ · 240×320 native (320×240 landscape) · touchscreen</li>
-<li><a href="/products/waveshare-esp32-s3-touch-amoled-2-16/"><strong>Waveshare ESP32-S3-Touch-AMOLED-2.16</strong></a> — 2.16″ · AMOLED · touch · ESP32-S3</li>
-<li><a href="/products/ssd1306-oled/"><strong>SSD1306 OLED Display</strong></a> — 0.96″ · 128×64 · monochrome OLED · I²C · no touch</li>
-<li><a href="/products/waveshare-esp32-p4-wifi6-touch-lcd-3-4c/"><strong>Waveshare ESP32-P4-WIFI6-Touch-LCD-3.4C</strong></a> — 3.4″ · 800×800 · round IPS · MIPI-DSI · capacitive touch</li>
-<li><a href="/products/waveshare-esp32-p4-wifi6-touch-lcd-7b/"><strong>Waveshare ESP32-P4-WIFI6-Touch-LCD-7B</strong></a> — 7″ · 1024×600 · MIPI-DSI · capacitive touch</li>
-</ul>
-</div>
+The interactive catalog contains 28 hardware entries: 25 boards with integrated displays and 3 standalone display modules. The catalog is loaded directly from the selector data, and the “Browse all hardware” view lets you search every entry. Product pages contain the detailed specifications, documentation and purchasing options.
 
 ## What can this ESP32 hardware selector help you find?
 
@@ -201,21 +182,17 @@ Use the selector to narrow down hardware for common ESP32 display and embedded G
 
 The selector treats **Required** filters as compatibility constraints and other selections as preferences. This makes it useful both for finding hardware that meets a strict specification and for comparing several plausible boards or display modules.
 
-### Popular ESP32 display configurations
+### Popular starting points for ESP32 displays
 
-**ESP32-S3 + LVGL + PSRAM** — a common starting point for larger graphical interfaces. Check the exact display bus, framebuffer requirements and available GPIO before choosing a board.
+**LVGL interfaces:** start with an ESP32-S3 or ESP32-P4 board that has enough PSRAM, then verify the display bus and framebuffer needs.
 
-**ESP32-S3 + AMOLED + touch + battery** — useful for compact handheld interfaces where display technology, touch controller and power hardware need to work together.
+**Compact AMOLED devices:** compare the panel, touch controller and battery hardware together; the ESP32-C6 and ESP32-S3 both appear in this category.
 
-**ESP32-C6 + AMOLED + touch + battery** — a newer MCU/display combination where the exact board implementation and peripheral support should be verified rather than assumed from the MCU family alone.
-
-**ESP32 + 800×480 display** — a larger display requirement that can change the choice of interface, memory and GPIO requirements significantly.
-
-**ESP32-P4 + round touchscreen** — for circular dashboards, thermostat dials and other graphical interfaces, see our [ESP32-P4 round touchscreen projects with LVGL](https://embeddednerd.com/esp32-p4-round-touchscreen-display-projects/), which includes three UI examples and setup guidance for Waveshare's 3.4-inch and 4-inch boards.
+**Large or round HMIs:** check resolution, interface and GPIO first. Our [ESP32-P4 round touchscreen guide](https://embeddednerd.com/esp32-p4-round-touchscreen-display-projects/) includes UI examples for Waveshare boards.
 
 ## Which ESP32 displays are compatible?
 
-An ESP32 display is compatible when the board, display interface, touch controller and memory work together. The selector checks these against 14 hardware entries, including 12 boards with integrated displays and 2 standalone modules. One module, the SSD1306 OLED, has no touch; it is included as a general ESP32 display option, not as a touchscreen.
+An ESP32 display is compatible when the board, display interface, touch controller and memory work together. The selector checks these against 28 hardware entries, including 25 boards with integrated displays and 3 standalone modules. One module, the SSD1306 OLED, has no touch; it is included as a general ESP32 display option, not as a touchscreen.
 
 ## How to choose ESP32 hardware for a touchscreen project
 
