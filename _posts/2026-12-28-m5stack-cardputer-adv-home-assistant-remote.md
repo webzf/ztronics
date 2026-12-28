@@ -94,6 +94,10 @@ The project is designed for the **Cardputer-Adv**, not automatically for the ori
 
 Read the [M5Stack Cardputer-Adv product page](/products/m5stack-cardputer-adv/) for the buying guide and the [official Cardputer-Adv documentation](https://docs.m5stack.com/en/core/Cardputer-Adv) for the latest specifications, download-mode instructions and hardware details.
 
+![M5Stack Cardputer-Adv showing its built-in display and keyboard in a product-use photo](/assets/images/products/cardputer-adv-real-use.webp)
+
+*Hardware reference image of the Cardputer-Adv. This is not a screenshot of the Home Assistant remote firmware.*
+
 ### Software
 
 You will need:
@@ -111,16 +115,9 @@ The repository's PlatformIO environment is named `cardputer-adv`. Its current de
 
 The most important design decision is that the Cardputer does **not** call the Home Assistant REST API directly and does not need a Home Assistant administrator token. Instead, it exchanges messages with an MQTT broker. Home Assistant automations translate approved commands into entity actions and publish state changes back to MQTT.
 
-<div class="en-diagram" role="img" aria-label="Cardputer Home Assistant remote architecture: Cardputer communicates with MQTT broker, which exchanges commands and states with Home Assistant">
-  <div class="en-diagram-title">System architecture</div>
-  <div class="en-diagram-subtitle">MQTT acts as the message bridge between the handheld and Home Assistant.</div>
-  <div class="en-diagram-node"><strong>M5Stack Cardputer-Adv</strong><span>Keyboard • LCD • Wi-Fi • MQTT client</span></div>
-  <div class="en-diagram-arrow" aria-hidden="true">↕ Wi-Fi / MQTT</div>
-  <div class="en-diagram-node"><strong>MQTT broker</strong><span>Routes command and state topics on the local network</span></div>
-  <div class="en-diagram-arrow" aria-hidden="true">↕ MQTT</div>
-  <div class="en-diagram-node"><strong>Home Assistant</strong><span>Automations • entity allowlist • state publishing</span></div>
-  <div class="en-diagram-note">The broker carries messages; Home Assistant remains responsible for deciding which entity actions are permitted.</div>
-</div>
+![System architecture of the M5Stack Cardputer-Adv Home Assistant remote, showing the handheld, MQTT broker and Home Assistant](/assets/images/articles/cardputer-adv-home-assistant-remote/cardputer-ha-architecture.svg)
+
+*The MQTT broker routes messages; Home Assistant remains responsible for authorising and executing entity actions.*
 
 This separation has practical advantages. The Cardputer only needs MQTT credentials, a broker address and the entity information compiled into its firmware. Home Assistant remains responsible for interpreting commands and interacting with lights, covers, scenes and other entities.
 
@@ -140,6 +137,10 @@ The project uses a configurable base topic. The supplied configuration uses `hom
 State messages are published as retained MQTT messages. Retained messages allow a newly connected remote to receive the latest published state without waiting for the next physical change in every entity.
 
 The project also uses an MQTT Last Will and Testament (LWT) status. The broker can publish the configured offline status if the client disconnects unexpectedly. This is useful for distinguishing a connected remote from one that has disappeared from the network.
+
+![MQTT command and state lifecycle for the Cardputer Home Assistant remote, including the Home Assistant entity allowlist](/assets/images/articles/cardputer-adv-home-assistant-remote/cardputer-ha-command-flow.svg)
+
+*Command path: the entity allowlist is checked before Home Assistant selects a service action. The resulting state is then published back to the Cardputer.*
 
 ## Configure the rooms and devices
 
@@ -226,6 +227,10 @@ The generator creates or updates:
 
 PlatformIO also runs the generator before a build, according to the project's current configuration. Running it manually first is useful because validation errors are easier to inspect before you start compiling.
 
+![Cardputer remote configuration workflow showing devices.json, the generator, generated firmware header and Home Assistant package](/assets/images/articles/cardputer-adv-home-assistant-remote/cardputer-ha-config-workflow.svg)
+
+*The JSON file is the source of truth for both generated outputs. Update it first, then regenerate and deploy both sides.*
+
 If validation fails, check the JSON syntax, room names, entity IDs, device types and climate roles. Correct the source `devices.json` file and run the generator again; do not hand-edit the generated header as a substitute for fixing the source configuration.
 
 ## Add the package to Home Assistant
@@ -289,6 +294,10 @@ If the Cardputer is not detected for upload, the official M5Stack documentation 
 5. Upload the firmware, then return the side switch to the normal operating position.
 
 Use the [official download-mode instructions](https://docs.m5stack.com/en/core/Cardputer-Adv) if the procedure changes with a hardware or firmware revision.
+
+![M5Stack Cardputer-Adv dimensions and enclosure outline](/assets/images/products/cardputer-adv-dimensions.webp)
+
+*Manufacturer dimension reference for the handheld enclosure.*
 
 ## Using the handheld remote
 
@@ -398,6 +407,15 @@ The repository did not show an explicit license when reviewed. Do not assume tha
 
 If you want to build this type of handheld controller, start with the [M5Stack Cardputer-Adv product guide](/products/m5stack-cardputer-adv/) and read the complete [Cardputer-HA-Remote project on GitHub](https://github.com/MajsterTukan/Cardputer-HA-Remote). The upstream repository is the authoritative place for firmware releases, configuration changes and issue reports.
 
-For another Home Assistant display approach, see the [Seeed reTerminal E1003 Home Assistant and ESPHome guide](/products/seeed-reterminal-e1003/). Unlike the Cardputer, that device is designed around a larger ePaper touchscreen rather than a pocket keyboard interface.
+For another Home Assistant display approach, see the [Seeed reTerminal E1003 Home Assistant and ESPHome guide](/reterminal-e1003-home-assistant-esphome-dashboard/). Unlike the Cardputer, that device is designed around a larger ePaper touchscreen rather than a pocket keyboard interface.
+
+Other Embedded Nerd resources that provide useful context:
+
+- [M5Stack Cardputer-Adv product guide](/products/m5stack-cardputer-adv/) — hardware specifications, buying options and model differences.
+- [M5Stack Cardputer Mesh Kit](/products/m5stack-cardputer-mesh-kit/) — the Cardputer-Adv combined with LoRa/GNSS expansion for Meshtastic.
+- [Seeed reTerminal E1003 product guide](/products/seeed-reterminal-e1003/) — a larger ePaper device for Home Assistant dashboards.
+- [Seeed reTerminal E1003 Home Assistant and ESPHome dashboard](/reterminal-e1003-home-assistant-esphome-dashboard/) — an alternative touchscreen-based smart-home interface.
+- [ESP32 Touchscreen Selector](/tools/esp32-touchscreen-selector/) — compare ESP32 display hardware for a different control-panel project.
+- [ESP32-P4 Weather Station architecture guide](/esp32-p4-weather-station/) — another example of separating responsibilities across an embedded system.
 
 The key lesson from this project is architectural: a small ESP32-S3 device can become a useful smart-home controller when its local interface, MQTT messaging and Home Assistant automation responsibilities are kept separate. The Cardputer-Adv supplies the physical controls; MQTT transports the messages; and Home Assistant remains in charge of the actual devices.
