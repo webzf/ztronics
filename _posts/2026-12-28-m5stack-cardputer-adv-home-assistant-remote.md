@@ -3,7 +3,8 @@ sitemap:
   priority: 0.8
   changefreq: monthly
 title: "M5Stack Cardputer-Adv Home Assistant Remote: MQTT Setup Guide"
-excerpt: "Turn the M5Stack Cardputer-Adv into a portable Home Assistant remote. Explore the MQTT architecture, device configuration, PlatformIO build process and security considerations."
+excerpt: "Turn the M5Stack Cardputer-Adv into a portable Home Assistant remote over MQTT: rooms setup, PlatformIO upload and security tips."
+seo_description: "Turn the M5Stack Cardputer-Adv into a portable Home Assistant remote over MQTT: rooms setup, PlatformIO upload and security tips."
 layout: single
 permalink: /m5stack-cardputer-adv-home-assistant-remote/
 show_date: false
@@ -76,7 +77,7 @@ This is more than a generic MQTT terminal. The firmware presents a compact room-
 
 The upstream README identifies the current release as **Cardputer ADV Smart Home Remote v0.2.0**. Check the repository before following the steps below because configuration formats and dependencies can change.
 
-## Using the handheld remote
+## Using the Cardputer as a Home Assistant remote
 
 The project organises the display around rooms and the entities assigned to each room. The README documents the following keyboard controls:
 
@@ -94,7 +95,7 @@ The first key press after the display has gone to sleep wakes the screen rather 
 
 The interface can show a cached state while waiting for a fresh MQTT update. The project marks a cached value with a `~` prefix. Treat that marker as a reminder that the value is the last known state, not confirmation of the entity's current state.
 
-## Hardware and software requirements
+## Cardputer-Adv hardware and software requirements
 
 ### Hardware
 
@@ -327,6 +328,20 @@ Do not reuse a Home Assistant administrator password as the MQTT password. Creat
 
 Where your broker supports access-control lists, restrict the account to the project's topic namespace. The exact read/write permissions should match the direction of each topic: the Cardputer publishes commands and refresh requests, receives entity states, and publishes its own status.
 
+### Restrict the Cardputer's MQTT topics with an ACL
+
+If your Mosquitto broker uses an access-control list, give the Cardputer a dedicated username and limit it to the topics the firmware actually uses. With the example base topic `home/cardputer`, a minimal Mosquitto ACL entry is:
+
+```text
+user cardputer_remote
+topic write home/cardputer/command
+topic write home/cardputer/request_state
+topic write home/cardputer/status
+topic read home/cardputer/state/+
+```
+
+Set `MQTT_USER` in the Cardputer's private `secrets.h` to `cardputer_remote` (or use your own ACL username). This allows the remote to publish commands, request a state refresh and publish its online/offline status, while only subscribing to individual entity-state topics. It does not grant access to every topic under the broker. If you change `mqtt_base_topic` in `devices.json`, update the ACL to match. Home Assistant needs its own broker permissions to publish states and receive commands; do not reuse the Cardputer's restricted account for Home Assistant.
+
 ### Keep MQTT on the trusted local network
 
 The current project documentation describes plain MQTT on the local network and explicitly says it is not intended for public internet access. Do not expose port `1883` directly to the internet or forward it from your router.
@@ -371,6 +386,18 @@ This project is a useful example of a compact MQTT control surface, but it has p
 **Licensing note:** At the time this article was prepared, the public repository did not contain a visible `LICENSE` file. A public GitHub repository is not automatically licensed for reuse or redistribution. This article therefore links to the author's repository and describes its documented architecture; it does not republish the firmware, copy its source files or offer a modified firmware download. Contact the maintainer for permission before redistributing or incorporating the project's code into another product.
 
 ## Frequently asked questions
+
+### What is the difference between the Cardputer and Cardputer-Adv?
+
+The Cardputer-Adv is an updated version of the original Cardputer. It uses the Stamp-S3A and adds a BMI270 motion sensor, an updated audio subsystem, a 3.5 mm headphone jack and a 14-pin expansion bus. The original Cardputer has a different audio and expansion arrangement. See the [Cardputer-Adv product guide](/products/m5stack-cardputer-adv/) for a side-by-side comparison.
+
+### Does this Home Assistant remote work with ESPHome?
+
+No. This project does not use ESPHome. It runs custom firmware built with PlatformIO on the Cardputer-Adv and communicates with Home Assistant through MQTT. Home Assistant automations handle the commands and publish entity states; ESPHome is not part of this architecture.
+
+### What can I use a Cardputer-Adv for?
+
+The Cardputer-Adv can be used for portable ESP32 tools, compact control interfaces, IoT prototypes, data logging, audio and motion-sensing experiments, and projects with compatible expansion modules. This Home Assistant remote is one example of using its built-in keyboard and display. See the [M5Stack Cardputer-Adv product guide](/products/m5stack-cardputer-adv/) for specifications, accessories and buying options.
 
 ### Can I use the original M5Stack Cardputer instead of the Cardputer-Adv?
 
