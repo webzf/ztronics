@@ -114,6 +114,12 @@ Das **Guition ESP32-S3-4848S040** ist ein 4-Zoll-ESP32-S3-Touchscreen mit 480 ×
 
 {% include guition-variant-buttons.html %}
 
+## Als EVCC-Display für die Garage verwenden
+
+Das quadratische 4-Zoll-Display kann eine interessante Basis für ein eigenes Garagen-Dashboard rund um [evcc](https://evcc.io/) sein. Wichtig ist die Unterscheidung: **Das Guition ist kein eigenständiger evcc-Server und kein Plug-and-Play-Browserdisplay.** evcc läuft separat, zum Beispiel auf einem Raspberry Pi oder NAS.
+
+Für ein eigenes ESPHome-/LVGL-Projekt könnten ausgewählte Werte einer vorhandenen evcc-Installation – etwa Ladeleistung, Fahrzeugstatus oder PV-Leistung – über die [evcc-MQTT-Schnittstelle](https://docs.evcc.io/docs/integrations/mqtt-api/) auf dem Display dargestellt werden. Dafür sind eine eigene Konfiguration und die passende Benutzeroberfläche erforderlich; eine fertige, von Embedded Nerd getestete EVCC-Konfiguration für dieses Board liegt nicht vor.
+
 Den ausführlichen [4848S040-Pinout- und ESPHome-Einrichtungsleitfaden](/de/guition-esp32-s3-4848s040-pinout-esphome/) finden Sie in unserem separaten Technikartikel.
 
 
