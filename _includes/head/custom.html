@@ -92,16 +92,44 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!-- End Google Tag Manager -->
 
 
-<!-- Default Statcounter code for Embeddednerd
-http://embeddednerd.com -->
-<script type="text/javascript">
-var sc_project=13353530; 
-var sc_invisible=1; 
-var sc_security="2b9dad37"; 
+<!-- Statcounter: load immediately on desktop; on mobile, wait for the first user interaction. -->
+<script>
+(function () {
+  var isMobile = window.matchMedia && window.matchMedia('(max-width: 768px)').matches;
+  var loaded = false;
+
+  function loadStatcounter() {
+    if (loaded) return;
+    loaded = true;
+
+    window.sc_project = 13353530;
+    window.sc_invisible = 1;
+    window.sc_security = "2b9dad37";
+
+    var script = document.createElement('script');
+    script.src = 'https://www.statcounter.com/counter/counter.js';
+    script.async = true;
+    document.head.appendChild(script);
+  }
+
+  if (!isMobile) {
+    loadStatcounter();
+    return;
+  }
+
+  var events = ['pointerdown', 'touchstart', 'scroll', 'keydown'];
+  function onInteraction() {
+    events.forEach(function (eventName) {
+      window.removeEventListener(eventName, onInteraction, { passive: true });
+    });
+    loadStatcounter();
+  }
+
+  events.forEach(function (eventName) {
+    window.addEventListener(eventName, onInteraction, { passive: true, once: true });
+  });
+})();
 </script>
-<script type="text/javascript"
-src="https://www.statcounter.com/counter/counter.js"
-async></script>
 <noscript><div class="statcounter"><a title="Web Analytics"
 href="https://statcounter.com/" target="_blank"><img
 class="statcounter"
