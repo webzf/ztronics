@@ -233,6 +233,8 @@ M5Stack lists the Cap LoRa-1262 at **US$14.50** and the Cap CC1101 & NFC at **US
 
 The device is a development platform, not a guarantee that every community firmware or add-on works without adaptation. Check each project's supported hardware and firmware version.
 
+The built-in keyboard and display can also serve as a compact Home Assistant controller. See the [Cardputer-Adv Home Assistant remote guide](/m5stack-cardputer-adv-home-assistant-remote/) for a community firmware project using PlatformIO and MQTT.
+
 ## Programming and development
 
 M5Stack lists the following development environments for the Cardputer-Adv:
