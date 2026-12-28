@@ -73,6 +73,8 @@ In this guide, we build a living-room interface showing temperature, humidity an
 
 > **Validation and testing:** The configuration supplied with this guide passed ESPHome 2026.11.2 validation and compiled successfully for the ESP32-S3 with ESP-IDF 5.5.6. Embedded Nerd has not installed it on a physical reTerminal E1003. Display rendering, touch coordinates, Home Assistant runtime behavior and power consumption have not been verified on hardware. This is a compiled reference configuration, not a physically tested project.
 
+If you are comparing different Home Assistant interfaces, the [M5Stack Cardputer-Adv Home Assistant remote guide](/m5stack-cardputer-adv-home-assistant-remote/) covers a pocket-sized keyboard-and-display controller. It takes a different approach: custom PlatformIO firmware communicates through MQTT rather than using ESPHome's Native API.
+
 ## What the dashboard does
 
 - Shows living-room temperature and relative humidity from Home Assistant.
