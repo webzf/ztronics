@@ -3,13 +3,18 @@ sitemap:
   priority: 0.8
   changefreq: monthly
 title: "M5Stack Cardputer-Adv Home Assistant Remote: MQTT Setup Guide"
+title_tag: "Cardputer-Adv Home Assistant Remote & MQTT Setup"
 excerpt: "Turn the M5Stack Cardputer-Adv into a portable Home Assistant remote over MQTT: rooms setup, PlatformIO upload and security tips."
 seo_description: "Turn the M5Stack Cardputer-Adv into a portable Home Assistant remote over MQTT: rooms setup, PlatformIO upload and security tips."
 layout: single
 permalink: /m5stack-cardputer-adv-home-assistant-remote/
+lang: en
+page_id: article-m5stack-cardputer-adv-home-assistant-remote
+translation_id: m5stack-cardputer-adv-home-assistant-remote
+internal_links: true
 show_date: false
 read_time: false
-last_modified_at: false
+last_modified_at: 2026-12-28
 toc: true
 toc_label: "Contents"
 toc_sticky: true
@@ -20,6 +25,7 @@ header:
   overlay_filter: 0.5
   image: /assets/images/products/cardputer-adv-front.webp
   og_image: /assets/images/products/cardputer-adv-front.webp
+  og_image_alt: "M5Stack Cardputer-Adv handheld ESP32-S3 computer with keyboard and colour display"
 categories:
   - ESP32
   - Home Automation
@@ -43,8 +49,60 @@ tags:
 sidebar:
   nav: "embedded"
 related: true
+related_posts:
+  - /products/m5stack-cardputer-adv/
+  - /products/m5stack-cardputer-mesh-kit/
 share: true
+seo_title: "Cardputer-Adv Home Assistant Remote & MQTT Setup"
 ---
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "@id": {{ page.url | absolute_url | append: "#article" | jsonify }},
+      "headline": {{ page.title | jsonify }},
+      "description": {{ page.seo_description | default: page.excerpt | strip_html | strip_newlines | jsonify }},
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": {{ page.url | absolute_url | jsonify }}
+      },
+      "image": {{ page.header.og_image | default: page.header.image | absolute_url | jsonify }},
+      "dateModified": {{ page.last_modified_at | date_to_xmlschema | jsonify }},
+      "author": {
+        "@type": "Organization",
+        "name": "Embedded Nerd",
+        "url": "https://embeddednerd.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Embedded Nerd",
+        "url": "https://embeddednerd.com/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": {{ page.url | absolute_url | append: "#breadcrumb" | jsonify }},
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://embeddednerd.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": {{ page.title | jsonify }},
+          "item": {{ page.url | absolute_url | jsonify }}
+        }
+      ]
+    }
+  ]
+}
+</script>
 
 The **M5Stack Cardputer-Adv** is a compact ESP32-S3 computer with a physical keyboard and colour display. Those features make it a natural fit for small standalone interfaces, and one particularly useful example is a handheld remote for **Home Assistant**.
 
