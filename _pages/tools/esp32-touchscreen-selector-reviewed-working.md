@@ -82,7 +82,7 @@ tags:
 <div class="browse-placeholder"><div id="browse-note" class="browse-panel" hidden><label for="hardware-search">Search all hardware</label><p>Search by product, manufacturer, MCU, display or tag.</p><input id="hardware-search" type="search" placeholder="e.g. ESP32-P4, ESP32-S3, Waveshare, touch"></div></div>
 
 <form id="selector-form">
-<section class="filter-section"><div class="section-heading"><div><span class="step">02</span><h2>Refine the hardware</h2></div><p>Start with the five essentials below. Selections become <strong>Required</strong> automatically; uncheck <strong>Required</strong> when you want a preference instead.</p></div>
+<section class="filter-section"><div class="section-heading"><div><span class="step">02</span><h2>Refine the hardware</h2></div><p>Results update automatically as you change filters. Start with the five essentials below; selections become <strong>Required</strong> automatically. Uncheck <strong>Required</strong> when you want a preference instead.</p></div>
 <div class="filter-grid">
 <div class="filter-card"><label for="family">ESP32 family</label><select id="family" name="family"><option value="">Any family</option><option>ESP32</option><option>ESP32-S2</option><option>ESP32-S3</option><option>ESP32-S31</option><option>ESP32-P4</option><option>ESP32-C3</option><option>ESP32-C5</option><option>ESP32-C6</option></select><label class="required-toggle"><input id="family-required" type="checkbox"> Required</label></div>
 <div class="filter-card"><label for="size_min">Display size</label><select id="size_min" name="size_min"><option value="">Any size</option><option value="2">≥ 2″</option><option value="3">≥ 3″</option><option value="4">≥ 4″</option><option value="5">≥ 5″</option></select><label class="required-toggle"><input id="size_min-required" type="checkbox"> Required</label></div>
@@ -133,7 +133,7 @@ tags:
 
 <div id="active-filter-summary" class="active-filter-summary" hidden></div>
 <div id="live-result-bar" class="live-result-bar selector-live-bar" aria-live="polite"><strong>Results</strong><span id="live-count">Loading the hardware catalog…</span></div>
-<div class="form-actions"><button type="submit" class="btn-primary">Find recommended hardware</button><button type="button" id="reset-btn" class="btn-secondary">Clear All Filters</button><button type="button" id="share-btn" class="btn-secondary">Share setup</button></div>
+<div class="form-actions"><button type="submit" class="btn-primary">Refresh results</button><button type="button" id="reset-btn" class="btn-secondary">Clear All Filters</button><button type="button" id="share-btn" class="btn-secondary">Share setup</button></div>
 </form>
 <div id="catalog-error" class="error-panel" hidden></div><div id="catalog-warning" class="warning-panel" hidden></div>
 </section>
