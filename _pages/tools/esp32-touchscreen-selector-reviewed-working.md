@@ -160,15 +160,13 @@ The selector helps narrow the catalog, but sometimes it is easier to start by co
 | [Guition JC8048W550](/products/guition-jc8048w550/) | 5-inch IPS · 800×480 | No touch (N), resistive touch (R) or capacitive touch (C), depending on suffix | Larger HMI and control-panel layouts |
 | [ESP-Mosaico](/products/esp-mosaico/) | 2.16-inch AMOLED · 480×480 · QSPI | Touchscreen (CST9220 series) | Compact interactive projects that also need sensors, audio and modular expansion |
 
-**Important variant checks:** the CYD family has board revisions with different display controllers; the Sunton page covers the **8048S043C capacitive-touch** version; and the JC8048W550 suffix determines whether the board has no touch (N), resistive touch (R) or capacitive touch (C). The ESP-Mosaico uses the **ESP32-S31**, not the ESP32-S3. Both the Guition JC8048W550 and ESP-Mosaico are included in the interactive selector. For the JC8048W550, check the exact N, R or C suffix; the ESP-Mosaico uses the ESP32-S31, not the ESP32-S3. Read the linked product pages before choosing a board or copying a pin configuration.
+**Variant checks:** the CYD family has revisions with different display controllers; the Sunton page covers the **8048S043C capacitive-touch** version; and the JC8048W550 suffix identifies the no-touch (N), resistive (R) or capacitive (C) version. Both the JC8048W550 and ESP-Mosaico are included in the selector. The ESP-Mosaico uses the **ESP32-S31**, not the ESP32-S3. Read the linked product pages before choosing a board or copying a pin configuration.
 
 For a Home Assistant wall panel, start with the [Guition 4848S040 guide](/guition-esp32-s3-4848s040-pinout-esphome/). The [JC8048W550 product page](/products/guition-jc8048w550/) also links to a community ESPHome configuration, but you should match its pins and touch setup to the exact suffix and board revision.
 
-## Hardware currently covered by the selector
+## Catalog coverage
 
 The interactive catalog contains 28 hardware entries: 25 boards with integrated displays and 3 standalone display modules. The catalog is loaded directly from the selector data, and the “Browse all hardware” view lets you search every entry. Product pages contain the detailed specifications, documentation and purchasing options.
-
-<p>The full 28-entry catalog is available in the interactive selector above. Choose <strong>Browse all hardware</strong> to search by product name, manufacturer, MCU, display or tag; use the product comparison table as a quick starting point rather than a second catalog list.</p>
 
 ## What can this ESP32 hardware selector help you find?
 
