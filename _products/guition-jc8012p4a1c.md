@@ -71,9 +71,9 @@ links:
     description: "Manufacturer specifications and model information for the 10.1-inch JC8012P4A1C display."
     url: "https://www.guition.com/esp32p4-display-module/10-1-inch-esp32p4-display-module"
   - title: "ESPHome MIPI-DSI display documentation"
-    icon: "fab fa-github"
-    description: "Display driver documentation, including the JC8012P4A1 hardware revision distinction."
-    url: "https://next.esphome.io/components/display/mipi_dsi/"
+    icon: "fas fa-book"
+    description: "Official ESPHome documentation for MIPI-DSI displays, including JC8012P4A1 hardware revisions."
+    url: "https://esphome.io/components/display/mipi_dsi/"
   - title: "ESP32-P4 Weather Station project"
     icon: "fas fa-cloud-sun"
     description: "A real project using the Guition 10.1-inch display as an alternative panel."
@@ -88,12 +88,7 @@ Unlike the more common ESP32-S3 display boards, this is an ESP32-P4 platform usi
 
 ## Which Guition JC8012P4A1C version should you buy?
 
-The two purchase options below are the AliExpress affiliate listings supplied for this page. The main difference to check is whether the package includes the battery and speaker hardware.
-
-- **With battery and speaker (Y1 / V3 offer):** choose this listing if you want the bundle that includes the battery-related hardware and speaker components. The seller's selected package contents should still be checked before checkout.
-- **Without battery and speaker (Y offer):** the lower-accessory configuration. Do not assume that a battery or speaker is included just because the board has the corresponding connectors or circuitry.
-
-The manufacturer documentation distinguishes **JC8012P4A1C_I_W_Y** and **JC8012P4A1C_I_W_Y1**, with Y1 identified as the battery-equipped version. The exact seller SKU and package contents matter: check the rear label, selected option and listing photos rather than relying only on the broad JC8012P4A1C name.
+The two purchase options below are the AliExpress affiliate listings supplied for this page. One listing is presented with battery and speaker hardware; the other is the lower-accessory configuration. The manufacturer identifies Y1 as the battery-equipped model, but seller bundle contents can vary. Check the selected SKU and package photos before checkout.
 
 ## Main hardware specifications
 
@@ -129,13 +124,13 @@ The touch controller reported for this board is the GSL3680. This is worth check
 
 ## Hardware revisions: V1, V2 and V3
 
-Do not treat the Y/Y1 suffix and V1/V2/V3 labels as interchangeable:
+Do not treat the manufacturer model suffix and seller revision labels as interchangeable:
 
-- **Y / Y1** identify the manufacturer model variants; the manufacturer documentation identifies Y1 as the version with battery.
-- **V1 / V2** can refer to hardware/display revisions. ESPHome's MIPI-DSI documentation notes that JC8012P4A1 units from batch 2624 onward should use the `JC8012P4A1-V2` display model, while earlier batches use `JC8012P4A1`. Choosing the wrong panel model can result in horizontal lines.
-- **V3** appears in seller SKU/revision labels. Confirm the exact model and batch printed on the rear sticker; do not assume that every listing using V3 has identical accessories or firmware requirements.
+- **Y / Y1** identify manufacturer model variants; Y1 is documented as the battery-equipped version.
+- **V1 / V2** refer to display hardware revisions supported by different ESPHome model selections. According to the official ESPHome documentation, units from batch 2624 onward should use `JC8012P4A1-V2`; earlier batches should use `JC8012P4A1`. Selecting the wrong model can cause horizontal lines.
+- **V3** appears in seller SKU/revision labels. Confirm the exact model and batch printed on the rear sticker rather than assuming that a seller's V3 label describes the same thing as ESPHome's V2 panel selection.
 
-For ESPHome, use the batch information on the rear label and follow the current MIPI-DSI component documentation. A correct board selection is important because the display initialization parameters differ between revisions.
+For ESPHome, check the batch number on the rear label and select the corresponding MIPI-DSI model in the [official ESPHome documentation](https://esphome.io/components/display/mipi_dsi/).
 
 ## ESPHome, LVGL and project examples
 
@@ -155,45 +150,27 @@ Read the [Embedded Nerd ESP32-P4 Weather Station architecture article](/esp32-p4
 
 ## Buying considerations
 
-Before ordering, check the following:
-
-1. Select the correct package: with battery and speaker, or without those accessories.
-2. Check the exact model suffix (Y or Y1) and the full SKU shown by the seller.
-3. Check the rear label and hardware batch if you need to select an ESPHome display revision.
-4. Confirm what is included in the box: display, mainboard, battery, speaker, cables and any enclosure parts.
-5. Check the final price, VAT, shipping and delivery terms for your destination.
+Before ordering, verify the selected AliExpress bundle and SKU, then check the rear-label batch if you plan to use ESPHome. Also confirm the final price, VAT, shipping and delivery terms for your destination.
 
 The two purchase buttons in the product box open the affiliate listings supplied for the corresponding configurations. AliExpress may change the selected variant or package options, so verify the final selection at checkout.
 
 ## FAQ
 
-### Does the Guition JC8012P4A1C use an ESP32-P4?
+### Does it use an ESP32-P4 and include wireless connectivity?
 
-Yes. The ESP32-P4 is the main processor. An ESP32-C6 companion provides wireless connectivity.
+Yes. The ESP32-P4 is the main processor, while the companion ESP32-C6 provides Wi-Fi 6 and Bluetooth 5.4.
 
-### Does it have Wi-Fi and Bluetooth?
+### What are the display resolution and interface?
 
-Yes. The ESP32-C6 provides Wi-Fi 6 and Bluetooth 5.4 connectivity.
-
-### What is the display resolution?
-
-The 10.1-inch IPS panel has an 800×1280 pixel resolution and is normally used in portrait orientation.
-
-### Does it use MIPI-DSI?
-
-Yes. The display uses a two-lane MIPI-DSI connection and the JD9365 display controller.
-
-### What is the difference between Y and Y1?
-
-The manufacturer's documentation identifies Y1 as the battery-equipped variant. Check the seller's exact package contents, particularly whether the battery and speaker are included.
+It has a 10.1-inch 800×1280 IPS panel using a two-lane MIPI-DSI connection and JD9365 display controller.
 
 ### Can it run ESPHome?
 
-ESPHome documents MIPI-DSI display support and identifies the JC8012P4A1 display revision distinction. You must select the correct model for the hardware batch, and separately confirm touch-controller support for your intended configuration.
+Yes, ESPHome supports the JC8012P4A1 display through its MIPI-DSI component. Select the correct panel model for the unit's batch number; touch support should be checked separately for your configuration. See the [official ESPHome guide](https://esphome.io/components/display/mipi_dsi/).
 
 ### Is it suitable for Home Assistant?
 
-It can be used as the hardware basis for a custom Home Assistant interface, typically with LVGL and an appropriate firmware implementation. It is not a Linux tablet and does not simply run a browser-based Home Assistant dashboard.
+It can serve as the hardware for a custom Home Assistant interface, typically using LVGL and suitable firmware. It is not a Linux tablet and does not run the standard browser-based dashboard by itself.
 
 ## Compare other ESP32 touchscreen displays
 
@@ -202,4 +179,3 @@ It can be used as the hardware basis for a custom Home Assistant interface, typi
 | **Guition JC8012P4A1C** | 10.1-inch, 800×1280, MIPI-DSI | ESP32-P4 + ESP32-C6 | Large portrait HMI and advanced LVGL projects |
 | [Guition JC8048W550](/products/guition-jc8048w550/) | 5-inch, 800×480 | ESP32-S3 | Smaller landscape dashboards |
 | [Waveshare ESP32-P4 7-inch display](/products/waveshare-esp32-p4-wifi6-touch-lcd-7b/) | 7-inch, 1024×600 | ESP32-P4 | Alternative P4 touchscreen format |
-
