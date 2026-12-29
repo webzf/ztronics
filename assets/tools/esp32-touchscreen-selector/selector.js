@@ -382,7 +382,7 @@ $("mode-requirements").addEventListener("click",function(){setMode("requirements
 $("clear-use-case").addEventListener("click",clearUseCase);
 setupAdvancedFilters();setupTermHelp();initUseCases();setupPresets();updatePlatformGuidance();loadUrl();if(selectedUseCase){selectUseCase(selectedUseCase);}updateActiveFilterSummary();
 
-fetch("/assets/tools/esp32-touchscreen-selector/data/products.json?v=20261227a").then(function(r){if(!r.ok)throw Error("Catalog load failed");return r.json();}).then(function(data){
+fetch("/assets/tools/esp32-touchscreen-selector/data/products.json?v=20261229a").then(function(r){if(!r.ok)throw Error("Catalog load failed");return r.json();}).then(function(data){
   products=(data.products||[]).map(Engine.normalizeProduct);$("catalog-count").textContent=products.length;conditional();updateLiveCount();
   if(focusedProductId){var focused=products.filter(isFocusedProduct);if(focused.length){setMode("browse");$("hardware-search").value=focusedProductId;browse();var target=productGrid.querySelector(".product-card--focused");if(target)target.scrollIntoView({behavior:"smooth",block:"center"});}else{run();}}else{run();}
 }).catch(function(e){$("catalog-error").hidden=false;$("catalog-error").textContent="The hardware catalog could not be loaded. "+e.message;});
