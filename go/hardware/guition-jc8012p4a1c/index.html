@@ -1,0 +1,31 @@
+---
+layout: null
+product_id: guition-jc8012p4a1c
+permalink: /go/hardware/guition-jc8012p4a1c/
+sitemap: false
+---
+{% assign offer = site.data.commerce[page.product_id].stores.aliexpress %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex,follow">
+  <title>Guition JC8012P4A1C — AliExpress | Embedded Nerd</title>
+  {% if offer.affiliate_url %}
+  <meta http-equiv="refresh" content="0;url={{ offer.affiliate_url }}">
+  {% endif %}
+</head>
+<body>
+  <main>
+    <h1>Guition JC8012P4A1C — AliExpress</h1>
+    {% if offer.affiliate_url %}
+    <p>Redirecting you to the Guition JC8012P4A1C AliExpress offer…</p>
+    <p><a href="{{ offer.affiliate_url }}" rel="nofollow sponsored noopener">Continue to AliExpress</a></p>
+    <script>window.location.replace({{ offer.affiliate_url | jsonify }});</script>
+    {% else %}
+    <p>This offer is not currently available.</p>
+    <p><a href="{{ '/products/guition-jc8012p4a1c/' | relative_url }}">View product details</a></p>
+    {% endif %}
+  </main>
+</body>
+</html>
