@@ -113,6 +113,8 @@ Actual refresh behavior depends on the content, firmware and implementation. The
 
 If quicker updates and monochrome readability matter more than color, consider the [reTerminal E1001](/products/seeed-reterminal-e1001/). If the project needs a larger color canvas, compare the [reTerminal E1004](/products/seeed-reterminal-e1004/).
 
+If you are comparing color ePaper with a more conventional DIY monochrome dashboard, also consider the [TRMNL BYOD 7.5-inch e-paper kit](/products/trmnl-byod-7-5-og-diy-kit/). It is a separate XIAO ESP32-S3 Plus-based platform and does not offer the E1002's Spectra 6 color panel.
+
 ## ESPHome configuration for the E1002
 
 Seeed includes the E1002 in its reTerminal E-Series ESPHome resources. It can be connected to Home Assistant through ESPHome, with the model selected in the Seeed Firmware Hub and the required onboard features enabled in the generated configuration.

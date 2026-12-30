@@ -718,7 +718,7 @@ LVGL separates the GUI from the low-level display and input drivers. The display
 
 This makes LVGL particularly useful once an ESP32 touchscreen project becomes more complex than a few manually drawn controls.
 
-For visual interface design, see our [LCD Ultra Pro overview](/lcd-ultra-pro-review/), which explains its browser-based editor, supported hardware and Arduino export workflow.
+For visual interface design, see our [LCD Ultra Pro overview](/lcd-ultra-pro-overview/), which explains its browser-based editor, supported hardware and Arduino export workflow.
 
 ### Why ESP32-S3 + PSRAM Is Attractive for LVGL
 

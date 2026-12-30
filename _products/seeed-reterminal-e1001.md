@@ -106,6 +106,8 @@ This does not mean every update will take exactly 2–5 seconds. Actual behavior
 
 Choose the E1001 when readable monochrome information and more responsive updates matter more than color. If the project needs color photographs or visual notices and can tolerate slower full-screen updates, consider the [reTerminal E1002](/products/seeed-reterminal-e1002/).
 
+For a different DIY approach, compare the [TRMNL BYOD 7.5-inch e-paper kit](/products/trmnl-byod-7-5-og-diy-kit/). It uses a XIAO ESP32-S3 Plus and a monochrome panel, with a different enclosure, software platform and integration approach from the reTerminal E1001.
+
 ## ESPHome configuration for the E1001
 
 The E1001 can be integrated with Home Assistant through ESPHome. Seeed's E-Series Firmware Hub and ESPHome cookbook provide the model-specific setup resources. A practical workflow is:
