@@ -31,6 +31,12 @@
         and page.schema_offer.url %}
     {% assign has_valid_offer = true %}
   {% endif %}
+  {% if page.schema_offer_range
+        and page.schema_offer_range.low_price
+        and page.schema_offer_range.high_price
+        and page.schema_offer_range.currency %}
+    {% assign has_valid_offer = true %}
+  {% endif %}
   {% unless product.product_id == "sunton-esp32-8048s043c" %}
   {% if product.product_id != "sunton-esp32-8048s043c"
         and preferred
@@ -76,7 +82,20 @@
   {% if product.product_id %}
   ,"sku": {{ product.product_id | jsonify }}
   {% endif %}
-  {% if page.schema_offers and page.schema_offers.size > 0 %}
+  {% if page.schema_offer_range
+        and page.schema_offer_range.low_price
+        and page.schema_offer_range.high_price
+        and page.schema_offer_range.currency %}
+  ,"offers": {
+    "@type": "AggregateOffer",
+    "url": {{ page.url | absolute_url | jsonify }},
+    "lowPrice": {{ page.schema_offer_range.low_price | jsonify }},
+    "highPrice": {{ page.schema_offer_range.high_price | jsonify }},
+    "priceCurrency": {{ page.schema_offer_range.currency | jsonify }},
+    "offerCount": {{ page.schema_offer_range.offer_count | default: 2 | jsonify }},
+    "availability": "https://schema.org/InStock"
+  }
+  {% elsif page.schema_offers and page.schema_offers.size > 0 %}
   ,"offers": [
     {% assign emitted_schema_offer_count = 0 %}
     {% for schema_offer in page.schema_offers %}
