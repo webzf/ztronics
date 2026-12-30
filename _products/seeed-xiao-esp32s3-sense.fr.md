@@ -318,5 +318,5 @@ Oui. Seeed documente Arduino et MicroPython pour la série XIAO ESP32-S3. L’en
 | [ESP32 DevKit V1](/products/esp32-devkit/) | Prototypage généraliste économique |
 | [Raspberry Pi Pico W](/products/raspberry-pi-pico-w/) | RP2040 avec Wi-Fi et prise en charge de MicroPython |
 
-Vous hésitez sur la carte adaptée à votre projet ? Consultez notre guide [Les meilleures cartes ESP32](/best-esp32-boards/) ou la catégorie [Cartes de développement](/products/development-boards/).
+Vous hésitez sur la carte adaptée à votre projet ? Consultez notre guide [catégorie des cartes de développement](/products/development-boards/) ou la catégorie [Cartes de développement](/products/development-boards/).
 
