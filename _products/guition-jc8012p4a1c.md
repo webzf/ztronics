@@ -86,6 +86,8 @@ The **Guition JC8012P4A1C** is a 10.1-inch ESP32-P4 display module designed for 
 
 Unlike the more common ESP32-S3 display boards, this is an ESP32-P4 platform using a MIPI-DSI display connection. That makes it interesting for advanced LVGL interfaces, smart-home control panels, industrial HMIs and projects that need a large, high-resolution portrait screen.
 
+Compare this module with the [Waveshare ESP32-P4-WIFI6-Touch-LCD-X family](/products/waveshare-esp32-p4-wifi6-touch-lcd-x/) for 7-inch, 8-inch and 10.1-inch alternatives, and the [Waveshare ESP32-P4-WIFI6-Touch-LCD-7B](/products/waveshare-esp32-p4-wifi6-touch-lcd-7b/) for a landscape 7-inch option. Our [ESP32 touchscreen displays guide](/esp32-touchscreen-displays-guide/) explains the main display-interface and hardware trade-offs.
+
 ## Which Guition JC8012P4A1C version should you buy?
 
 The two purchase options below are the AliExpress affiliate listings supplied for this page. One listing is presented with battery and speaker hardware; the other is the lower-accessory configuration. The manufacturer identifies Y1 as the battery-equipped model, but seller bundle contents can vary. Check the selected SKU and package photos before checkout.
