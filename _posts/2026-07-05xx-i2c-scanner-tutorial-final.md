@@ -156,14 +156,14 @@ This is why using an **I2C Scanner** is often more reliable than simply assuming
 
 An I2C Scanner automatically checks the I2C bus for responding devices. It can help you:
 
-> **XIAO ESP32S3 Sense:** I2C uses D4 (GPIO5) for SDA and D5 (GPIO6) for SCL. Use these pins when connecting an I2C device to this board.
-
 - Find the I2C address of an unknown device
 - Verify SDA and SCL wiring
 - Confirm that an I2C device is powered
 - Detect multiple I2C devices on the same bus
 - Troubleshoot communication problems
 - Check a new sensor before writing application code
+
+> **XIAO ESP32S3 Sense:** I2C uses D4 (GPIO5) for SDA and D5 (GPIO6) for SCL. Use these pins when connecting an I2C device to this board.
 
 For example, if an SSD1306 OLED does not display anything, one of the first questions to answer is:
 
