@@ -158,6 +158,8 @@ The 3.5-inch IPS panel has a 480 × 320 resolution and uses the ST7796UI display
 
 Touch input is handled by the FT6336U capacitive controller over I²C. The touch bus and reset/interrupt signals must be configured for this board rather than copied from the original WT32-SC01 or another ESP32 display.
 
+For a wider comparison of ESP32 touchscreen hardware, see the [ESP32 touchscreen displays guide](/esp32-touchscreen-displays-guide/). If you prefer a square 4-inch interface, compare the [Guition ESP32-S3-4848S040](/products/guition-esp32-s3-4848s040/), which has a different display format and capacitive touch.
+
 ## ESPHome, Home Assistant and LVGL
 
 The WT32-SC01 PLUS can be used as a Home Assistant control panel, but the display driver and configuration are the critical part. ESPHome's display support has evolved, and recent community configuration references describe a supported path for the WT32-SC01-PLUS model on newer ESPHome releases.
