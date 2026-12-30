@@ -77,7 +77,7 @@ share: true
 
 ## MPU6050 Calibration Guide: How to Calibrate Accelerometer & Gyroscope
 
-The MPU6050 is a popular motion sensor for Arduino and ESP32 projects, combining a 3-axis accelerometer and 3-axis gyroscope in a single device.
+The [MPU6050](https://datasheets.pro/part/mpu-6050) is a popular motion sensor for Arduino and ESP32 projects, combining a 3-axis accelerometer and 3-axis gyroscope in a single device.
 
 However, the sensor can report small offsets even when it is completely stationary. These offsets can affect motion detection, tilt measurements, orientation calculations, and other applications that depend on accurate sensor readings.
 
