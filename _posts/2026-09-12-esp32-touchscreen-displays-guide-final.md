@@ -85,9 +85,9 @@ For a lower-cost 4.3-inch alternative, compare the [Guition JC4827W543](/product
 
 If you're planning a round interface rather than a rectangular touchscreen, see our [ESP32-P4 round touchscreen projects guide](/esp32-p4-round-touchscreen-display-projects/) for three LVGL 9 UI examples and board-specific setup considerations.
 
-For a smaller all-in-one option, see the [ESP32-2432S028 (CYD) 2.8-inch touchscreen board](/products/esp32-2432s028-2-8-cyd/), with its integrated ESP32, resistive touch and revision-specific pinout details.
+For a smaller all-in-one option, see the [ESP32-2432S028 (CYD) 2.8-inch touchscreen board](/products/esp32-2432s028-2-8-cyd/), with its integrated ESP32, resistive touch and revision-specific pinout details. Our [Cheap Yellow Display (CYD) ESP32 guide](/cheap-yellow-display-cyd-esp32-guide/) compares this classic board with larger touchscreen options.
 
-For a square 4-inch alternative with capacitive touch, see the [Guition ESP32-S3-4848S040](/products/guition-esp32-s3-4848s040/) product overview, including its relay variants and ESPHome support.
+For a square 4-inch alternative with capacitive touch, see the [Guition ESP32-S3-4848S040](/products/guition-esp32-s3-4848s040/) product overview, including its relay variants and ESPHome support. For a ready-made 3.5-inch touchscreen front end, compare the [WT32-SC01 PLUS](/products/wt32-sc01-plus/), which uses an ESP32-S3 and a 480×320 display. For larger ESP32-P4 MIPI-DSI hardware, compare the [Waveshare ESP32-P4-WIFI6-Touch-LCD-X family](/products/waveshare-esp32-p4-wifi6-touch-lcd-x/) and the [Guition JC8012P4A1C 10.1-inch display](/products/guition-jc8012p4a1c/).
 
 Not sure which board suits your project? Compare the available options in our [ESP32 touch screen display boards selector](/tools/esp32-touchscreen-selector/).
 
@@ -95,7 +95,7 @@ Not sure which board suits your project? Compare the available options in our [E
 
 ePaper is a different display category from the LCD, TFT and AMOLED touchscreens covered in most of this guide. It is designed for information that can remain visible for minutes or hours, with very low display power between updates. The trade-off is slower refresh behavior, so ePaper is not a direct replacement for a responsive touchscreen GUI.
 
-The **Seeed reTerminal E Series** is one example of an ESP32-S3 ePaper family. The four models differ in panel size, color, touch support and refresh behavior:
+The **Seeed reTerminal E Series** is one example of an ESP32-S3 ePaper family. The four models differ in panel size, color, touch support and refresh behavior. Another DIY route is the [TRMNL BYOD 7.5-inch e-paper kit](/products/trmnl-byod-7-5-og-diy-kit/), which combines a monochrome panel, XIAO ESP32-S3 Plus controller and battery for low-refresh dashboards.
 
 | Model | Display | Touch | Refresh behavior | Best suited to |
 |---|---|---|---|---|
@@ -717,6 +717,8 @@ Instead of manually drawing every button, label and screen, LVGL provides higher
 LVGL separates the GUI from the low-level display and input drivers. The display driver provides a way to render the GUI, while the input driver provides touch events.
 
 This makes LVGL particularly useful once an ESP32 touchscreen project becomes more complex than a few manually drawn controls.
+
+For visual interface design, see our [LCD Ultra Pro overview](/lcd-ultra-pro-review/), which explains its browser-based editor, supported hardware and Arduino export workflow.
 
 ### Why ESP32-S3 + PSRAM Is Attractive for LVGL
 

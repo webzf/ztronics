@@ -157,7 +157,7 @@ The large touchscreens and HMI-focused hardware make this family interesting for
 
 ESPHome support for ESP32-P4 and MIPI-DSI panels depends on the exact board, display driver, touch controller and framework support. The manufacturer's current documentation recommends ESP-IDF for development. Before buying specifically for Home Assistant, verify that a maintained ESPHome configuration exists for the exact size and hardware revision, or be prepared to develop a custom ESP-IDF/LVGL application that communicates with Home Assistant.
 
-If ease of ESPHome integration is more important than screen size and processing power, compare the [Guition ESP32-S3-4848S040](/products/guition-esp32-s3-4848s040/) and [Guition JC8048W550](/products/guition-jc8048w550/) first. You can also read our [ESP32 touchscreen displays guide](/esp32-touchscreen-displays-guide/) for a broader comparison of display interfaces and controller choices.
+If ease of ESPHome integration is more important than screen size and processing power, compare the [Guition ESP32-S3-4848S040](/products/guition-esp32-s3-4848s040/) and [Guition JC8048W550](/products/guition-jc8048w550/) first. For another large ESP32-P4 option, see the [Guition JC8012P4A1C 10.1-inch touchscreen](/products/guition-jc8012p4a1c/). You can also read our [ESP32 touchscreen displays guide](/esp32-touchscreen-displays-guide/) for a broader comparison of display interfaces and controller choices.
 
 ## ESP32-P4-WIFI6-Touch-LCD-X vs 7B
 

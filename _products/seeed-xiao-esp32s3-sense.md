@@ -341,5 +341,5 @@ Yes. Seeed documents Arduino and MicroPython for the XIAO ESP32-S3 series. The p
 | [ESP32 DevKit V1](/products/esp32-devkit/) | Low-cost general-purpose prototyping |
 | [Raspberry Pi Pico W](/products/raspberry-pi-pico-w/) | RP2040 with Wi-Fi, MicroPython-friendly |
 
-Not sure which board fits your project? Read our [Best ESP32 Boards](/best-esp32-boards/) guide or browse the [Development Boards category](/products/development-boards/).
+Not sure which board fits your project? Read our [Development Boards category](/products/development-boards/) guide or browse the [Development Boards category](/products/development-boards/).
 

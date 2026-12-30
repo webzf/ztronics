@@ -31,6 +31,7 @@ If you are choosing a display for an ESP32 project, start with the [ESP32 Touchs
 Useful display groups include:
 
 - **ESP32-S3 touchscreen displays** — suitable for more demanding graphical interfaces and LVGL projects.
+- **ESP32-P4 MIPI-DSI touchscreens** — larger, high-resolution HMI platforms such as the [Guition JC8012P4A1C 10.1-inch display](/products/guition-jc8012p4a1c/) and [Waveshare ESP32-P4 Touch-LCD-X family](/products/waveshare-esp32-p4-wifi6-touch-lcd-x/).
 - **800×480 touchscreen displays** — useful for larger dashboards and HMI interfaces.
 - **SPI touchscreen displays** — compact modules with relatively simple wiring.
 - **AMOLED touchscreen displays** — compact, high-contrast interfaces for portable projects.

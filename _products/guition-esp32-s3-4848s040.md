@@ -222,6 +222,8 @@ A community hardware profile and an ESPHome/LVGL example are available. Review t
 
 It can be used as the basis for a Home Assistant touchscreen dashboard with a compatible ESPHome configuration. The interface, sensors and controls still need to be configured for your installation.
 
+For another ready-made touchscreen front end with a wider 3.5-inch layout, compare the [WT32-SC01 PLUS ESP32-S3 display](/products/wt32-sc01-plus/), which uses a 480×320 panel and a different touch-controller setup.
+
 ## Compare other ESP32 touchscreen boards
 
 | Board | Best for |

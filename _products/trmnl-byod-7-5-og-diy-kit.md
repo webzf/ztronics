@@ -85,6 +85,8 @@ links:
 related:
   - seeed-xiao-esp32s3
   - ssd1306-oled
+  - seeed-reterminal-e1001
+  - seeed-reterminal-e1002
 available_languages: [en]
 english_url: /products/trmnl-byod-7-5-og-diy-kit/
 ---

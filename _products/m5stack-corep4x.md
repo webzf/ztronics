@@ -174,7 +174,7 @@ The front panel uses a **2.64-inch LCD with 480 × 480 pixels**. Its square aspe
 
 The display is driven by the ST7102 controller over a 2-lane MIPI-DSI connection. Capacitive touch is handled by the CST3530 controller and supports up to five simultaneous touch points. The front is finished with a CNC-machined aluminium alloy frame.
 
-MIPI-DSI is more specialised than the SPI interface found on many small TFT modules. For development, start with M5Stack's CoreP4X examples and supported graphics libraries rather than assuming a generic display driver will work unchanged.
+MIPI-DSI is more specialised than the SPI interface found on many small TFT modules. For development, start with M5Stack's CoreP4X examples and supported graphics libraries rather than assuming a generic display driver will work unchanged. If your project needs a much larger, wall-mounted interface rather than a compact 2.64-inch controller, compare the [Guition JC8012P4A1C 10.1-inch ESP32-P4 display](/products/guition-jc8012p4a1c/).
 
 ## ESP32-P4 performance and memory
 
