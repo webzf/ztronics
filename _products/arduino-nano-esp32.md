@@ -161,7 +161,7 @@ The built-in RGB LED also uses GPIOs that are not part of the standard D0–D13 
 | Pin naming | Nano D/A labels mapped to ESP32 GPIOs | Arduino D/A labels | GPIO numbering varies by board |
 | Best fit | Compact wireless Nano projects | Legacy 5 V Arduino projects | Flexible prototyping and more board space |
 
-Choose the **Nano ESP32** when you want wireless connectivity in a Nano footprint. If you need the classic Nano's 5 V logic or depend on older 5 V shields, the original Nano may be easier to integrate. For a low-cost general-purpose ESP32 setup with a larger prototyping layout, compare the [ESP32 DevKit V1](/products/esp32-devkit/). For broader board selection, compare our [Best ESP32 Boards](/best-esp32-boards/) and [Best Arduino Starter Kits](/best-arduino-starter-kits/) guides, or browse the [Development Boards category](/products/development-boards/).
+Choose the **Nano ESP32** when you want wireless connectivity in a Nano footprint. If you need the classic Nano's 5 V logic or depend on older 5 V shields, the original Nano may be easier to integrate. For a low-cost general-purpose ESP32 setup with a larger prototyping layout, compare the [ESP32 DevKit V1](/products/esp32-devkit/). For broader board selection, compare our [Development Boards category](/products/development-boards/) and [Best Arduino Starter Kits](/best-arduino-starter-kits/) guides, or browse the [Development Boards category](/products/development-boards/).
 
 ## Arduino Nano ESP32 example: blink and read A0
 
