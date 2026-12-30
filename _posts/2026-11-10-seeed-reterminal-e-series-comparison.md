@@ -107,6 +107,8 @@ The main decision is not simply which model has the biggest screen. You also nee
 
 This guide compares the **reTerminal E1001, E1002, E1003 and E1004** using Seeed Studio's published specifications and documentation.
 
+If you are comparing different approaches to low-power e-paper dashboards, also see the [TRMNL BYOD 7.5-inch DIY kit](/products/trmnl-byod-7-5-og-diy-kit/), a separate XIAO ESP32-S3-based platform with its own display, battery and software trade-offs.
+
 ## Which reTerminal E Series should you choose?
 
 - **E1001:** choose it for a compact monochrome information board with partial refresh and no touchscreen.
