@@ -87,7 +87,9 @@ The selector is connected to individual product pages so you can move from a fil
 
 Some useful starting points include:
 
-- [Guition JC8012P4A1C](/products/guition-jc8012p4a1c/) — 10.1-inch 800×1280 ESP32-P4 touchscreen with MIPI-DSI, ESP32-C6, 32 MB PSRAM and 16 MB Flash.\n- [Waveshare ESP32-P4-WIFI6-Touch-LCD-X family](/products/waveshare-esp32-p4-wifi6-touch-lcd-x/) — 7-, 8- and 10.1-inch MIPI-DSI touchscreen options based on ESP32-P4.\n- [Sunton ESP32-8048S043C](/products/sunton-esp32-8048s043c/) — 4.3-inch 800×480 ESP32-S3 touchscreen with RGB, GT911, 16 MB Flash and 8 MB PSRAM.
+- [Guition JC8012P4A1C](/products/guition-jc8012p4a1c/) — 10.1-inch 800×1280 ESP32-P4 touchscreen with MIPI-DSI, ESP32-C6, 32 MB PSRAM and 16 MB Flash.
+- [Waveshare ESP32-P4-WIFI6-Touch-LCD-X family](/products/waveshare-esp32-p4-wifi6-touch-lcd-x/) — 7-, 8- and 10.1-inch MIPI-DSI touchscreen options based on ESP32-P4.
+- [Sunton ESP32-8048S043C](/products/sunton-esp32-8048s043c/) — 4.3-inch 800×480 ESP32-S3 touchscreen with RGB, GT911, 16 MB Flash and 8 MB PSRAM.
 - [Waveshare ESP32-S3-Touch-LCD-1.85B](/products/waveshare-esp32-s3-touch-lcd-1-85b/) — compact 1.85-inch 360×360 ESP32-S3 touchscreen with QSPI, PSRAM and battery support.
 - [ILI9341 + XPT2046 2.8-inch Touchscreen](/products/ili9341-xpt2046-2-8-touchscreen/) — compact SPI display with resistive touch.
 - [ST7789 TFT Display](/products/st7789-tft/) — compact colour TFT controller commonly used with SPI displays.
