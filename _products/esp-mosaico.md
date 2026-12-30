@@ -167,7 +167,7 @@ For actual commands, USB/serial setup and revision-specific caveats, consult the
 
 Espressif announced an integration between its ESP WebRTC Solution and Agora Conversational AI on November 25, 2026, listing ESP-Mosaico among the supported platforms. This creates a route to voice-driven interfaces using the board's microphone, audio codec, speaker and touchscreen, while the conversational agent runs through cloud services.
 
-Espressif highlights scenarios such as a pocket interpreter and a voice-controlled home hub. These are announced use cases, not projects independently tested by Embedded Nerd.
+Espressif highlights scenarios such as a pocket interpreter and a voice-controlled home hub. These are announced use cases, not projects independently tested by Embedded Nerd. If you want a smaller, productized device in the open-source XiaoZhi voice-assistant ecosystem rather than a modular development kit, compare the [XiaoZhi AI Robot Ball ESP32-S3](/products/xiaozhi-ai-robot-ball-esp32-s3-1-28/); verify the exact board revision and firmware compatibility before buying.
 
 The ESP-Mosaico handles device-side audio, display and connectivity; WebRTC carries real-time media; and the remote service provides conversational AI. MCP can connect an agent to external tools, but it is not the audio transport.
 
