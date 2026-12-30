@@ -13,6 +13,27 @@ product_verdict: "A large 10.1-inch portrait MIPI-DSI touchscreen built around E
 seo_title: "Guition JC8012P4A1C Review: ESP32-P4 10.1-Inch Display"
 seo_description: "Guition JC8012P4A1C 10.1-inch ESP32-P4 display: 800×1280 IPS, MIPI-DSI, ESP32-C6 Wi-Fi, 32MB PSRAM, 16MB Flash, Y/Y1 variants and ESPHome revision notes."
 product_id: guition-jc8012p4a1c
+editorial_review:
+  rating: 8.5
+  best_rating: 10
+  author: "Embedded Nerd"
+  product_name: "Guition JC8012P4A1C ESP32-P4 10.1-Inch Display"
+  summary: "A capable large-format ESP32-P4 platform with a high-resolution MIPI-DSI panel and a separate ESP32-C6 for wireless connectivity. Its strongest appeal is the display size and memory configuration; buyers should account for the more involved MIPI-DSI setup and verify the exact hardware revision and bundle."
+  pros:
+    - "Large 10.1-inch 800×1280 IPS touchscreen."
+    - "ESP32-P4 main processor paired with ESP32-C6 wireless connectivity."
+    - "32MB PSRAM and 16MB Flash."
+    - "Useful for advanced LVGL dashboards and embedded HMIs."
+  cons:
+    - "MIPI-DSI setup is more involved than common RGB display modules."
+    - "ESPHome configuration depends on the hardware batch and panel revision."
+    - "Battery and speaker availability depends on the selected seller bundle."
+  methodology: "Documentation-based editorial assessment of the published specifications, interface requirements and available project documentation. This is not a hands-on laboratory test."
+schema_offer_range:
+  low_price: 80
+  high_price: 98
+  currency: EUR
+  offer_count: 2
 category: Displays
 manufacturer: "Guition"
 image: "/assets/images/products/guition-jc8012p4a1c-product-front.webp"
