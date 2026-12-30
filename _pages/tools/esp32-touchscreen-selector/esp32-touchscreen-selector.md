@@ -162,6 +162,10 @@ ESP32-S3 boards are commonly used for graphical interfaces and LVGL projects. Pa
 
 [Explore the ESP32-S3 LVGL Display Selector →](/tools/esp32-touchscreen-selector/esp32-s3-lvgl/)
 
+### ESP32-P4
+
+ESP32-P4 boards target more demanding graphical interfaces and HMI projects. Some use MIPI-DSI rather than the RGB or SPI interfaces found on many ESP32-S3 boards. Compare the [Guition JC8012P4A1C 10.1-inch display](/products/guition-jc8012p4a1c/) and the [Waveshare ESP32-P4 touchscreen families](/products/waveshare-esp32-p4-wifi6-touch-lcd-x/), checking the exact panel size, orientation, display driver and ESP-IDF support.
+
 ### ESP32-C6
 
 ESP32-C6 boards can be useful when the project specifically benefits from the C6 family. Display compatibility still depends on the exact board implementation.
