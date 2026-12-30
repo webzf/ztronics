@@ -343,5 +343,5 @@ Tak. Seeed dokumentuje Arduino i MicroPython dla serii XIAO ESP32-S3. Wybór śr
 | [ESP32 DevKit V1](/products/esp32-devkit/) | Niedrogie prototypowanie ogólnego przeznaczenia |
 | [Raspberry Pi Pico W](/products/raspberry-pi-pico-w/) | RP2040 z Wi-Fi, wygodny do pracy z MicroPython |
 
-Nie wiesz, która płytka będzie odpowiednia? Przeczytaj poradnik [Najlepsze płytki ESP32](/best-esp32-boards/) lub przejrzyj kategorię [Płytki rozwojowe](/products/development-boards/).
+Nie wiesz, która płytka będzie odpowiednia? Przeczytaj poradnik [Kategoria płytek rozwojowych](/products/development-boards/) lub przejrzyj kategorię [Płytki rozwojowe](/products/development-boards/).
 
