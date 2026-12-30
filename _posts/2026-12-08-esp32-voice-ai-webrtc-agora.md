@@ -53,6 +53,8 @@ This guide explains the system architecture and practical engineering considerat
 
 *The ESP-Mosaico hardware platform. See the [ESP-Mosaico ESP32-S31 product page](/products/esp-mosaico/) for specifications, bundle details and purchase options.*
 
+The [XiaoZhi AI Robot Ball ESP32-S3](/products/xiaozhi-ai-robot-ball-esp32-s3-1-28/) is one compact product marketed for the open-source XiaoZhi voice-assistant ecosystem. Check the exact PCB model and supported-board list before choosing firmware; the seller name alone does not confirm compatibility.
+
 ## The architecture at a glance
 
 A typical interaction has four logical parts:
