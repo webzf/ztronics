@@ -38,7 +38,7 @@ The Embedded Nerd **ESP32 Touchscreen Selector** lets you search these requireme
 
 ## Example ESP32 touchscreen hardware
 
-These real products from the Embedded Nerd catalog show the range of hardware covered by the selector.
+These real products from the Embedded Nerd catalog show the range of hardware covered by the selector, from compact touch modules to larger ESP32-P4 MIPI-DSI panels.
 
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem;margin:1.5rem 0 2rem;">
 
