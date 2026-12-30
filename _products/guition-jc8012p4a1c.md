@@ -15,6 +15,11 @@ seo_description: "Guition JC8012P4A1C 10.1-inch ESP32-P4 display: 800×1280 IPS,
 product_id: guition-jc8012p4a1c
 category: Displays
 manufacturer: "Guition"
+image: "/assets/images/products/guition-jc8012p4a1c-product-front.webp"
+header:
+  og_image: "/assets/images/products/guition-jc8012p4a1c-product-front.webp"
+  og_image_alt: "Guition JC8012P4A1C 10.1-inch ESP32-P4 touchscreen display"
+  teaser: "/assets/images/products/guition-jc8012p4a1c-product-front.webp"
 alt: "Guition JC8012P4A1C 10.1-inch ESP32-P4 touchscreen display module"
 excerpt: "Guition JC8012P4A1C with ESP32-P4, ESP32-C6, 10.1-inch 800×1280 IPS MIPI-DSI display, 32MB PSRAM and 16MB Flash."
 description: "A 10.1-inch 800×1280 IPS MIPI-DSI touchscreen module powered by ESP32-P4, with ESP32-C6 wireless connectivity, 32MB PSRAM and 16MB Flash."
@@ -89,6 +94,35 @@ Unlike the more common ESP32-S3 display boards, this is an ESP32-P4 platform usi
 ## Which Guition JC8012P4A1C version should you buy?
 
 The two purchase options below are the AliExpress affiliate listings supplied for this page. One listing is presented with battery and speaker hardware; the other is the lower-accessory configuration. The manufacturer identifies Y1 as the battery-equipped model, but seller bundle contents can vary. Check the selected SKU and package photos before checkout.
+
+## Product photos
+
+<div class="product-image-gallery" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem;margin:1.5rem 0;">
+  <figure>
+    <img src="/assets/images/products/guition-jc8012p4a1c-product-front.webp" alt="Guition JC8012P4A1C 10.1-inch ESP32-P4 display, front view" loading="lazy" style="width:100%;height:auto;">
+    <figcaption>JC8012P4A1C display — front view</figcaption>
+  </figure>
+  <figure>
+    <img src="/assets/images/products/guition-jc8012p4a1c-real-device.webp" alt="Guition JC8012P4A1C real device" loading="lazy" style="width:100%;height:auto;">
+    <figcaption>Physical device</figcaption>
+  </figure>
+  <figure>
+    <img src="/assets/images/products/guition-jc8012p4a1c-touchscreen-closeup.webp" alt="Close-up of the Guition JC8012P4A1C touchscreen" loading="lazy" style="width:100%;height:auto;">
+    <figcaption>Touchscreen detail</figcaption>
+  </figure>
+  <figure>
+    <img src="/assets/images/products/guition-jc8012p4a1c-board-layout.webp" alt="Guition JC8012P4A1C board layout and components" loading="lazy" style="width:100%;height:auto;">
+    <figcaption>Board layout and components</figcaption>
+  </figure>
+  <figure>
+    <img src="/assets/images/products/guition-jc8012p4a1c-dimensions.webp" alt="Guition JC8012P4A1C mechanical dimensions" loading="lazy" style="width:100%;height:auto;">
+    <figcaption>Mechanical dimensions</figcaption>
+  </figure>
+  <figure>
+    <img src="/assets/images/products/guition-jc8012p4a1c-dashboard-demo.webp" alt="Dashboard interface demonstrated on the Guition JC8012P4A1C" loading="lazy" style="width:100%;height:auto;">
+    <figcaption>Dashboard interface example</figcaption>
+  </figure>
+</div>
 
 ## Main hardware specifications
 
