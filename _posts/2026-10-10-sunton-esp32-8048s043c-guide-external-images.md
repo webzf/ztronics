@@ -61,7 +61,7 @@ Before buying one, however, there are a few things worth checking. Sunton sells 
 
 This guide covers the specifications, display and touch hardware, important pins, software compatibility, common problems and the main things to consider before choosing the 8048S043C.
 
-> **Not sure which ESP32 touchscreen is right for your project?** Start with our [ESP32 touchscreen displays guide]({{ site.url }}/esp32-touchscreen-displays-guide/) and compare boards by resolution and memory requirements.
+> **Not sure which ESP32 touchscreen is right for your project?** Start with our [ESP32 touchscreen displays guide]({{ site.url }}/esp32-touchscreen-displays-guide/) and compare boards by resolution and memory requirements, then use the [ESP32 Display Selector]({{ site.url }}/tools/esp32-touchscreen-selector/) to narrow the hardware by interface, touch and PSRAM.
 
 ![Sunton ESP32-8048S043C-I 4.3-inch capacitive touchscreen board, annotated with the ESP32-S3 module and connectors](/assets/images/sunton-esp32-8048s043c-board.webp)
 
