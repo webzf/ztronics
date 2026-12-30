@@ -87,7 +87,7 @@ If you're planning a round interface rather than a rectangular touchscreen, see 
 
 For a smaller all-in-one option, see the [ESP32-2432S028 (CYD) 2.8-inch touchscreen board](/products/esp32-2432s028-2-8-cyd/), with its integrated ESP32, resistive touch and revision-specific pinout details. Our [Cheap Yellow Display (CYD) ESP32 guide](/cheap-yellow-display-cyd-esp32-guide/) compares this classic board with larger touchscreen options.
 
-For a square 4-inch alternative with capacitive touch, see the [Guition ESP32-S3-4848S040](/products/guition-esp32-s3-4848s040/) product overview, including its relay variants and ESPHome support. For larger ESP32-P4 MIPI-DSI hardware, compare the [Waveshare ESP32-P4-WIFI6-Touch-LCD-X family](/products/waveshare-esp32-p4-wifi6-touch-lcd-x/) and the [Guition JC8012P4A1C 10.1-inch display](/products/guition-jc8012p4a1c/).
+For a square 4-inch alternative with capacitive touch, see the [Guition ESP32-S3-4848S040](/products/guition-esp32-s3-4848s040/) product overview, including its relay variants and ESPHome support. For a ready-made 3.5-inch touchscreen front end, compare the [WT32-SC01 PLUS](/products/wt32-sc01-plus/), which uses an ESP32-S3 and a 480×320 display. For larger ESP32-P4 MIPI-DSI hardware, compare the [Waveshare ESP32-P4-WIFI6-Touch-LCD-X family](/products/waveshare-esp32-p4-wifi6-touch-lcd-x/) and the [Guition JC8012P4A1C 10.1-inch display](/products/guition-jc8012p4a1c/).
 
 Not sure which board suits your project? Compare the available options in our [ESP32 touch screen display boards selector](/tools/esp32-touchscreen-selector/).
 
