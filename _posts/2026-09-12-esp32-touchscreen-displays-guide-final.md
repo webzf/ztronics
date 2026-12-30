@@ -95,7 +95,7 @@ Not sure which board suits your project? Compare the available options in our [E
 
 ePaper is a different display category from the LCD, TFT and AMOLED touchscreens covered in most of this guide. It is designed for information that can remain visible for minutes or hours, with very low display power between updates. The trade-off is slower refresh behavior, so ePaper is not a direct replacement for a responsive touchscreen GUI.
 
-The **Seeed reTerminal E Series** is one example of an ESP32-S3 ePaper family. The four models differ in panel size, color, touch support and refresh behavior. Another DIY route is the [TRMNL BYOD 7.5-inch e-paper kit](/products/trmnl-byod-7-5-og-diy-kit/), which combines a monochrome panel, XIAO ESP32-S3 Plus controller and battery for low-refresh dashboards:
+The **Seeed reTerminal E Series** is one example of an ESP32-S3 ePaper family. The four models differ in panel size, color, touch support and refresh behavior. Another DIY route is the [TRMNL BYOD 7.5-inch e-paper kit](/products/trmnl-byod-7-5-og-diy-kit/), which combines a monochrome panel, XIAO ESP32-S3 Plus controller and battery for low-refresh dashboards.
 
 | Model | Display | Touch | Refresh behavior | Best suited to |
 |---|---|---|---|---|
@@ -111,8 +111,6 @@ For a detailed model comparison, see the [Seeed reTerminal E Series guide](/seee
 **ESPHome version note:** the E1003 and E1004 display drivers require ESPHome 2026.7.0 or later according to Seeed's current cookbook. The complete E1003 dashboard YAML in our tutorial requires ESPHome 2026.9.0 or later because it uses encrypted OTA.
 
 Choose ePaper when long-lived information and low display power are more important than fast animation or immediate visual feedback. Choose a conventional LCD, TFT or AMOLED touchscreen when the interface needs frequent redraws, fluid transitions or responsive multi-touch interaction.
-
-For visual LVGL design, see our [LCD Ultra Pro overview](/lcd-ultra-pro-review/), which explains its browser-based editor, supported hardware and Arduino export workflow.
 
 ## AMOLED ESP32 Touchscreen Boards
 
@@ -719,6 +717,8 @@ Instead of manually drawing every button, label and screen, LVGL provides higher
 LVGL separates the GUI from the low-level display and input drivers. The display driver provides a way to render the GUI, while the input driver provides touch events.
 
 This makes LVGL particularly useful once an ESP32 touchscreen project becomes more complex than a few manually drawn controls.
+
+For visual interface design, see our [LCD Ultra Pro overview](/lcd-ultra-pro-review/), which explains its browser-based editor, supported hardware and Arduino export workflow.
 
 ### Why ESP32-S3 + PSRAM Is Attractive for LVGL
 
