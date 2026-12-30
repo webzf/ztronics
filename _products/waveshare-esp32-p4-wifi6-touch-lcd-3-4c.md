@@ -108,7 +108,7 @@ Both boards use the ESP32-P4 platform and ESP32-C6 wireless connectivity, but th
 | Touch | 10-point capacitive (GT9271) | 5-point capacitive (GT911) |
 | Best suited to | Circular dashboards, gauges and compact round HMIs | Larger control panels and widescreen HMIs |
 
-For a broader look at the ESP32-P4 display family and how these boards compare with ESP32-S3 alternatives, see our [ESP32-P4 round touchscreen display projects and comparison guide](/esp32-p4-round-touchscreen-display-projects/).
+For a broader look at the ESP32-P4 display family and how these boards compare with ESP32-S3 alternatives, see our [ESP32-P4 round touchscreen display projects and comparison guide](/esp32-p4-round-touchscreen-display-projects/). If you need a larger rectangular MIPI-DSI panel, compare the [Waveshare ESP32-P4-WIFI6-Touch-LCD-X 7, 8 and 10.1-inch family](/products/waveshare-esp32-p4-wifi6-touch-lcd-x/).
 
 ## Key Features
 
