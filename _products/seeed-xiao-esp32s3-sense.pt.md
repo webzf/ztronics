@@ -342,4 +342,4 @@ Sim. A Seeed disponibiliza documentação para Arduino e MicroPython na série X
 | [ESP32 DevKit V1](/products/esp32-devkit/) | Prototipagem geral de baixo custo |
 | [Raspberry Pi Pico W](/products/raspberry-pi-pico-w/) | RP2040 com Wi-Fi e boa integração com MicroPython |
 
-Não sabes qual a placa mais adequada ao teu projeto? Consulta o nosso guia [Melhores placas ESP32](/best-esp32-boards/) ou explora a categoria [Placas de desenvolvimento](/products/development-boards/).
+Não sabes qual a placa mais adequada ao teu projeto? Consulta o nosso guia [categoria de placas de desenvolvimento](/products/development-boards/) ou explora a categoria [Placas de desenvolvimento](/products/development-boards/).
