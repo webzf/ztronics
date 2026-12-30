@@ -38,6 +38,6 @@ Sensors let an ESP32, Arduino or Raspberry Pi measure motion, temperature, humid
 
 ## Sensor hardware
 
-Browse the [sensor product collection](/products/sensors/) for hardware references, or explore [Best Sensors for ESP32](/best-esp32-sensors/) for project-oriented recommendations.
+Browse the [sensor product collection](/products/sensors/) for hardware references, or explore [sensor product collection](/products/sensors/) for project-oriented recommendations.
 
 Before wiring a sensor, check its operating voltage, logic levels, bus interface and library support against the datasheet for your exact module.
