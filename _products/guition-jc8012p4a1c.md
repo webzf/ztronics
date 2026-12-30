@@ -81,6 +81,7 @@ links:
 related:
   - guition-jc8048w550
   - waveshare-esp32-p4-wifi6-touch-lcd-7b
+  - waveshare-esp32-p4-wifi6-touch-lcd-x
 ---
 The **Guition JC8012P4A1C** is a 10.1-inch ESP32-P4 display module designed for larger embedded interfaces. It combines a portrait 800×1280 IPS touchscreen with an ESP32-P4 main processor and an ESP32-C6 wireless companion, plus 32MB PSRAM and 16MB Flash.
 
@@ -181,3 +182,6 @@ It can serve as the hardware for a custom Home Assistant interface, typically us
 | **Guition JC8012P4A1C** | 10.1-inch, 800×1280, MIPI-DSI | ESP32-P4 + ESP32-C6 | Large portrait HMI and advanced LVGL projects |
 | [Guition JC8048W550](/products/guition-jc8048w550/) | 5-inch, 800×480 | ESP32-S3 | Smaller landscape dashboards |
 | [Waveshare ESP32-P4 7-inch display](/products/waveshare-esp32-p4-wifi6-touch-lcd-7b/) | 7-inch, 1024×600 | ESP32-P4 | Alternative P4 touchscreen format |
+| [Waveshare ESP32-P4-WIFI6-Touch-LCD-X family](/products/waveshare-esp32-p4-wifi6-touch-lcd-x/) | 7, 8 or 10.1-inch, MIPI-DSI | ESP32-P4 + ESP32-C6 | Compare multiple large-screen sizes and hardware options |
+
+Use the [ESP32 Touchscreen Selector](/tools/esp32-touchscreen-selector/) to compare display size, interface, resolution, touch technology and memory requirements across the catalog before choosing a board.
