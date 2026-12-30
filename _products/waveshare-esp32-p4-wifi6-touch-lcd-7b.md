@@ -105,7 +105,7 @@ Before ordering, verify the exact 7B model, required power supply, connectors an
 
 ## Overview
 
-The **Waveshare ESP32-P4-WIFI6-Touch-LCD-7B** is a high-performance 7-inch HMI development board built around the ESP32-P4 and an ESP32-C6 wireless co-processor.
+The **Waveshare ESP32-P4-WIFI6-Touch-LCD-7B** is a high-performance 7-inch HMI development board built around the ESP32-P4 and an ESP32-C6 wireless co-processor. If you need a portrait-oriented 7-inch panel or a larger 8-inch or 10.1-inch screen, compare the [Waveshare ESP32-P4-WIFI6-Touch-LCD-X family](/products/waveshare-esp32-p4-wifi6-touch-lcd-x/).
 
 It combines a 1024×600 IPS capacitive touchscreen with MIPI-DSI, MIPI-CSI, Wi-Fi 6, Bluetooth 5, audio, CAN, RS485, USB and TF-card connectivity.
 
