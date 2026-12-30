@@ -3,6 +3,8 @@ title: "LCD Ultra Pro Overview: Visual LVGL Editor for ESP32 Displays"
 title_tag: "LCD Ultra Pro Overview: Visual LVGL Editor for ESP32 Displays"
 layout: single
 permalink: /lcd-ultra-pro-overview/
+redirect_from:
+  - /lcd-ultra-pro-review/
 lang: en
 page_id: article-lcd-ultra-pro-overview
 translation_id: lcd-ultra-pro-overview
