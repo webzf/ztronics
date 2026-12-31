@@ -117,7 +117,7 @@ Compare this module with the [Waveshare ESP32-P4-WIFI6-Touch-LCD-X family](/prod
 
 ## Which Guition JC8012P4A1C version should you buy?
 
-The two purchase options below are the AliExpress affiliate listings supplied for this page. One listing is presented with battery and speaker hardware; the other is the lower-accessory configuration. The manufacturer identifies Y1 as the battery-equipped model, but seller bundle contents can vary. Check the selected SKU and package photos before checkout.
+Choose between the version with battery and speaker (Y1) and the version without these accessories (Y). These labels describe the configurations in the listings shown here, not the ESPHome display-panel revision. Seller bundles can change, so check the selected SKU and package contents before checkout.
 
 ## Product photos
 
@@ -148,24 +148,6 @@ The two purchase options below are the AliExpress affiliate listings supplied fo
   </figure>
 </div>
 
-## Main hardware specifications
-
-| Feature | Specification |
-|---|---|
-| Main MCU | ESP32-P4, dual-core RISC-V |
-| Wireless MCU | ESP32-C6 |
-| Display | 10.1-inch IPS TFT |
-| Resolution | 800 × 1280 pixels |
-| Display interface | MIPI-DSI, two lanes |
-| Display controller | JD9365 |
-| Touch | Capacitive |
-| Touch controller | GSL3680 (reported in the project implementation) |
-| PSRAM | 32MB |
-| Flash | 16MB |
-| Wireless | Wi-Fi 6 and Bluetooth 5.4 via ESP32-C6 |
-| Power input | 5V USB-C |
-| Expansion | TF card, GPIO, UART and board-level connectors |
-
 The manufacturer lists a 216.58 × 135.36mm effective display area and a 242.80 × 158.70mm module outline. Confirm the mechanical drawing for your exact board and enclosure before designing a mounting system.
 
 ## ESP32-P4 and ESP32-C6 architecture
@@ -190,6 +172,70 @@ Do not treat the manufacturer model suffix and seller revision labels as interch
 
 For ESPHome, check the batch number on the rear label and select the corresponding MIPI-DSI model in the [official ESPHome documentation](https://esphome.io/components/display/mipi_dsi/).
 
+### Minimal ESPHome display configuration
+
+The following minimal configurations show the correct MIPI-DSI model selection. Use **one** configuration, based on the batch number printed on the rear label.
+
+**Batch numbers before 2624 — original panel (V1):**
+
+```yaml
+esphome:
+  name: guition-jc8012p4a1c
+
+esp32:
+  board: esp32-p4-evboard
+  framework:
+    type: esp-idf
+    advanced:
+      enable_idf_experimental_features: yes
+
+esp_ldo:
+  - channel: 3
+    voltage: 2.5V
+
+psram:
+  mode: hex
+  speed: 200MHz
+
+logger:
+
+display:
+  - platform: mipi_dsi
+    model: JC8012P4A1
+    id: main_display
+```
+
+**Batch 2624 or later — revised panel (V2):**
+
+```yaml
+esphome:
+  name: guition-jc8012p4a1c
+
+esp32:
+  board: esp32-p4-evboard
+  framework:
+    type: esp-idf
+    advanced:
+      enable_idf_experimental_features: yes
+
+esp_ldo:
+  - channel: 3
+    voltage: 2.5V
+
+psram:
+  mode: hex
+  speed: 200MHz
+
+logger:
+
+display:
+  - platform: mipi_dsi
+    model: JC8012P4A1-V2
+    id: main_display
+```
+
+These are display-focused starting configurations. Add the ESP32-C6 wireless setup, Wi-Fi credentials, API/OTA, touchscreen and application components required by your project. The YAML examples have not been tested on a physical JC8012P4A1C board; a successful firmware build would verify configuration and compilation only, not the display or touch operation.
+
 ## ESPHome, LVGL and project examples
 
 The JC8012P4A1C is suitable for projects based on ESP-IDF and LVGL, and the manufacturer also lists Arduino IDE and MicroPython support. However, the display's MIPI-DSI interface and the GSL3680 touch controller make it important to start from a configuration intended for this board.
@@ -210,7 +256,7 @@ Read the [Embedded Nerd ESP32-P4 Weather Station architecture article](/esp32-p4
 
 Before ordering, verify the selected AliExpress bundle and SKU, then check the rear-label batch if you plan to use ESPHome. Also confirm the final price, VAT, shipping and delivery terms for your destination.
 
-The two purchase buttons in the product box open the affiliate listings supplied for the corresponding configurations. AliExpress may change the selected variant or package options, so verify the final selection at checkout.
+Use the purchase buttons in the product panel to choose the version with or without battery and speaker. AliExpress may change the available variants or package contents, so verify the final selection at checkout.
 
 ## FAQ
 
@@ -225,6 +271,14 @@ It has a 10.1-inch 800×1280 IPS panel using a two-lane MIPI-DSI connection and 
 ### Can it run ESPHome?
 
 Yes, ESPHome supports the JC8012P4A1 display through its MIPI-DSI component. Select the correct panel model for the unit's batch number; touch support should be checked separately for your configuration. See the [official ESPHome guide](https://esphome.io/components/display/mipi_dsi/).
+
+### Which ESPHome model should I select, V1 or V2?
+
+Check the batch number on the rear label. Use `JC8012P4A1` for batches before 2624 and `JC8012P4A1-V2` for batch 2624 or later. These are display-panel revisions, not the Y/Y1 purchase variants. Selecting the wrong model can cause horizontal lines.
+
+### What is the difference between Y and Y1?
+
+In the listings shown here, Y1 is the version offered with a battery and speaker, while Y is offered without those accessories. Y/Y1 describe the purchase configuration; they do not determine whether ESPHome should use the V1 or V2 display model. Always confirm the selected SKU and package contents with the seller.
 
 ### Is it suitable for Home Assistant?
 
