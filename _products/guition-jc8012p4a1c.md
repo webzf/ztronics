@@ -186,6 +186,16 @@ esp32:
   board: esp32-p4-evboard
   framework:
     type: esp-idf
+    advanced:
+      enable_idf_experimental_features: yes
+
+esp_ldo:
+  - channel: 3
+    voltage: 2.5V
+
+psram:
+  mode: hex
+  speed: 200MHz
 
 logger:
 
@@ -205,6 +215,16 @@ esp32:
   board: esp32-p4-evboard
   framework:
     type: esp-idf
+    advanced:
+      enable_idf_experimental_features: yes
+
+esp_ldo:
+  - channel: 3
+    voltage: 2.5V
+
+psram:
+  mode: hex
+  speed: 200MHz
 
 logger:
 
